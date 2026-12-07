@@ -1,0 +1,49 @@
+name: Generate Real Neural Audio Sprites (Waves 1–3, Edge-TTS)
+
+on:
+  workflow_dispatch:
+    inputs:
+      five_clip_gate:
+        description: 'Run 5-Clip Audio Quality Gate only (true/false)'
+        required: true
+        default: 'false'
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  synthesize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python pipeline dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Synthesize Neural Opus Audio Sprites (Waves 1, 2 & 3)
+        run: |
+          for pack in public/packs/w1_triad_50 public/packs/w2_uae_ar_hi_ml public/packs/w3_si_fr_es_zh; do
+            if [ "${{ inputs.five_clip_gate }}" = "true" ]; then
+              python3 pipeline/scripts/sync_neural_audio.py --pack-dir "$pack" --five-clip-gate
+            else
+              python3 pipeline/scripts/sync_neural_audio.py --pack-dir "$pack"
+            fi
+          done
+
+      - name: Commit & Push Updated Neural Audio Sprites
+        if: ${{ inputs.five_clip_gate == false }}
+        run: |
+          git config user.name "triad-lexicon-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/packs/
+          git diff --staged --quiet || git commit -m "chore(audio): synthesize neural Opus audio sprites (Waves 1-3)"
+          git push

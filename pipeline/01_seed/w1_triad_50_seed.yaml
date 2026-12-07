@@ -1,0 +1,453 @@
+# Triad Lexicon — Full 50-Concept Real-Friction Seed YAML (Milestone 1)
+# Buckets: 15 Tamil-Rooted | 15 Turkish->English Gaps | 10 False Friends | 10 C1/C2 Idioms
+
+- concept_id: c_0001_nuance
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "நுட்பம்"
+  en_hint: "nuance"
+  tr_hint: "incelik"
+  life_anchor_region: turkey
+  life_anchor_cue: "Explaining subtle design trade-offs in a Turkish engineering review."
+- concept_id: c_0002_seasoned_poise
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "பக்குவம்"
+  en_hint: "seasoned poise"
+  tr_hint: "olgunluk"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Tamil 'பக்குவம்': calm, ripened wisdom earned through years of experience."
+- concept_id: c_0003_yearning
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "தவிப்பு"
+  en_hint: "yearning anguish"
+  tr_hint: "hasret ve telaş"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Restless longing for home or an unresolved outcome ('தவிப்பு')."
+- concept_id: c_0004_equivocate
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "மழுப்பு"
+  en_hint: "equivocate"
+  tr_hint: "geçiştirmek"
+  life_anchor_region: uae
+  life_anchor_cue: "A UAE vendor giving slippery answers ('மழுப்பு') instead of committing to a date."
+- concept_id: c_0005_reluctance
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "தயக்கம்"
+  en_hint: "hesitance"
+  tr_hint: "çekince"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Polite hesitation out of shyness or deference ('தயக்கம்')."
+- concept_id: c_0006_magnanimity
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "பெருந்தன்மை"
+  en_hint: "magnanimity"
+  tr_hint: "alicenaplık"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Generous, big-hearted forbearance ('பெருந்தன்மை') toward someone who erred."
+- concept_id: c_0007_tenacity
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "விடாமுயற்சி"
+  en_hint: "tenacity"
+  tr_hint: "azim"
+  life_anchor_region: uae
+  life_anchor_cue: "Stubborn, unwavering persistence ('விடாமுயற்சி') on a tough engineering problem."
+- concept_id: c_0008_empathy_compassion
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "பரிவு"
+  en_hint: "compassionate empathy"
+  tr_hint: "şefkatli anlayış"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Deep emotional resonance with another's suffering ('இரக்கம் / பரிவு')."
+- concept_id: c_0009_foresight
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "தொலைநோக்கு"
+  en_hint: "foresight"
+  tr_hint: "öngörü"
+  life_anchor_region: uae
+  life_anchor_cue: "Anticipating second-order problems years ahead ('தொலைநோக்கு')."
+- concept_id: c_0010_humility
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "பணிவு"
+  en_hint: "unassuming humility"
+  tr_hint: "tevazu"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Grounded modesty despite high competence ('பணிவு')."
+- concept_id: c_0011_gratitude_debt
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "நன்றிக்கடன்"
+  en_hint: "debt of gratitude"
+  tr_hint: "vefa"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Deep moral remembrance of kindness received ('நன்றிக்கடன்')."
+- concept_id: c_0012_discernment
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "விவேகம்"
+  en_hint: "discernment"
+  tr_hint: "basiret"
+  life_anchor_region: uae
+  life_anchor_cue: "Sharp judgment separating signal from noise ('பகுத்தறிவு / விவேகம்')."
+- concept_id: c_0013_serenity
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "மனநிம்மதி"
+  en_hint: "equanimity"
+  tr_hint: "huzur"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Unshakeable inner stillness amid chaos ('மனநிம்மதி / அமைதி')."
+- concept_id: c_0014_conscientious
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "கடமையுணர்வு"
+  en_hint: "conscientious"
+  tr_hint: "sorumluluk bilinci"
+  life_anchor_region: turkey
+  life_anchor_cue: "Meticulous sense of duty even when nobody is watching ('கடமையுணர்வு')."
+- concept_id: c_0015_hospitality
+  bucket: tamil_root
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "விருந்தோம்பல்"
+  en_hint: "gracious hospitality"
+  tr_hint: "misafirperverlik"
+  life_anchor_region: uae
+  life_anchor_cue: "Warm, generous welcoming of guests ('விருந்தோம்பல்') shared across Sri Lanka, Turkey & UAE."
+- concept_id: c_0016_pragmatic
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "நடைமுறைசார்"
+  en_hint: "pragmatic"
+  tr_hint: "sağduyulu"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'sağduyulu': level-headed, grounded common sense in tough calls."
+- concept_id: c_0017_paradox
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "முரண்பாடு"
+  en_hint: "contradiction"
+  tr_hint: "çelişki"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'çelişki': contradiction or tension between two goals."
+- concept_id: c_0018_resilience
+  bucket: turkish_gap
+  gap_type: direct
+  cefr: C1
+  ta_hint: "மீள்திறன்"
+  en_hint: "resilience"
+  tr_hint: "dayanıklılık"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'dayanıklılık / esneklik': recovering rapidly from stress or failure."
+- concept_id: c_0019_arbitrary
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "தன்னிச்சையான"
+  en_hint: "arbitrary"
+  tr_hint: "keyfi"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'keyfi': decided by whim rather than logic or rule."
+- concept_id: c_0020_meticulous
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "நுணுக்கமான"
+  en_hint: "meticulous"
+  tr_hint: "titiz"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'titiz': painstakingly careful about tiny details."
+- concept_id: c_0021_comprehensive
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "விரிவான"
+  en_hint: "comprehensive"
+  tr_hint: "kapsamlı"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'kapsamlı': thorough and wide-ranging without gaps."
+- concept_id: c_0022_ambiguous
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "தெளிவற்ற"
+  en_hint: "ambiguous"
+  tr_hint: "muğlak"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'muğlak': open to multiple interpretations, dangerously vague."
+- concept_id: c_0023_sustainable
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "நிலைத்திருக்கக்கூடிய"
+  en_hint: "sustainable"
+  tr_hint: "sürdürülebilir"
+  life_anchor_region: uae
+  life_anchor_cue: "Turkish 'sürdürülebilir': maintainable long-term without burnout."
+- concept_id: c_0024_leverage
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "பயன்படுத்திக்கொள்"
+  en_hint: "harness"
+  tr_hint: "avantaja çevirmek"
+  life_anchor_region: uae
+  life_anchor_cue: "Turkish 'avantaja çevirmek / kaldıraç': using an existing strength for outsized gain."
+- concept_id: c_0025_coherent
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "ஒத்திசைவான"
+  en_hint: "coherent"
+  tr_hint: "tutarlı"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'tutarlı': logically unified and consistent across parts."
+- concept_id: c_0026_obsolete
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "காலாவதியான"
+  en_hint: "obsolete"
+  tr_hint: "miadını doldurmuş"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'miadını doldurmuş': outdated and replaced by a better method."
+- concept_id: c_0027_bottleneck
+  bucket: turkish_gap
+  gap_type: direct
+  cefr: C1
+  ta_hint: "தடைக்கழுத்து"
+  en_hint: "bottleneck"
+  tr_hint: "darboğaz"
+  life_anchor_region: uae
+  life_anchor_cue: "Turkish 'darboğaz': single constraint throttling the entire workflow."
+- concept_id: c_0028_complacent
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "அலட்சியம்"
+  en_hint: "complacent"
+  tr_hint: "rehavete kapılmak"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'rehavet': uncritical self-satisfaction that invites decline."
+- concept_id: c_0029_ubiquitous
+  bucket: turkish_gap
+  gap_type: direct
+  cefr: C2
+  ta_hint: "எங்கும் நிறைந்த"
+  en_hint: "ubiquitous"
+  tr_hint: "her yerde yaygın"
+  life_anchor_region: uae
+  life_anchor_cue: "Contactless mobile payments appearing everywhere across the UAE."
+- concept_id: c_0030_expedient
+  bucket: turkish_gap
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "தற்காலிக வசதியான"
+  en_hint: "expedient"
+  tr_hint: "pratik ama geçici"
+  life_anchor_region: uae
+  life_anchor_cue: "Convenient and practical right now, though possibly not ideal long-term."
+- concept_id: c_0031_sympathetic_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "பரிவுள்ள"
+  en_hint: "sympathetic"
+  tr_hint: "anlayışlı"
+  life_anchor_region: turkey
+  life_anchor_cue: "TR 'sempatik' = warm/likeable; EN 'sympathetic' = compassionate."
+- concept_id: c_0032_actual_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "உண்மையான"
+  en_hint: "actual"
+  tr_hint: "fiili"
+  life_anchor_region: turkey
+  life_anchor_cue: "TR 'aktüel' = current/topical; EN 'actual' = real/factual."
+- concept_id: c_0033_eventually_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "இறுதியில்"
+  en_hint: "eventually"
+  tr_hint: "nihayetinde"
+  life_anchor_region: turkey
+  life_anchor_cue: "EN 'eventually' = in the end/ultimately, NOT 'possibly' (French/German/Turkish eventuel)."
+- concept_id: c_0034_pretend_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "பாசாங்கு செய்"
+  en_hint: "pretend"
+  tr_hint: "numara yapmak"
+  life_anchor_region: turkey
+  life_anchor_cue: "EN 'pretend' = fake/act as if, NOT 'claim/assert' (FR prétendre)."
+- concept_id: c_0035_sensible_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "அறிவுப்பூர்வமான"
+  en_hint: "sensible"
+  tr_hint: "mantıklı"
+  life_anchor_region: turkey
+  life_anchor_cue: "EN 'sensible' = wise/practical, NOT 'sensitive' (TR hassas / FR sensible)."
+- concept_id: c_0036_fabric_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: B2
+  ta_hint: "துணி / அமைப்பு"
+  en_hint: "fabric"
+  tr_hint: "kumaş / doku"
+  life_anchor_region: turkey
+  life_anchor_cue: "TR 'fabrika' = factory; EN 'fabric' = cloth/textile or underlying structure."
+- concept_id: c_0037_patron_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "ஆதரவாளர்"
+  en_hint: "patron"
+  tr_hint: "müdavim / hami"
+  life_anchor_region: turkey
+  life_anchor_cue: "TR 'patron' = boss/employer; EN 'patron' = regular customer or financial supporter."
+- concept_id: c_0038_kibar_ar_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "நாகரிகமான"
+  en_hint: "courteous"
+  tr_hint: "kibar"
+  life_anchor_region: uae
+  life_anchor_cue: "TR 'kibar' = polite/gentle; AR 'kibar (كبار)' = elders/big/VIPs."
+- concept_id: c_0039_misafir_ar_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "விருந்தினர்"
+  en_hint: "invited guest"
+  tr_hint: "misafir"
+  life_anchor_region: uae
+  life_anchor_cue: "TR 'misafir' = house guest; AR 'musafir (مسافر)' = traveler."
+- concept_id: c_0040_rezil_ff
+  bucket: false_friend
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "அவமானகரமான"
+  en_hint: "ignominious"
+  tr_hint: "rezil"
+  life_anchor_region: turkey
+  life_anchor_cue: "TR 'rezil' = humiliated/disgraced; EN 'resilient' sounds close but means the opposite!"
+- concept_id: c_0041_burn_midnight_oil
+  bucket: idiom
+  gap_type: idiom
+  cefr: C2
+  ta_hint: "இரவு பகலாக உழை"
+  en_hint: "burn the midnight oil"
+  tr_hint: "geceyi gündüze katmak"
+  life_anchor_region: uae
+  life_anchor_cue: "Debugging a release late at night in Dubai before launch morning."
+- concept_id: c_0042_fall_out_of_favor
+  bucket: idiom
+  gap_type: idiom
+  cefr: C2
+  ta_hint: "மதிப்பை இழ"
+  en_hint: "fall out of favor"
+  tr_hint: "gözden düşmek"
+  life_anchor_region: turkey
+  life_anchor_cue: "A once-popular tool losing trust after repeated breaking changes."
+- concept_id: c_0043_cut_corners
+  bucket: idiom
+  gap_type: idiom
+  cefr: C1
+  ta_hint: "குறுக்குவழி தேடு"
+  en_hint: "cut corners"
+  tr_hint: "işin kolayına kaçmak"
+  life_anchor_region: uae
+  life_anchor_cue: "Skipping validation tests to ship fast and paying for it later."
+- concept_id: c_0044_silver_lining
+  bucket: idiom
+  gap_type: idiom
+  cefr: C1
+  ta_hint: "இருளில் ஒளிக்கீற்று"
+  en_hint: "silver lining"
+  tr_hint: "her şerde bir hayır"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Finding an unexpected long-term advantage inside a frustrating setback."
+- concept_id: c_0045_bite_the_bullet
+  bucket: idiom
+  gap_type: idiom
+  cefr: C1
+  ta_hint: "துணிந்து எதிர்கொள்"
+  en_hint: "bite the bullet"
+  tr_hint: "dişini sıkmak"
+  life_anchor_region: turkey
+  life_anchor_cue: "Finally facing a painful refactor you kept postponing."
+- concept_id: c_0046_read_between_lines
+  bucket: idiom
+  gap_type: idiom
+  cefr: C1
+  ta_hint: "உள்ளர்த்தத்தைப் புரிந்துகொள்"
+  en_hint: "read between the lines"
+  tr_hint: "satır aralarını okumak"
+  life_anchor_region: uae
+  life_anchor_cue: "Catching the unspoken meaning in a polite executive email."
+- concept_id: c_0047_back_to_drawing_board
+  bucket: idiom
+  gap_type: idiom
+  cefr: C1
+  ta_hint: "முதலிலிருந்து தொடங்கு"
+  en_hint: "back to the drawing board"
+  tr_hint: "başa dönmek"
+  life_anchor_region: turkey
+  life_anchor_cue: "Scrapping a flawed prototype and redesigning cleanly from scratch."
+- concept_id: c_0048_double_edged_sword
+  bucket: idiom
+  gap_type: idiom
+  cefr: C1
+  ta_hint: "இருபுறமும் கூர்மையான வாள்"
+  en_hint: "double-edged sword"
+  tr_hint: "iki ucu keskin bıçak"
+  life_anchor_region: uae
+  life_anchor_cue: "A feature that solves one problem while creating an equally sharp risk."
+- concept_id: c_0049_hit_the_nail
+  bucket: idiom
+  gap_type: idiom
+  cefr: C1
+  ta_hint: "சரியாகச் சுட்டிக்காட்டு"
+  en_hint: "hit the nail on the head"
+  tr_hint: "tam on ikiden vurmak"
+  life_anchor_region: turkey
+  life_anchor_cue: "Pinpointing the exact root cause of a bug in one sentence."
+- concept_id: c_0050_break_the_ice
+  bucket: idiom
+  gap_type: idiom
+  cefr: B2
+  ta_hint: "தயக்கத்தை உடை"
+  en_hint: "break the ice"
+  tr_hint: "buzları eritmek"
+  life_anchor_region: uae
+  life_anchor_cue: "Using one warm Arabic or Hindi phrase to relax a first meeting in Dubai."

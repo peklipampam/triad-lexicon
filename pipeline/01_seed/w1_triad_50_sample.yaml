@@ -1,0 +1,81 @@
+# Triad Lexicon Milestone 1 — Sample Real-Friction Seed YAML
+- concept_id: c_0001_nuance
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "நுட்பம்"
+  en_hint: "nuance"
+  tr_hint: "incelik"
+  life_anchor_region: turkey
+  life_anchor_cue: "Explaining subtle architecture trade-offs in a Turkish design review."
+- concept_id: c_0002_pragmatic
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "நடைமுறைசார்"
+  en_hint: "pragmatic"
+  tr_hint: "sağduyulu"
+  life_anchor_region: uae
+  life_anchor_cue: "Choosing a working UAE launch over endless theoretical refactoring."
+- concept_id: c_0003_sympathetic_ff
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "பரிவுள்ள"
+  en_hint: "sympathetic"
+  tr_hint: "anlayışlı"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'sempatik' means warm/likeable, NOT English 'sympathetic' (compassionate)."
+- concept_id: c_0004_actual_ff
+  gap_type: false_friend
+  cefr: C1
+  ta_hint: "உண்மையான"
+  en_hint: "actual"
+  tr_hint: "fiili"
+  life_anchor_region: turkey
+  life_anchor_cue: "Turkish 'aktüel' means current/topical, NOT English 'actual' (real/true)."
+- concept_id: c_0005_burn_midnight_oil
+  gap_type: idiom
+  cefr: C2
+  ta_hint: "இரவு பகலாக உழை"
+  en_hint: "burn the midnight oil"
+  tr_hint: "geceyi gündüze katmak"
+  life_anchor_region: uae
+  life_anchor_cue: "Debugging a release late at night in Dubai before launch morning."
+- concept_id: c_0006_fall_out_of_favor
+  gap_type: idiom
+  cefr: C2
+  ta_hint: "மதிப்பை இழ"
+  en_hint: "fall out of favor"
+  tr_hint: "gözden düşmek"
+  life_anchor_region: turkey
+  life_anchor_cue: "A once-popular framework losing trust after repeated breaking changes."
+- concept_id: c_0007_resilience
+  gap_type: direct
+  cefr: C1
+  ta_hint: "மீள்திறன்"
+  en_hint: "resilience"
+  tr_hint: "dayanıklılık"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Building systems and habits that recover quickly after unexpected disruptions."
+- concept_id: c_0008_equivocate
+  gap_type: asymmetric_gap
+  cefr: C2
+  ta_hint: "மழுப்பு"
+  en_hint: "equivocate"
+  tr_hint: "geçiştirmek"
+  life_anchor_region: uae
+  life_anchor_cue: "A vendor giving vague answers instead of committing to a delivery date."
+- concept_id: c_0009_seasoned
+  gap_type: asymmetric_gap
+  cefr: C1
+  ta_hint: "பக்குவம்"
+  en_hint: "seasoned poise"
+  tr_hint: "olgunluk"
+  life_anchor_region: sri_lanka
+  life_anchor_cue: "Tamil 'பக்குவம்' (ripened wisdom/poise) gained through decades of experience."
+- concept_id: c_0010_ubiquitous
+  gap_type: direct
+  cefr: C2
+  ta_hint: "எங்கும் நிறைந்த"
+  en_hint: "ubiquitous"
+  tr_hint: "her yerde hazır"
+  life_anchor_region: uae
+  life_anchor_cue: "Contactless mobile payments appearing in every corner of Dubai."

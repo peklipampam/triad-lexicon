@@ -1,0 +1,168 @@
+# Triad Lexicon — Wave 2 UAE Daily Utility Seed YAML (30 High-ROI Concepts)
+# Languages: Arabic (MSA + UAE Gulf Spoken), Hindi (Latin phonetic + stress), Malayalam (Latin phonetic + Tamil-cognate bridge)
+# Ready for Milestone 2 Wave 2 Pack Compilation
+
+- concept_id: c_w2_0001_how_much
+  domain: uae_daily
+  ar_msa: "كم السعر؟"
+  ar_gulf_uae: "بكم هذا؟"
+  ar_gulf_phonetic: "bi-KAM haa-dha?"
+  ar_cognate_bridge: { source: tr, word: "fiyat / hesap", note: "Ask price clearly in Dubai souks & shops." }
+  hi_phonetic: "ye KIT-ne ka hai?"
+  hi_cognate_bridge: { source: en, word: "how much", note: "Essential daily UAE retail phrase." }
+  ml_phonetic: "i-thu ETH-ra roo-ba?"
+  ml_cognate_bridge: { source: ta, word: "இது எவ்வளவு? (ethra ~ eththanai)", relationship: shared_root }
+
+- concept_id: c_w2_0002_no_problem
+  domain: uae_daily
+  ar_msa: "لا مشكلة"
+  ar_gulf_uae: "ما في مشكلة"
+  ar_gulf_phonetic: "MAA-fi MUSH-ki-la"
+  ar_cognate_bridge: { source: tr, word: "müşkül (difficulty)", relationship: loanword }
+  hi_phonetic: "KOI baat na-HEEN"
+  hi_cognate_bridge: { source: tr, word: "sorun yok", note: "Universal UAE polite reassurance." }
+  ml_phonetic: "KU-zhap-pam il-LA"
+  ml_cognate_bridge: { source: ta, word: "குழப்பம் இல்லை (kuzhappam illai)", relationship: direct_cognate }
+
+- concept_id: c_w2_0003_right_now
+  domain: uae_office
+  ar_msa: "الآن"
+  ar_gulf_uae: "الحين"
+  ar_gulf_phonetic: "al-HEEN"
+  ar_cognate_bridge: { source: tr, word: "an / hemen", note: "Gulf 'al-heen' replaces MSA 'al-aan' in UAE speech." }
+  hi_phonetic: "a-BHEE"
+  hi_cognate_bridge: { source: en, word: "right now", note: "Used constantly in UAE delivery & office calls." }
+  ml_phonetic: "ip-PO"
+  ml_cognate_bridge: { source: ta, word: "இப்போ (ippo)", relationship: direct_cognate }
+
+- concept_id: c_w2_0004_wait_a_moment
+  domain: uae_daily
+  ar_msa: "انتظر لحظة"
+  ar_gulf_uae: "لحظة شوي"
+  ar_gulf_phonetic: "LAH-za shway"
+  ar_cognate_bridge: { source: tr, word: "lahza (moment)", relationship: loanword }
+  hi_phonetic: "ek MI-nut ru-KI-ye"
+  hi_cognate_bridge: { source: en, word: "minute", relationship: loanword }
+  ml_phonetic: "o-ru MI-nut nil-KU"
+  ml_cognate_bridge: { source: ta, word: "ஒரு நிமிடம் நில் (nil ~ nilku)", relationship: direct_cognate }
+
+- concept_id: c_w2_0005_finished_ready
+  domain: uae_office
+  ar_msa: "انتهى / جاهز"
+  ar_gulf_uae: "خلاص جاهز"
+  ar_gulf_phonetic: "kha-LAAS JAA-hiz"
+  ar_cognate_bridge: { source: tr, word: "halas / hazır", relationship: shared_root }
+  hi_phonetic: "tai-YAAR ho ga-YAA"
+  hi_cognate_bridge: { source: tr, word: "teyyar / hazır", note: "Indicates task or order completion." }
+  ml_phonetic: "theer-NNU / re-di AA-yi"
+  ml_cognate_bridge: { source: ta, word: "தீர்ந்துவிட்டது (theerndhu)", relationship: direct_cognate }
+
+- concept_id: c_w2_0006_thank_you
+  domain: uae_daily
+  ar_msa: "شكراً جزيلاً"
+  ar_gulf_uae: "مشكور ما قصرت"
+  ar_gulf_phonetic: "mash-KOOR maa gas-SART"
+  ar_cognate_bridge: { source: tr, word: "müteşekkir (grateful)", relationship: loanword }
+  hi_phonetic: "shu-KRI-yaa / DHAN-ya-vaad"
+  hi_cognate_bridge: { source: tr, word: "şükür (shukriya)", relationship: loanword }
+  ml_phonetic: "NAN-ni"
+  ml_cognate_bridge: { source: ta, word: "நன்றி (nandri -> nanni)", relationship: direct_cognate }
+
+- concept_id: c_w2_0007_where_is
+  domain: uae_daily
+  ar_msa: "أين؟"
+  ar_gulf_uae: "وين؟"
+  ar_gulf_phonetic: "wayn?"
+  ar_cognate_bridge: { source: en, word: "where", note: "UAE Gulf 'wayn' is universal instead of MSA 'ayna'." }
+  hi_phonetic: "ka-HAAN hai?"
+  hi_cognate_bridge: { source: en, word: "where is", note: "Pair with location noun before 'kahaan hai'." }
+  ml_phonetic: "e-vi-DE aa-nu?"
+  ml_cognate_bridge: { source: ta, word: "எங்கே / எவ்விடம் (evvidam -> evide)", relationship: direct_cognate }
+
+- concept_id: c_w2_0008_understand
+  domain: uae_office
+  ar_msa: "أفهم"
+  ar_gulf_uae: "فاهم عليك"
+  ar_gulf_phonetic: "FAA-him a-LAYK"
+  ar_cognate_bridge: { source: tr, word: "fehmetmek / mefhum", relationship: loanword }
+  hi_phonetic: "sa-MAJH ga-YAA"
+  hi_cognate_bridge: { source: en, word: "understood", note: "Polite office confirmation." }
+  ml_phonetic: "ma-na-si-LAA-yi"
+  ml_cognate_bridge: { source: ta, word: "மனதில் ஆனது (manasil aayi)", relationship: shared_root }
+
+- concept_id: c_w2_0009_good_excellent
+  domain: uae_daily
+  ar_msa: "ممتاز"
+  ar_gulf_uae: "زين / ممتاز"
+  ar_gulf_phonetic: "zayn / mum-TAAZ"
+  ar_cognate_bridge: { source: tr, word: "mümtaz (distinguished)", relationship: loanword }
+  hi_phonetic: "ba-HUT ach-CHAA"
+  hi_cognate_bridge: { source: en, word: "very good", note: "High-frequency everyday approval." }
+  ml_phonetic: "val-a-RE nal-LA-thu"
+  ml_cognate_bridge: { source: ta, word: "நல்லது (nallathu)", relationship: direct_cognate }
+
+- concept_id: c_w2_0010_time_appointment
+  domain: uae_office
+  ar_msa: "موعد / وقت"
+  ar_gulf_uae: "موعد"
+  ar_gulf_phonetic: "MAW-id / waqt"
+  ar_cognate_bridge: { source: tr, word: "vakit (time)", relationship: loanword }
+  hi_phonetic: "waqt / sa-MAY"
+  hi_cognate_bridge: { source: tr, word: "vakit (waqt)", relationship: loanword }
+  ml_phonetic: "sa-MA-yam"
+  ml_cognate_bridge: { source: ta, word: "சமயம் (samayam)", relationship: direct_cognate }
+
+- concept_id: c_w2_0011_work_job
+  domain: uae_office
+  ar_msa: "عمل"
+  ar_gulf_uae: "شغل"
+  ar_gulf_phonetic: "SHU-ghul"
+  ar_cognate_bridge: { source: tr, word: "meşgul (busy)", relationship: loanword }
+  hi_phonetic: "kaam"
+  hi_cognate_bridge: { source: ta, word: "கருமம் (shared root)", relationship: shared_root }
+  ml_phonetic: "jo-LI / pa-NI"
+  ml_cognate_bridge: { source: ta, word: "பணி / ஜோலி (pani)", relationship: direct_cognate }
+
+- concept_id: c_w2_0012_money_cash
+  domain: uae_daily
+  ar_msa: "نقود"
+  ar_gulf_uae: "فلوس"
+  ar_gulf_phonetic: "fi-LOOS"
+  ar_cognate_bridge: { source: tr, word: "nakit (cash) / kuruş", relationship: shared_root }
+  hi_phonetic: "PAI-se"
+  hi_cognate_bridge: { source: ta, word: "பைசா (paisa)", relationship: loanword }
+  ml_phonetic: "pa-NAM / kai-sh"
+  ml_cognate_bridge: { source: ta, word: "பணம் (panam)", relationship: direct_cognate }
+
+- concept_id: c_w2_0013_need_want
+  domain: uae_daily
+  ar_msa: "أريد / أحتاج"
+  ar_gulf_uae: "أبغي / أبا"
+  ar_gulf_phonetic: "AB-gha / a-BA"
+  ar_cognate_bridge: { source: tr, word: "ihtiyaç (need)", relationship: loanword }
+  hi_phonetic: "CHAA-hi-ye"
+  hi_cognate_bridge: { source: en, word: "needed", note: "Put object first: 'paani chaahiye'." }
+  ml_phonetic: "ve-NAM"
+  ml_cognate_bridge: { source: ta, word: "வேணும் (venum -> venam)", relationship: direct_cognate }
+
+- concept_id: c_w2_0014_dont_want
+  domain: uae_daily
+  ar_msa: "لا أريد"
+  ar_gulf_uae: "ما أبغي"
+  ar_gulf_phonetic: "MAA ab-gha"
+  ar_cognate_bridge: { source: en, word: "do not want", note: "Polite decline in shops." }
+  hi_phonetic: "na-HEEN chaa-hi-ye"
+  hi_cognate_bridge: { source: en, word: "not needed", note: "Direct negation of chaahiye." }
+  ml_phonetic: "ven-DA"
+  ml_cognate_bridge: { source: ta, word: "வேண்டாம் (vendaam -> venda)", relationship: direct_cognate }
+
+- concept_id: c_w2_0015_tomorrow
+  domain: uae_office
+  ar_msa: "غداً"
+  ar_gulf_uae: "باكر"
+  ar_gulf_phonetic: "BAA-chir / BAA-kir"
+  ar_cognate_bridge: { source: en, word: "tomorrow", note: "Emirati 'baachir' is key to recognize in UAE offices." }
+  hi_phonetic: "kal"
+  hi_cognate_bridge: { source: en, word: "tomorrow/yesterday", note: "Context & verb tense distinguish tomorrow vs yesterday." }
+  ml_phonetic: "naa-LE"
+  ml_cognate_bridge: { source: ta, word: "நாளை (naalai -> naale)", relationship: direct_cognate }

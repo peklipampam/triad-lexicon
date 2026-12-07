@@ -1,0 +1,2723 @@
+[
+  {
+    "sense_id": "s_l_ar_بكم_هذا؟_01",
+    "lemma_id": "l_ar_بكم_هذا؟",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'How Much' (MSA: كم السعر؟)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 580,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_uae_01",
+    "lemma_id": "l_en_uae",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): UAE",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_spoken_01",
+    "lemma_id": "l_en_spoken",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): spoken",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_equivalent_01",
+    "lemma_id": "l_en_equivalent",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): equivalent",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_for_01",
+    "lemma_id": "l_en_for",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): for",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_how_01",
+    "lemma_id": "l_en_how",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): How",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_much_01",
+    "lemma_id": "l_en_much",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Much",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_بكم_01",
+    "lemma_id": "l_ar_بكم",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): بكم",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_هذا؟_01",
+    "lemma_id": "l_ar_هذا؟",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): هذا؟",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ye_KIT_ne_ka_hai_01",
+    "lemma_id": "l_hi_ye_KIT_ne_ka_hai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'How Much'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 1160,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_everyday_01",
+    "lemma_id": "l_en_everyday",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Everyday",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_hindi_01",
+    "lemma_id": "l_en_hindi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Hindi",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_expression_01",
+    "lemma_id": "l_en_expression",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): expression",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ye_01",
+    "lemma_id": "l_hi_ye",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ye",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_KIT_01",
+    "lemma_id": "l_hi_KIT",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): KIT",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ne_01",
+    "lemma_id": "l_hi_ne",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ne",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ka_01",
+    "lemma_id": "l_hi_ka",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ka",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_hai_01",
+    "lemma_id": "l_hi_hai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): hai",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_i_thu_ETH_ra_roo_ba_01",
+    "lemma_id": "l_ml_i_thu_ETH_ra_roo_ba",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'How Much'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 1740,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_malayalam_01",
+    "lemma_id": "l_en_malayalam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Malayalam",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_i_01",
+    "lemma_id": "l_ml_i",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): i",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_thu_01",
+    "lemma_id": "l_ml_thu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): thu",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ETH_01",
+    "lemma_id": "l_ml_ETH",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ETH",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ra_01",
+    "lemma_id": "l_ml_ra",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ra",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_roo_01",
+    "lemma_id": "l_ml_roo",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): roo",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ba_01",
+    "lemma_id": "l_ml_ba",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ba",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_ما_في_مشكلة_01",
+    "lemma_id": "l_ar_ما_في_مشكلة",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'No Problem' (MSA: لا مشكلة)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 2900,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_no_01",
+    "lemma_id": "l_en_no",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): No",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_problem_01",
+    "lemma_id": "l_en_problem",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Problem",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_ما_01",
+    "lemma_id": "l_ar_ما",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): ما",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_في_01",
+    "lemma_id": "l_ar_في",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): في",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_مشكلة_01",
+    "lemma_id": "l_ar_مشكلة",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): مشكلة",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_KOI_baat_na_HEEN_01",
+    "lemma_id": "l_hi_KOI_baat_na_HEEN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'No Problem'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 3480,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_KOI_01",
+    "lemma_id": "l_hi_KOI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): KOI",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_baat_01",
+    "lemma_id": "l_hi_baat",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): baat",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_na_01",
+    "lemma_id": "l_hi_na",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): na",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_HEEN_01",
+    "lemma_id": "l_hi_HEEN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): HEEN",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_KU_zhap_pam_il_LA_01",
+    "lemma_id": "l_ml_KU_zhap_pam_il_LA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'No Problem'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 4060,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_KU_01",
+    "lemma_id": "l_ml_KU",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): KU",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_zhap_01",
+    "lemma_id": "l_ml_zhap",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): zhap",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_pam_01",
+    "lemma_id": "l_ml_pam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): pam",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_il_01",
+    "lemma_id": "l_ml_il",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): il",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_LA_01",
+    "lemma_id": "l_ml_LA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): LA",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_الحين_01",
+    "lemma_id": "l_ar_الحين",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Right Now' (MSA: الآن)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 5220,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_right_01",
+    "lemma_id": "l_en_right",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Right",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_now_01",
+    "lemma_id": "l_en_now",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Now",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_a_BHEE_01",
+    "lemma_id": "l_hi_a_BHEE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Right Now'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 5800,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_a_01",
+    "lemma_id": "l_hi_a",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): a",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_BHEE_01",
+    "lemma_id": "l_hi_BHEE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): BHEE",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ip_PO_01",
+    "lemma_id": "l_ml_ip_PO",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Right Now'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 6380,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_ip_01",
+    "lemma_id": "l_ml_ip",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ip",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_PO_01",
+    "lemma_id": "l_ml_PO",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): PO",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_لحظة_شوي_01",
+    "lemma_id": "l_ar_لحظة_شوي",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Wait A Moment' (MSA: انتظر لحظة)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 7540,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_wait_01",
+    "lemma_id": "l_en_wait",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Wait",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_a_01",
+    "lemma_id": "l_en_a",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): A",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_moment_01",
+    "lemma_id": "l_en_moment",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Moment",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_لحظة_01",
+    "lemma_id": "l_ar_لحظة",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): لحظة",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_شوي_01",
+    "lemma_id": "l_ar_شوي",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): شوي",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ek_MI_nut_ru_KI_ye_01",
+    "lemma_id": "l_hi_ek_MI_nut_ru_KI_ye",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Wait A Moment'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 8120,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_ek_01",
+    "lemma_id": "l_hi_ek",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ek",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_MI_01",
+    "lemma_id": "l_hi_MI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): MI",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_nut_01",
+    "lemma_id": "l_hi_nut",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): nut",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ru_01",
+    "lemma_id": "l_hi_ru",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ru",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_KI_01",
+    "lemma_id": "l_hi_KI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): KI",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_o_ru_MI_nut_nil_KU_01",
+    "lemma_id": "l_ml_o_ru_MI_nut_nil_KU",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Wait A Moment'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 8700,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_o_01",
+    "lemma_id": "l_ml_o",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): o",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ru_01",
+    "lemma_id": "l_ml_ru",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ru",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_MI_01",
+    "lemma_id": "l_ml_MI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): MI",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_nut_01",
+    "lemma_id": "l_ml_nut",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): nut",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_nil_01",
+    "lemma_id": "l_ml_nil",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): nil",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_خلاص_جاهز_01",
+    "lemma_id": "l_ar_خلاص_جاهز",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Finished Ready' (MSA: انتهى / جاهز)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 9860,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_finished_01",
+    "lemma_id": "l_en_finished",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Finished",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_ready_01",
+    "lemma_id": "l_en_ready",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Ready",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_خلاص_01",
+    "lemma_id": "l_ar_خلاص",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): خلاص",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_جاهز_01",
+    "lemma_id": "l_ar_جاهز",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): جاهز",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_tai_YAAR_ho_ga_YAA_01",
+    "lemma_id": "l_hi_tai_YAAR_ho_ga_YAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Finished Ready'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 10440,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_tai_01",
+    "lemma_id": "l_hi_tai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): tai",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_YAAR_01",
+    "lemma_id": "l_hi_YAAR",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): YAAR",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ho_01",
+    "lemma_id": "l_hi_ho",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ho",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ga_01",
+    "lemma_id": "l_hi_ga",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ga",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_YAA_01",
+    "lemma_id": "l_hi_YAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): YAA",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_theer_NNU_re_di_AA_yi_01",
+    "lemma_id": "l_ml_theer_NNU_re_di_AA_yi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Finished Ready'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 11020,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_theer_01",
+    "lemma_id": "l_ml_theer",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): theer",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_NNU_01",
+    "lemma_id": "l_ml_NNU",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): NNU",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_re_01",
+    "lemma_id": "l_ml_re",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): re",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_di_01",
+    "lemma_id": "l_ml_di",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): di",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_AA_01",
+    "lemma_id": "l_ml_AA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): AA",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_yi_01",
+    "lemma_id": "l_ml_yi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): yi",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_مشكور_ما_قصرت_01",
+    "lemma_id": "l_ar_مشكور_ما_قصرت",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Thank You' (MSA: شكراً جزيلاً)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 12180,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_thank_01",
+    "lemma_id": "l_en_thank",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Thank",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_you_01",
+    "lemma_id": "l_en_you",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): You",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_مشكور_01",
+    "lemma_id": "l_ar_مشكور",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): مشكور",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_قصرت_01",
+    "lemma_id": "l_ar_قصرت",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): قصرت",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_shu_KRI_yaa_DHAN_ya_vaad_01",
+    "lemma_id": "l_hi_shu_KRI_yaa_DHAN_ya_vaad",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Thank You'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 12760,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_shu_01",
+    "lemma_id": "l_hi_shu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): shu",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_KRI_01",
+    "lemma_id": "l_hi_KRI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): KRI",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_yaa_01",
+    "lemma_id": "l_hi_yaa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): yaa",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_DHAN_01",
+    "lemma_id": "l_hi_DHAN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): DHAN",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ya_01",
+    "lemma_id": "l_hi_ya",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ya",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_vaad_01",
+    "lemma_id": "l_hi_vaad",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): vaad",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_NAN_ni_01",
+    "lemma_id": "l_ml_NAN_ni",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Thank You'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 13340,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_NAN_01",
+    "lemma_id": "l_ml_NAN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): NAN",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ni_01",
+    "lemma_id": "l_ml_ni",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ni",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_وين؟_01",
+    "lemma_id": "l_ar_وين؟",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Where Is' (MSA: أين؟)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 14500,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_where_01",
+    "lemma_id": "l_en_where",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Where",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_is_01",
+    "lemma_id": "l_en_is",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Is",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ka_HAAN_hai_01",
+    "lemma_id": "l_hi_ka_HAAN_hai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Where Is'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 15080,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_HAAN_01",
+    "lemma_id": "l_hi_HAAN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): HAAN",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_e_vi_DE_aa_nu_01",
+    "lemma_id": "l_ml_e_vi_DE_aa_nu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Where Is'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 15660,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_e_01",
+    "lemma_id": "l_ml_e",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): e",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_vi_01",
+    "lemma_id": "l_ml_vi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): vi",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_DE_01",
+    "lemma_id": "l_ml_DE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): DE",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_aa_01",
+    "lemma_id": "l_ml_aa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): aa",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_nu_01",
+    "lemma_id": "l_ml_nu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): nu",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_فاهم_عليك_01",
+    "lemma_id": "l_ar_فاهم_عليك",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Understand' (MSA: أفهم)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 16820,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_understand_01",
+    "lemma_id": "l_en_understand",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Understand",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_فاهم_01",
+    "lemma_id": "l_ar_فاهم",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): فاهم",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_عليك_01",
+    "lemma_id": "l_ar_عليك",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): عليك",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_sa_MAJH_ga_YAA_01",
+    "lemma_id": "l_hi_sa_MAJH_ga_YAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Understand'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 17400,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_sa_01",
+    "lemma_id": "l_hi_sa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): sa",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_MAJH_01",
+    "lemma_id": "l_hi_MAJH",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): MAJH",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ma_na_si_LAA_yi_01",
+    "lemma_id": "l_ml_ma_na_si_LAA_yi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Understand'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 17980,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_ma_01",
+    "lemma_id": "l_ml_ma",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ma",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_na_01",
+    "lemma_id": "l_ml_na",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): na",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_si_01",
+    "lemma_id": "l_ml_si",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): si",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_LAA_01",
+    "lemma_id": "l_ml_LAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): LAA",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_زين_ممتاز_01",
+    "lemma_id": "l_ar_زين_ممتاز",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Good Excellent' (MSA: ممتاز)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 19140,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_good_01",
+    "lemma_id": "l_en_good",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Good",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_excellent_01",
+    "lemma_id": "l_en_excellent",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Excellent",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_زين_01",
+    "lemma_id": "l_ar_زين",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): زين",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_ممتاز_01",
+    "lemma_id": "l_ar_ممتاز",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): ممتاز",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ba_HUT_ach_CHAA_01",
+    "lemma_id": "l_hi_ba_HUT_ach_CHAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Good Excellent'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 19720,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_ba_01",
+    "lemma_id": "l_hi_ba",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ba",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_HUT_01",
+    "lemma_id": "l_hi_HUT",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): HUT",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_ach_01",
+    "lemma_id": "l_hi_ach",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): ach",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_CHAA_01",
+    "lemma_id": "l_hi_CHAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): CHAA",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_val_a_RE_nal_LA_thu_01",
+    "lemma_id": "l_ml_val_a_RE_nal_LA_thu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Good Excellent'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 20300,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_val_01",
+    "lemma_id": "l_ml_val",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): val",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_a_01",
+    "lemma_id": "l_ml_a",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): a",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_RE_01",
+    "lemma_id": "l_ml_RE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): RE",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_nal_01",
+    "lemma_id": "l_ml_nal",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): nal",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_موعد_01",
+    "lemma_id": "l_ar_موعد",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Time Appointment' (MSA: موعد / وقت)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 21460,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_time_01",
+    "lemma_id": "l_en_time",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Time",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_appointment_01",
+    "lemma_id": "l_en_appointment",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Appointment",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_waqt_sa_MAY_01",
+    "lemma_id": "l_hi_waqt_sa_MAY",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Time Appointment'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 22040,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_waqt_01",
+    "lemma_id": "l_hi_waqt",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): waqt",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_MAY_01",
+    "lemma_id": "l_hi_MAY",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): MAY",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_sa_MA_yam_01",
+    "lemma_id": "l_ml_sa_MA_yam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Time Appointment'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 22620,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_sa_01",
+    "lemma_id": "l_ml_sa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): sa",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_MA_01",
+    "lemma_id": "l_ml_MA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): MA",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_yam_01",
+    "lemma_id": "l_ml_yam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): yam",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_شغل_01",
+    "lemma_id": "l_ar_شغل",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Work Job' (MSA: عمل)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 23780,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_work_01",
+    "lemma_id": "l_en_work",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Work",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_job_01",
+    "lemma_id": "l_en_job",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Job",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_kaam_01",
+    "lemma_id": "l_hi_kaam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Work Job'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 24360,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_jo_LI_pa_NI_01",
+    "lemma_id": "l_ml_jo_LI_pa_NI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Work Job'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 24940,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_jo_01",
+    "lemma_id": "l_ml_jo",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): jo",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_LI_01",
+    "lemma_id": "l_ml_LI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): LI",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_pa_01",
+    "lemma_id": "l_ml_pa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): pa",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_NI_01",
+    "lemma_id": "l_ml_NI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): NI",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_فلوس_01",
+    "lemma_id": "l_ar_فلوس",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Money Cash' (MSA: نقود)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 26100,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_money_01",
+    "lemma_id": "l_en_money",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Money",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_cash_01",
+    "lemma_id": "l_en_cash",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Cash",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_PAI_se_01",
+    "lemma_id": "l_hi_PAI_se",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Money Cash'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 26680,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_PAI_01",
+    "lemma_id": "l_hi_PAI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): PAI",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_se_01",
+    "lemma_id": "l_hi_se",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): se",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_pa_NAM_kai_sh_01",
+    "lemma_id": "l_ml_pa_NAM_kai_sh",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Money Cash'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 27260,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_NAM_01",
+    "lemma_id": "l_ml_NAM",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): NAM",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_kai_01",
+    "lemma_id": "l_ml_kai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): kai",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_sh_01",
+    "lemma_id": "l_ml_sh",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): sh",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_ابغي_ابا_01",
+    "lemma_id": "l_ar_ابغي_ابا",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Need Want' (MSA: أريد / أحتاج)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 28420,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_need_01",
+    "lemma_id": "l_en_need",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Need",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_en_want_01",
+    "lemma_id": "l_en_want",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Want",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_ابغي_01",
+    "lemma_id": "l_ar_ابغي",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): أبغي",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_ابا_01",
+    "lemma_id": "l_ar_ابا",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (AR): أبا",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_CHAA_hi_ye_01",
+    "lemma_id": "l_hi_CHAA_hi_ye",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Need Want'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 29000,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_hi_01",
+    "lemma_id": "l_hi_hi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): hi",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ve_NAM_01",
+    "lemma_id": "l_ml_ve_NAM",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Need Want'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 29580,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_ve_01",
+    "lemma_id": "l_ml_ve",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ve",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_ما_ابغي_01",
+    "lemma_id": "l_ar_ما_ابغي",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Dont Want' (MSA: لا أريد)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 30740,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_dont_01",
+    "lemma_id": "l_en_dont",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Dont",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_na_HEEN_chaa_hi_ye_01",
+    "lemma_id": "l_hi_na_HEEN_chaa_hi_ye",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Dont Want'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 31320,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_hi_chaa_01",
+    "lemma_id": "l_hi_chaa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (HI): chaa",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_ven_DA_01",
+    "lemma_id": "l_ml_ven_DA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Dont Want'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 31900,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_ven_01",
+    "lemma_id": "l_ml_ven",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): ven",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_DA_01",
+    "lemma_id": "l_ml_DA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): DA",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ar_باكر_01",
+    "lemma_id": "l_ar_باكر",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "UAE Gulf Arabic for 'Tomorrow' (MSA: غداً)",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 33060,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_en_tomorrow_01",
+    "lemma_id": "l_en_tomorrow",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (EN): Tomorrow",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_hi_kal_01",
+    "lemma_id": "l_hi_kal",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken UAE Hindi for 'Tomorrow'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 33640,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_naa_LE_01",
+    "lemma_id": "l_ml_naa_LE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spoken Malayalam for 'Tomorrow'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 34220,
+      "duration_ms": 580
+    }
+  },
+  {
+    "sense_id": "s_l_ml_naa_01",
+    "lemma_id": "l_ml_naa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): naa",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  },
+  {
+    "sense_id": "s_l_ml_LE_01",
+    "lemma_id": "l_ml_LE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 2 lexical token (ML): LE",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ]
+  }
+]

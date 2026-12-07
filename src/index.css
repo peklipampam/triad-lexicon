@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0b0f19;
+    color: #f1f5f9;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.token-word {
+  @apply cursor-pointer rounded px-0.5 transition-colors hover:bg-sky-500/20 active:bg-sky-500/30;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: rgba(148, 163, 184, 0.55);
+  text-underline-offset: 4px;
+}
+
+.token-phrase {
+  @apply cursor-pointer rounded px-0.5 transition-colors hover:bg-amber-500/20 active:bg-amber-500/30;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-color: rgba(245, 158, 11, 0.8);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}

@@ -1,0 +1,32 @@
+{
+  "pack_id": "w3_si_fr_es_zh",
+  "schema_version": 1,
+  "content_version": "2.0.0-wave3",
+  "wave": 3,
+  "languages": [
+    "si",
+    "fr",
+    "es",
+    "zh"
+  ],
+  "concept_count": 8,
+  "lemma_count": 64,
+  "total_bytes": 203910,
+  "sha256": "6e61d74e4cec1f0091c95f98f747209f4064e306dd651f5d37f233cca19da83e",
+  "storage_format": "json_static_m1",
+  "files": {
+    "data_file": "concepts.json",
+    "lemmas_file": "lemmas.json",
+    "senses_file": "senses.json",
+    "phrases_file": "phrases.json",
+    "audio_sprites": [
+      {
+        "file": "audio/w3_si_fr_es_zh_sprite_001.opus",
+        "bytes": 56388,
+        "sha256": "4f4b068a462a02bfe725b183b50a53ed6822c86731d04104bec50db2090d811f"
+      }
+    ],
+    "webp_bundle_index": "webp_index.json"
+  },
+  "built_at_iso": "2026-12-07T10:41:13.066308+00:00"
+}

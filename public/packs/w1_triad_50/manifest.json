@@ -1,0 +1,31 @@
+{
+  "pack_id": "pack_w1_triad_50",
+  "schema_version": 1,
+  "content_version": "1.1.0",
+  "wave": 1,
+  "languages": [
+    "ta",
+    "en",
+    "tr"
+  ],
+  "concept_count": 50,
+  "lemma_count": 1465,
+  "total_bytes": 3036571,
+  "sha256": "77bc940eef97dded599a45392379017a66b5182581e728a78b98e9ab1a1c7823",
+  "storage_format": "json_static_m1",
+  "files": {
+    "data_file": "data/concepts.json",
+    "lemmas_file": "data/lemmas.json",
+    "senses_file": "data/senses.json",
+    "phrases_file": "data/phrases.json",
+    "audio_sprites": [
+      {
+        "file": "audio/w1_triad_50_01.opus",
+        "bytes": 336625,
+        "sha256": "480bb0b40c2c228db00d73817578162a3b9982f303178d38566902f1f2255607"
+      }
+    ],
+    "webp_bundle_index": "data/webp_index.json"
+  },
+  "built_at_iso": "2026-12-07T10:13:56.147179+00:00"
+}

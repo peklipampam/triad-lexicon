@@ -1,0 +1,115 @@
+# Triad Lexicon — Wave 3 Heritage & Global Seed YAML (Starter Concepts)
+# Languages: Sinhala (Native script), French & Spanish (Real spelling + phonetic + EN cognate bridge),
+#            Mandarin Chinese (Tone-numbered Pinyin + tone_pattern array)
+
+- concept_id: c_w3_0001_hello_peace
+  si_script: "ආයුබෝවන්"
+  si_phonetic: "aa-yu-BO-wan"
+  si_cognate_bridge: { source: ta, word: "ஆயுள் (aayul = long life)", relationship: shared_root }
+  fr_spelling: "bonjour"
+  fr_phonetic: "bohn-ZHOOR"
+  fr_cognate_bridge: { source: en, word: "journal (jour = day)", relationship: shared_root }
+  es_spelling: "buenos días"
+  es_phonetic: "BWEH-nos DEE-ahs"
+  es_cognate_bridge: { source: en, word: "bonus / diary", relationship: shared_root }
+  zh_pinyin_toned: "nǐ hǎo"
+  zh_pinyin_numbered: "ni3 hao3"
+  zh_tone_pattern: [3, 3]
+
+- concept_id: c_w3_0002_thank_you
+  si_script: "ස්තුතියි"
+  si_phonetic: "sthu-THI-yi"
+  si_cognate_bridge: { source: ta, word: "துதி (thuthi = praise/thanks)", relationship: shared_root }
+  fr_spelling: "merci beaucoup"
+  fr_phonetic: "mehr-SEE boh-KOO"
+  fr_cognate_bridge: { source: en, word: "mercy (origin: reward/thanks)", relationship: shared_root }
+  es_spelling: "muchas gracias"
+  es_phonetic: "MOO-chas GRAH-syahs"
+  es_cognate_bridge: { source: en, word: "grace / gratitude", relationship: direct_cognate }
+  zh_pinyin_toned: "xièxie"
+  zh_pinyin_numbered: "xie4 xie5"
+  zh_tone_pattern: [4, 5]
+
+- concept_id: c_w3_0003_understand
+  si_script: "තේරෙනවා"
+  si_phonetic: "the-re-na-WAA"
+  si_cognate_bridge: { source: ta, word: "தெரியும் (theriyum)", relationship: shared_root }
+  fr_spelling: "comprendre"
+  fr_phonetic: "kohm-PRAHN-druh"
+  fr_cognate_bridge: { source: en, word: "comprehend", relationship: direct_cognate }
+  es_spelling: "comprender"
+  es_phonetic: "kohm-pren-DEHR"
+  es_cognate_bridge: { source: en, word: "comprehend", relationship: direct_cognate }
+  zh_pinyin_toned: "míngbai"
+  zh_pinyin_numbered: "ming2 bai5"
+  zh_tone_pattern: [2, 5]
+
+- concept_id: c_w3_0004_important
+  si_script: "වැදගත්"
+  si_phonetic: "va-da-GATH"
+  si_cognate_bridge: { source: en, word: "important", note: "Everyday Sri Lankan Sinhala core adjective." }
+  fr_spelling: "essentiel"
+  fr_phonetic: "eh-sahn-SYEL"
+  fr_cognate_bridge: { source: en, word: "essential", relationship: direct_cognate }
+  es_spelling: "imprescindible"
+  es_phonetic: "eem-pres-seen-DEE-bleh"
+  es_cognate_bridge: { source: en, word: "indispensable", relationship: shared_root }
+  zh_pinyin_toned: "zhòngyào"
+  zh_pinyin_numbered: "zhong4 yao4"
+  zh_tone_pattern: [4, 4]
+
+- concept_id: c_w3_0005_water
+  si_script: "වතුර"
+  si_phonetic: "wa-THU-ra"
+  si_cognate_bridge: { source: ta, word: "தண்ணீர் (everyday pair)", note: "Sri Lanka daily essential." }
+  fr_spelling: "eau"
+  fr_phonetic: "oh"
+  fr_cognate_bridge: { source: en, word: "eau de parfum", relationship: loanword }
+  es_spelling: "agua"
+  es_phonetic: "AH-gwah"
+  es_cognate_bridge: { source: en, word: "aquatic / aquarium", relationship: direct_cognate }
+  zh_pinyin_toned: "shuǐ"
+  zh_pinyin_numbered: "shui3"
+  zh_tone_pattern: [3]
+
+- concept_id: c_w3_0006_question
+  si_script: "ප්‍රශ්නය"
+  si_phonetic: "prash-NA-ya"
+  si_cognate_bridge: { source: ta, word: "பிரச்சினை (pirachinai)", relationship: direct_cognate }
+  fr_spelling: "question"
+  fr_phonetic: "kes-TYOHN"
+  fr_cognate_bridge: { source: en, word: "question", relationship: direct_cognate }
+  es_spelling: "pregunta"
+  es_phonetic: "preh-GOON-tah"
+  es_cognate_bridge: { source: en, word: "question / ask", note: "False-friend alert: 'cuestión' means issue/matter, not question." }
+  zh_pinyin_toned: "wèntí"
+  zh_pinyin_numbered: "wen4 ti2"
+  zh_tone_pattern: [4, 2]
+
+- concept_id: c_w3_0007_time
+  si_script: "වෙලාව"
+  si_phonetic: "we-LAA-wa"
+  si_cognate_bridge: { source: ta, word: "வேளை (velai)", relationship: direct_cognate }
+  fr_spelling: "temps"
+  fr_phonetic: "tahn"
+  fr_cognate_bridge: { source: en, word: "temporal / tempo", relationship: direct_cognate }
+  es_spelling: "tiempo"
+  es_phonetic: "TYEM-poh"
+  es_cognate_bridge: { source: en, word: "tempo / temporary", relationship: direct_cognate }
+  zh_pinyin_toned: "shíjiān"
+  zh_pinyin_numbered: "shi2 jian1"
+  zh_tone_pattern: [2, 1]
+
+- concept_id: c_w3_0008_work
+  si_script: "වැඩ"
+  si_phonetic: "va-DA"
+  si_cognate_bridge: { source: ta, word: "வேலை (velai)", note: "Everyday Sri Lankan Sinhala." }
+  fr_spelling: "travail"
+  fr_phonetic: "tra-VYE"
+  fr_cognate_bridge: { source: en, word: "travail", relationship: direct_cognate }
+  es_spelling: "trabajo"
+  es_phonetic: "trah-BAH-hoh"
+  es_cognate_bridge: { source: en, word: "travail", relationship: shared_root }
+  zh_pinyin_toned: "gōngzuò"
+  zh_pinyin_numbered: "gong1 zuo4"
+  zh_tone_pattern: [1, 4]

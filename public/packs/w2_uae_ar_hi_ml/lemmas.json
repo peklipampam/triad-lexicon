@@ -1,0 +1,1763 @@
+[
+  {
+    "lemma_id": "l_ar_بكم_هذا؟",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "بكم هذا؟",
+    "headword_norm": "بكم هذا؟",
+    "phonetic_guide": "bi-KAM haa-dha?",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 580,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_uae",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "UAE",
+    "headword_norm": "uae",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_spoken",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "spoken",
+    "headword_norm": "spoken",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_equivalent",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "equivalent",
+    "headword_norm": "equivalent",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_for",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "for",
+    "headword_norm": "for",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_how",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "How",
+    "headword_norm": "how",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_much",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Much",
+    "headword_norm": "much",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_بكم",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "بكم",
+    "headword_norm": "بكم",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_هذا؟",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "هذا؟",
+    "headword_norm": "هذا؟",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ye_KIT_ne_ka_hai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ye KIT-ne ka hai?",
+    "headword_norm": "ye KIT-ne ka hai?",
+    "phonetic_guide": "ye KIT-ne ka hai?",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 1160,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_everyday",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Everyday",
+    "headword_norm": "everyday",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_hindi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Hindi",
+    "headword_norm": "hindi",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_expression",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "expression",
+    "headword_norm": "expression",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ye",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ye",
+    "headword_norm": "ye",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_KIT",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "KIT",
+    "headword_norm": "KIT",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ne",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ne",
+    "headword_norm": "ne",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ka",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ka",
+    "headword_norm": "ka",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_hai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "hai",
+    "headword_norm": "hai",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_i_thu_ETH_ra_roo_ba",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "i-thu ETH-ra roo-ba?",
+    "headword_norm": "i-thu ETH-ra roo-ba?",
+    "phonetic_guide": "i-thu ETH-ra roo-ba?",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 1740,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_malayalam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Malayalam",
+    "headword_norm": "malayalam",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_i",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "i",
+    "headword_norm": "i",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_thu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "thu",
+    "headword_norm": "thu",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ETH",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ETH",
+    "headword_norm": "ETH",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ra",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ra",
+    "headword_norm": "ra",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_roo",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "roo",
+    "headword_norm": "roo",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ba",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ba",
+    "headword_norm": "ba",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_ما_في_مشكلة",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "ما في مشكلة",
+    "headword_norm": "ما في مشكلة",
+    "phonetic_guide": "MAA-fi MUSH-ki-la",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 2900,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_no",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "No",
+    "headword_norm": "no",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_problem",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Problem",
+    "headword_norm": "problem",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_ما",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "ما",
+    "headword_norm": "ما",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_في",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "في",
+    "headword_norm": "في",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_مشكلة",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "مشكلة",
+    "headword_norm": "مشكلة",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_KOI_baat_na_HEEN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "KOI baat na-HEEN",
+    "headword_norm": "KOI baat na-HEEN",
+    "phonetic_guide": "KOI baat na-HEEN",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 3480,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_KOI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "KOI",
+    "headword_norm": "KOI",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_baat",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "baat",
+    "headword_norm": "baat",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_na",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "na",
+    "headword_norm": "na",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_HEEN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "HEEN",
+    "headword_norm": "HEEN",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_KU_zhap_pam_il_LA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "KU-zhap-pam il-LA",
+    "headword_norm": "KU-zhap-pam il-LA",
+    "phonetic_guide": "KU-zhap-pam il-LA",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 4060,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_KU",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "KU",
+    "headword_norm": "KU",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_zhap",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "zhap",
+    "headword_norm": "zhap",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_pam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "pam",
+    "headword_norm": "pam",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_il",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "il",
+    "headword_norm": "il",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_LA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "LA",
+    "headword_norm": "LA",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_الحين",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "الحين",
+    "headword_norm": "الحين",
+    "phonetic_guide": "al-HEEN",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 5220,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_right",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Right",
+    "headword_norm": "right",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_now",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Now",
+    "headword_norm": "now",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_a_BHEE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "a-BHEE",
+    "headword_norm": "a-BHEE",
+    "phonetic_guide": "a-BHEE",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 5800,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_a",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "a",
+    "headword_norm": "a",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_BHEE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "BHEE",
+    "headword_norm": "BHEE",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ip_PO",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ip-PO",
+    "headword_norm": "ip-PO",
+    "phonetic_guide": "ip-PO",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 6380,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_ip",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ip",
+    "headword_norm": "ip",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_PO",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "PO",
+    "headword_norm": "PO",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_لحظة_شوي",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "لحظة شوي",
+    "headword_norm": "لحظة شوي",
+    "phonetic_guide": "LAH-za shway",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 7540,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_wait",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Wait",
+    "headword_norm": "wait",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_a",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "A",
+    "headword_norm": "a",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_moment",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Moment",
+    "headword_norm": "moment",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_لحظة",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "لحظة",
+    "headword_norm": "لحظة",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_شوي",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "شوي",
+    "headword_norm": "شوي",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ek_MI_nut_ru_KI_ye",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ek MI-nut ru-KI-ye",
+    "headword_norm": "ek MI-nut ru-KI-ye",
+    "phonetic_guide": "ek MI-nut ru-KI-ye",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 8120,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_ek",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ek",
+    "headword_norm": "ek",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_MI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "MI",
+    "headword_norm": "MI",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_nut",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "nut",
+    "headword_norm": "nut",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ru",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ru",
+    "headword_norm": "ru",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_KI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "KI",
+    "headword_norm": "KI",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_o_ru_MI_nut_nil_KU",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "o-ru MI-nut nil-KU",
+    "headword_norm": "o-ru MI-nut nil-KU",
+    "phonetic_guide": "o-ru MI-nut nil-KU",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 8700,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_o",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "o",
+    "headword_norm": "o",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ru",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ru",
+    "headword_norm": "ru",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_MI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "MI",
+    "headword_norm": "MI",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_nut",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "nut",
+    "headword_norm": "nut",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_nil",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "nil",
+    "headword_norm": "nil",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_خلاص_جاهز",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "خلاص جاهز",
+    "headword_norm": "خلاص جاهز",
+    "phonetic_guide": "kha-LAAS JAA-hiz",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 9860,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_finished",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Finished",
+    "headword_norm": "finished",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_ready",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Ready",
+    "headword_norm": "ready",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_خلاص",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "خلاص",
+    "headword_norm": "خلاص",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_جاهز",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "جاهز",
+    "headword_norm": "جاهز",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_tai_YAAR_ho_ga_YAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "tai-YAAR ho ga-YAA",
+    "headword_norm": "tai-YAAR ho ga-YAA",
+    "phonetic_guide": "tai-YAAR ho ga-YAA",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 10440,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_tai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "tai",
+    "headword_norm": "tai",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_YAAR",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "YAAR",
+    "headword_norm": "YAAR",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ho",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ho",
+    "headword_norm": "ho",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ga",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ga",
+    "headword_norm": "ga",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_YAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "YAA",
+    "headword_norm": "YAA",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_theer_NNU_re_di_AA_yi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "theer-NNU / re-di AA-yi",
+    "headword_norm": "theer-NNU / re-di AA-yi",
+    "phonetic_guide": "theer-NNU / re-di AA-yi",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 11020,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_theer",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "theer",
+    "headword_norm": "theer",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_NNU",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "NNU",
+    "headword_norm": "NNU",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_re",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "re",
+    "headword_norm": "re",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_di",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "di",
+    "headword_norm": "di",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_AA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "AA",
+    "headword_norm": "AA",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_yi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "yi",
+    "headword_norm": "yi",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_مشكور_ما_قصرت",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "مشكور ما قصرت",
+    "headword_norm": "مشكور ما قصرت",
+    "phonetic_guide": "mash-KOOR maa gas-SART",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 12180,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_thank",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Thank",
+    "headword_norm": "thank",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_you",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "You",
+    "headword_norm": "you",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_مشكور",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "مشكور",
+    "headword_norm": "مشكور",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_قصرت",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "قصرت",
+    "headword_norm": "قصرت",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_shu_KRI_yaa_DHAN_ya_vaad",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "shu-KRI-yaa / DHAN-ya-vaad",
+    "headword_norm": "shu-KRI-yaa / DHAN-ya-vaad",
+    "phonetic_guide": "shu-KRI-yaa / DHAN-ya-vaad",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 12760,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_shu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "shu",
+    "headword_norm": "shu",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_KRI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "KRI",
+    "headword_norm": "KRI",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_yaa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "yaa",
+    "headword_norm": "yaa",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_DHAN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "DHAN",
+    "headword_norm": "DHAN",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ya",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ya",
+    "headword_norm": "ya",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_vaad",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "vaad",
+    "headword_norm": "vaad",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_NAN_ni",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "NAN-ni",
+    "headword_norm": "NAN-ni",
+    "phonetic_guide": "NAN-ni",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 13340,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_NAN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "NAN",
+    "headword_norm": "NAN",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ni",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ni",
+    "headword_norm": "ni",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_وين؟",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "وين؟",
+    "headword_norm": "وين؟",
+    "phonetic_guide": "wayn?",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 14500,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_where",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Where",
+    "headword_norm": "where",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_is",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Is",
+    "headword_norm": "is",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ka_HAAN_hai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ka-HAAN hai?",
+    "headword_norm": "ka-HAAN hai?",
+    "phonetic_guide": "ka-HAAN hai?",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 15080,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_HAAN",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "HAAN",
+    "headword_norm": "HAAN",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_e_vi_DE_aa_nu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "e-vi-DE aa-nu?",
+    "headword_norm": "e-vi-DE aa-nu?",
+    "phonetic_guide": "e-vi-DE aa-nu?",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 15660,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_e",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "e",
+    "headword_norm": "e",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_vi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "vi",
+    "headword_norm": "vi",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_DE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "DE",
+    "headword_norm": "DE",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_aa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "aa",
+    "headword_norm": "aa",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_nu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "nu",
+    "headword_norm": "nu",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_فاهم_عليك",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "فاهم عليك",
+    "headword_norm": "فاهم عليك",
+    "phonetic_guide": "FAA-him a-LAYK",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 16820,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_understand",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Understand",
+    "headword_norm": "understand",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_فاهم",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "فاهم",
+    "headword_norm": "فاهم",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_عليك",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "عليك",
+    "headword_norm": "عليك",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_sa_MAJH_ga_YAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "sa-MAJH ga-YAA",
+    "headword_norm": "sa-MAJH ga-YAA",
+    "phonetic_guide": "sa-MAJH ga-YAA",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 17400,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_sa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "sa",
+    "headword_norm": "sa",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_MAJH",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "MAJH",
+    "headword_norm": "MAJH",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ma_na_si_LAA_yi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ma-na-si-LAA-yi",
+    "headword_norm": "ma-na-si-LAA-yi",
+    "phonetic_guide": "ma-na-si-LAA-yi",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 17980,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_ma",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ma",
+    "headword_norm": "ma",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_na",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "na",
+    "headword_norm": "na",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_si",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "si",
+    "headword_norm": "si",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_LAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "LAA",
+    "headword_norm": "LAA",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_زين_ممتاز",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "زين / ممتاز",
+    "headword_norm": "زين / ممتاز",
+    "phonetic_guide": "zayn / mum-TAAZ",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 19140,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_good",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Good",
+    "headword_norm": "good",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_excellent",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Excellent",
+    "headword_norm": "excellent",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_زين",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "زين",
+    "headword_norm": "زين",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_ممتاز",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "ممتاز",
+    "headword_norm": "ممتاز",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ba_HUT_ach_CHAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ba-HUT ach-CHAA",
+    "headword_norm": "ba-HUT ach-CHAA",
+    "phonetic_guide": "ba-HUT ach-CHAA",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 19720,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_ba",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ba",
+    "headword_norm": "ba",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_HUT",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "HUT",
+    "headword_norm": "HUT",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_ach",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "ach",
+    "headword_norm": "ach",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_CHAA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "CHAA",
+    "headword_norm": "CHAA",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_val_a_RE_nal_LA_thu",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "val-a-RE nal-LA-thu",
+    "headword_norm": "val-a-RE nal-LA-thu",
+    "phonetic_guide": "val-a-RE nal-LA-thu",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 20300,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_val",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "val",
+    "headword_norm": "val",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_a",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "a",
+    "headword_norm": "a",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_RE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "RE",
+    "headword_norm": "RE",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_nal",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "nal",
+    "headword_norm": "nal",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_موعد",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "موعد",
+    "headword_norm": "موعد",
+    "phonetic_guide": "MAW-id / waqt",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 21460,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_time",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Time",
+    "headword_norm": "time",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_appointment",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Appointment",
+    "headword_norm": "appointment",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_waqt_sa_MAY",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "waqt / sa-MAY",
+    "headword_norm": "waqt / sa-MAY",
+    "phonetic_guide": "waqt / sa-MAY",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 22040,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_waqt",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "waqt",
+    "headword_norm": "waqt",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_MAY",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "MAY",
+    "headword_norm": "MAY",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_sa_MA_yam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "sa-MA-yam",
+    "headword_norm": "sa-MA-yam",
+    "phonetic_guide": "sa-MA-yam",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 22620,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_sa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "sa",
+    "headword_norm": "sa",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_MA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "MA",
+    "headword_norm": "MA",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_yam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "yam",
+    "headword_norm": "yam",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_شغل",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "شغل",
+    "headword_norm": "شغل",
+    "phonetic_guide": "SHU-ghul",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 23780,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_work",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Work",
+    "headword_norm": "work",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_job",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Job",
+    "headword_norm": "job",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_kaam",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "kaam",
+    "headword_norm": "kaam",
+    "phonetic_guide": "kaam",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 24360,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_jo_LI_pa_NI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "jo-LI / pa-NI",
+    "headword_norm": "jo-LI / pa-NI",
+    "phonetic_guide": "jo-LI / pa-NI",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 24940,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_jo",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "jo",
+    "headword_norm": "jo",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_LI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "LI",
+    "headword_norm": "LI",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_pa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "pa",
+    "headword_norm": "pa",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_NI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "NI",
+    "headword_norm": "NI",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_فلوس",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "فلوس",
+    "headword_norm": "فلوس",
+    "phonetic_guide": "fi-LOOS",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 26100,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_money",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Money",
+    "headword_norm": "money",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_cash",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Cash",
+    "headword_norm": "cash",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_PAI_se",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "PAI-se",
+    "headword_norm": "PAI-se",
+    "phonetic_guide": "PAI-se",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 26680,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_PAI",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "PAI",
+    "headword_norm": "PAI",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_se",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "se",
+    "headword_norm": "se",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_pa_NAM_kai_sh",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "pa-NAM / kai-sh",
+    "headword_norm": "pa-NAM / kai-sh",
+    "phonetic_guide": "pa-NAM / kai-sh",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 27260,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_NAM",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "NAM",
+    "headword_norm": "NAM",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_kai",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "kai",
+    "headword_norm": "kai",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_sh",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "sh",
+    "headword_norm": "sh",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_ابغي_ابا",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "أبغي / أبا",
+    "headword_norm": "ابغي / ابا",
+    "phonetic_guide": "AB-gha / a-BA",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 28420,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_need",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Need",
+    "headword_norm": "need",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_en_want",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Want",
+    "headword_norm": "want",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_ابغي",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "أبغي",
+    "headword_norm": "ابغي",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_ابا",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "أبا",
+    "headword_norm": "ابا",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_CHAA_hi_ye",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "CHAA-hi-ye",
+    "headword_norm": "CHAA-hi-ye",
+    "phonetic_guide": "CHAA-hi-ye",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 29000,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_hi",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "hi",
+    "headword_norm": "hi",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ve_NAM",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ve-NAM",
+    "headword_norm": "ve-NAM",
+    "phonetic_guide": "ve-NAM",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 29580,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_ve",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ve",
+    "headword_norm": "ve",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_ما_ابغي",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "ما أبغي",
+    "headword_norm": "ما ابغي",
+    "phonetic_guide": "MAA ab-gha",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 30740,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_dont",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Dont",
+    "headword_norm": "dont",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_na_HEEN_chaa_hi_ye",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "na-HEEN chaa-hi-ye",
+    "headword_norm": "na-HEEN chaa-hi-ye",
+    "phonetic_guide": "na-HEEN chaa-hi-ye",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 31320,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_hi_chaa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "chaa",
+    "headword_norm": "chaa",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_ven_DA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ven-DA",
+    "headword_norm": "ven-DA",
+    "phonetic_guide": "ven-DA",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 31900,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_ven",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "ven",
+    "headword_norm": "ven",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_DA",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "DA",
+    "headword_norm": "DA",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ar_باكر",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ar",
+    "headword_raw": "باكر",
+    "headword_norm": "باكر",
+    "phonetic_guide": "BAA-chir / BAA-kir",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 33060,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_en_tomorrow",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "en",
+    "headword_raw": "Tomorrow",
+    "headword_norm": "tomorrow",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_hi_kal",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "hi",
+    "headword_raw": "kal",
+    "headword_norm": "kal",
+    "phonetic_guide": "kal",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 33640,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_naa_LE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "naa-LE",
+    "headword_norm": "naa-LE",
+    "phonetic_guide": "naa-LE",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+      "start_ms": 34220,
+      "duration_ms": 580
+    }
+  },
+  {
+    "lemma_id": "l_ml_naa",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "naa",
+    "headword_norm": "naa",
+    "phonetic_guide": ""
+  },
+  {
+    "lemma_id": "l_ml_LE",
+    "pack_id": "w2_uae_ar_hi_ml",
+    "lang": "ml",
+    "headword_raw": "LE",
+    "headword_norm": "LE",
+    "phonetic_guide": ""
+  }
+]

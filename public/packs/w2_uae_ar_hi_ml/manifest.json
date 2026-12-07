@@ -1,0 +1,31 @@
+{
+  "pack_id": "w2_uae_ar_hi_ml",
+  "schema_version": 1,
+  "content_version": "2.0.0-wave2",
+  "wave": 2,
+  "languages": [
+    "ar",
+    "hi",
+    "ml"
+  ],
+  "concept_count": 15,
+  "lemma_count": 192,
+  "total_bytes": 412214,
+  "sha256": "d0d6672585977f8b300972d0954286fa366386ee594f606afe5d1742ef57f520",
+  "storage_format": "json_static_m1",
+  "files": {
+    "data_file": "concepts.json",
+    "lemmas_file": "lemmas.json",
+    "senses_file": "senses.json",
+    "phrases_file": "phrases.json",
+    "audio_sprites": [
+      {
+        "file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
+        "bytes": 109214,
+        "sha256": "8fc0711b12a1e07e6c7a5b7d0686a36957d540db5f8c79da308f15beb8754773"
+      }
+    ],
+    "webp_bundle_index": "webp_index.json"
+  },
+  "built_at_iso": "2026-12-07T10:41:10.983651+00:00"
+}
