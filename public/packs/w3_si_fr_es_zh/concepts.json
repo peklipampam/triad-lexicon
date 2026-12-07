@@ -27,9 +27,9 @@
         "phonetic_guide": "aa-yu-BO-wan",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
           "start_ms": 0,
-          "duration_ms": 580
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -123,9 +123,9 @@
         "phonetic_guide": "bohn-ZHOOR",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 580,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 2072,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -219,9 +219,9 @@
         "phonetic_guide": "BWEH-nos DEE-ahs",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 1160,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 4144,
+          "duration_ms": 2168
         },
         "definition_tokens": [
           {
@@ -327,9 +327,9 @@
         "phonetic_guide": "ni3 hao3",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 1740,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 6312,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -471,9 +471,9 @@
         "phonetic_guide": "sthu-THI-yi",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 2320,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 8384,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -567,9 +567,9 @@
         "phonetic_guide": "mehr-SEE boh-KOO",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 2900,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 10456,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -675,9 +675,9 @@
         "phonetic_guide": "MOO-chas GRAH-syahs",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 3480,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 12528,
+          "duration_ms": 2336
         },
         "definition_tokens": [
           {
@@ -783,9 +783,9 @@
         "phonetic_guide": "xie4 xie5",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 4060,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 14864,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -915,9 +915,9 @@
         "phonetic_guide": "the-re-na-WAA",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 4640,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 16936,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -999,9 +999,9 @@
         "phonetic_guide": "kohm-PRAHN-druh",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 5220,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 19008,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1083,9 +1083,9 @@
         "phonetic_guide": "kohm-pren-DEHR",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 5800,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 21080,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1167,9 +1167,9 @@
         "phonetic_guide": "ming2 bai5",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 6380,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 23152,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1287,9 +1287,9 @@
         "phonetic_guide": "va-da-GATH",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 6960,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 25224,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1371,9 +1371,9 @@
         "phonetic_guide": "eh-sahn-SYEL",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 7540,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 27296,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1455,9 +1455,9 @@
         "phonetic_guide": "eem-pres-seen-DEE-bleh",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 8120,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 29368,
+          "duration_ms": 2192
         },
         "definition_tokens": [
           {
@@ -1539,9 +1539,9 @@
         "phonetic_guide": "zhong4 yao4",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 8700,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 31560,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1659,9 +1659,9 @@
         "phonetic_guide": "wa-THU-ra",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 9280,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 33632,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1743,9 +1743,9 @@
         "phonetic_guide": "oh",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 9860,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 35704,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1827,9 +1827,9 @@
         "phonetic_guide": "AH-gwah",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 10440,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 37776,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -1911,9 +1911,9 @@
         "phonetic_guide": "shui3",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 11020,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 39848,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2030,9 +2030,9 @@
         "phonetic_guide": "prash-NA-ya",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 11600,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 41920,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2126,9 +2126,9 @@
         "phonetic_guide": "kes-TYOHN",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 12180,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 43992,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2210,9 +2210,9 @@
         "phonetic_guide": "preh-GOON-tah",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 12760,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 46064,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2294,9 +2294,9 @@
         "phonetic_guide": "wen4 ti2",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 13340,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 48136,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2414,9 +2414,9 @@
         "phonetic_guide": "we-LAA-wa",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 13920,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 50208,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2498,9 +2498,9 @@
         "phonetic_guide": "tahn",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 14500,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 52280,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2582,9 +2582,9 @@
         "phonetic_guide": "TYEM-poh",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 15080,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 54352,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2666,9 +2666,9 @@
         "phonetic_guide": "shi2 jian1",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 15660,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 56424,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2786,9 +2786,9 @@
         "phonetic_guide": "va-DA",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 16240,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 58496,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2870,9 +2870,9 @@
         "phonetic_guide": "tra-VYE",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 16820,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 60568,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -2954,9 +2954,9 @@
         "phonetic_guide": "trah-BAH-hoh",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 17400,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 62640,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {
@@ -3038,9 +3038,9 @@
         "phonetic_guide": "gong1 zuo4",
         "register": "neutral",
         "audio": {
-          "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-          "start_ms": 17980,
-          "duration_ms": 580
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 64712,
+          "duration_ms": 2072
         },
         "definition_tokens": [
           {

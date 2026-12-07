@@ -7,9 +7,9 @@
     "headword_norm": "بكم هذا؟",
     "phonetic_guide": "bi-KAM haa-dha?",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 580,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
     }
   },
   {
@@ -18,7 +18,12 @@
     "lang": "en",
     "headword_raw": "UAE",
     "headword_norm": "uae",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_spoken",
@@ -26,7 +31,12 @@
     "lang": "en",
     "headword_raw": "spoken",
     "headword_norm": "spoken",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_equivalent",
@@ -34,7 +44,12 @@
     "lang": "en",
     "headword_raw": "equivalent",
     "headword_norm": "equivalent",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_for",
@@ -42,7 +57,12 @@
     "lang": "en",
     "headword_raw": "for",
     "headword_norm": "for",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_how",
@@ -50,7 +70,12 @@
     "lang": "en",
     "headword_raw": "How",
     "headword_norm": "how",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_much",
@@ -58,7 +83,12 @@
     "lang": "en",
     "headword_raw": "Much",
     "headword_norm": "much",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_بكم",
@@ -66,7 +96,12 @@
     "lang": "ar",
     "headword_raw": "بكم",
     "headword_norm": "بكم",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_هذا؟",
@@ -74,7 +109,12 @@
     "lang": "ar",
     "headword_raw": "هذا؟",
     "headword_norm": "هذا؟",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ye_KIT_ne_ka_hai",
@@ -84,9 +124,9 @@
     "headword_norm": "ye KIT-ne ka hai?",
     "phonetic_guide": "ye KIT-ne ka hai?",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 1160,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 2216,
+      "duration_ms": 2264
     }
   },
   {
@@ -95,7 +135,12 @@
     "lang": "en",
     "headword_raw": "Everyday",
     "headword_norm": "everyday",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_hindi",
@@ -103,7 +148,12 @@
     "lang": "en",
     "headword_raw": "Hindi",
     "headword_norm": "hindi",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_expression",
@@ -111,7 +161,12 @@
     "lang": "en",
     "headword_raw": "expression",
     "headword_norm": "expression",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ye",
@@ -119,7 +174,12 @@
     "lang": "hi",
     "headword_raw": "ye",
     "headword_norm": "ye",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_KIT",
@@ -127,7 +187,12 @@
     "lang": "hi",
     "headword_raw": "KIT",
     "headword_norm": "KIT",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ne",
@@ -135,7 +200,12 @@
     "lang": "hi",
     "headword_raw": "ne",
     "headword_norm": "ne",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ka",
@@ -143,7 +213,12 @@
     "lang": "hi",
     "headword_raw": "ka",
     "headword_norm": "ka",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_hai",
@@ -151,7 +226,12 @@
     "lang": "hi",
     "headword_raw": "hai",
     "headword_norm": "hai",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_i_thu_ETH_ra_roo_ba",
@@ -161,9 +241,9 @@
     "headword_norm": "i-thu ETH-ra roo-ba?",
     "phonetic_guide": "i-thu ETH-ra roo-ba?",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 1740,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 4480,
+      "duration_ms": 4328
     }
   },
   {
@@ -172,7 +252,12 @@
     "lang": "en",
     "headword_raw": "Malayalam",
     "headword_norm": "malayalam",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_i",
@@ -180,7 +265,12 @@
     "lang": "ml",
     "headword_raw": "i",
     "headword_norm": "i",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_thu",
@@ -188,7 +278,12 @@
     "lang": "ml",
     "headword_raw": "thu",
     "headword_norm": "thu",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ETH",
@@ -196,7 +291,12 @@
     "lang": "ml",
     "headword_raw": "ETH",
     "headword_norm": "ETH",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ra",
@@ -204,7 +304,12 @@
     "lang": "ml",
     "headword_raw": "ra",
     "headword_norm": "ra",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_roo",
@@ -212,7 +317,12 @@
     "lang": "ml",
     "headword_raw": "roo",
     "headword_norm": "roo",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ba",
@@ -220,7 +330,12 @@
     "lang": "ml",
     "headword_raw": "ba",
     "headword_norm": "ba",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_ما_في_مشكلة",
@@ -230,9 +345,9 @@
     "headword_norm": "ما في مشكلة",
     "phonetic_guide": "MAA-fi MUSH-ki-la",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 2900,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 8808,
+      "duration_ms": 2432
     }
   },
   {
@@ -241,7 +356,12 @@
     "lang": "en",
     "headword_raw": "No",
     "headword_norm": "no",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_problem",
@@ -249,7 +369,12 @@
     "lang": "en",
     "headword_raw": "Problem",
     "headword_norm": "problem",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_ما",
@@ -257,7 +382,12 @@
     "lang": "ar",
     "headword_raw": "ما",
     "headword_norm": "ما",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_في",
@@ -265,7 +395,12 @@
     "lang": "ar",
     "headword_raw": "في",
     "headword_norm": "في",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_مشكلة",
@@ -273,7 +408,12 @@
     "lang": "ar",
     "headword_raw": "مشكلة",
     "headword_norm": "مشكلة",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_KOI_baat_na_HEEN",
@@ -283,9 +423,9 @@
     "headword_norm": "KOI baat na-HEEN",
     "phonetic_guide": "KOI baat na-HEEN",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 3480,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 11240,
+      "duration_ms": 2744
     }
   },
   {
@@ -294,7 +434,12 @@
     "lang": "hi",
     "headword_raw": "KOI",
     "headword_norm": "KOI",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_baat",
@@ -302,7 +447,12 @@
     "lang": "hi",
     "headword_raw": "baat",
     "headword_norm": "baat",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_na",
@@ -310,7 +460,12 @@
     "lang": "hi",
     "headword_raw": "na",
     "headword_norm": "na",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_HEEN",
@@ -318,7 +473,12 @@
     "lang": "hi",
     "headword_raw": "HEEN",
     "headword_norm": "HEEN",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_KU_zhap_pam_il_LA",
@@ -328,9 +488,9 @@
     "headword_norm": "KU-zhap-pam il-LA",
     "phonetic_guide": "KU-zhap-pam il-LA",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 4060,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 13984,
+      "duration_ms": 4256
     }
   },
   {
@@ -339,7 +499,12 @@
     "lang": "ml",
     "headword_raw": "KU",
     "headword_norm": "KU",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_zhap",
@@ -347,7 +512,12 @@
     "lang": "ml",
     "headword_raw": "zhap",
     "headword_norm": "zhap",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_pam",
@@ -355,7 +525,12 @@
     "lang": "ml",
     "headword_raw": "pam",
     "headword_norm": "pam",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_il",
@@ -363,7 +538,12 @@
     "lang": "ml",
     "headword_raw": "il",
     "headword_norm": "il",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_LA",
@@ -371,7 +551,12 @@
     "lang": "ml",
     "headword_raw": "LA",
     "headword_norm": "LA",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_الحين",
@@ -381,9 +566,9 @@
     "headword_norm": "الحين",
     "phonetic_guide": "al-HEEN",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 5220,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 18240,
+      "duration_ms": 2072
     }
   },
   {
@@ -392,7 +577,12 @@
     "lang": "en",
     "headword_raw": "Right",
     "headword_norm": "right",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_now",
@@ -400,7 +590,12 @@
     "lang": "en",
     "headword_raw": "Now",
     "headword_norm": "now",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_a_BHEE",
@@ -410,9 +605,9 @@
     "headword_norm": "a-BHEE",
     "phonetic_guide": "a-BHEE",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 5800,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 20312,
+      "duration_ms": 2144
     }
   },
   {
@@ -421,7 +616,12 @@
     "lang": "hi",
     "headword_raw": "a",
     "headword_norm": "a",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_BHEE",
@@ -429,7 +629,12 @@
     "lang": "hi",
     "headword_raw": "BHEE",
     "headword_norm": "BHEE",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ip_PO",
@@ -439,9 +644,9 @@
     "headword_norm": "ip-PO",
     "phonetic_guide": "ip-PO",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 6380,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 22456,
+      "duration_ms": 2336
     }
   },
   {
@@ -450,7 +655,12 @@
     "lang": "ml",
     "headword_raw": "ip",
     "headword_norm": "ip",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_PO",
@@ -458,7 +668,12 @@
     "lang": "ml",
     "headword_raw": "PO",
     "headword_norm": "PO",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_لحظة_شوي",
@@ -468,9 +683,9 @@
     "headword_norm": "لحظة شوي",
     "phonetic_guide": "LAH-za shway",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 7540,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 24792,
+      "duration_ms": 2360
     }
   },
   {
@@ -479,7 +694,12 @@
     "lang": "en",
     "headword_raw": "Wait",
     "headword_norm": "wait",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_a",
@@ -487,7 +707,12 @@
     "lang": "en",
     "headword_raw": "A",
     "headword_norm": "a",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_moment",
@@ -495,7 +720,12 @@
     "lang": "en",
     "headword_raw": "Moment",
     "headword_norm": "moment",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_لحظة",
@@ -503,7 +733,12 @@
     "lang": "ar",
     "headword_raw": "لحظة",
     "headword_norm": "لحظة",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_شوي",
@@ -511,7 +746,12 @@
     "lang": "ar",
     "headword_raw": "شوي",
     "headword_norm": "شوي",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ek_MI_nut_ru_KI_ye",
@@ -521,9 +761,9 @@
     "headword_norm": "ek MI-nut ru-KI-ye",
     "phonetic_guide": "ek MI-nut ru-KI-ye",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 8120,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 27152,
+      "duration_ms": 2480
     }
   },
   {
@@ -532,7 +772,12 @@
     "lang": "hi",
     "headword_raw": "ek",
     "headword_norm": "ek",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_MI",
@@ -540,7 +785,12 @@
     "lang": "hi",
     "headword_raw": "MI",
     "headword_norm": "MI",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_nut",
@@ -548,7 +798,12 @@
     "lang": "hi",
     "headword_raw": "nut",
     "headword_norm": "nut",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ru",
@@ -556,7 +811,12 @@
     "lang": "hi",
     "headword_raw": "ru",
     "headword_norm": "ru",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_KI",
@@ -564,7 +824,12 @@
     "lang": "hi",
     "headword_raw": "KI",
     "headword_norm": "KI",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_o_ru_MI_nut_nil_KU",
@@ -574,9 +839,9 @@
     "headword_norm": "o-ru MI-nut nil-KU",
     "phonetic_guide": "o-ru MI-nut nil-KU",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 8700,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 29632,
+      "duration_ms": 4424
     }
   },
   {
@@ -585,7 +850,12 @@
     "lang": "ml",
     "headword_raw": "o",
     "headword_norm": "o",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ru",
@@ -593,7 +863,12 @@
     "lang": "ml",
     "headword_raw": "ru",
     "headword_norm": "ru",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_MI",
@@ -601,7 +876,12 @@
     "lang": "ml",
     "headword_raw": "MI",
     "headword_norm": "MI",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_nut",
@@ -609,7 +889,12 @@
     "lang": "ml",
     "headword_raw": "nut",
     "headword_norm": "nut",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_nil",
@@ -617,7 +902,12 @@
     "lang": "ml",
     "headword_raw": "nil",
     "headword_norm": "nil",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_خلاص_جاهز",
@@ -627,9 +917,9 @@
     "headword_norm": "خلاص جاهز",
     "phonetic_guide": "kha-LAAS JAA-hiz",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 9860,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 34056,
+      "duration_ms": 2456
     }
   },
   {
@@ -638,7 +928,12 @@
     "lang": "en",
     "headword_raw": "Finished",
     "headword_norm": "finished",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_ready",
@@ -646,7 +941,12 @@
     "lang": "en",
     "headword_raw": "Ready",
     "headword_norm": "ready",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_خلاص",
@@ -654,7 +954,12 @@
     "lang": "ar",
     "headword_raw": "خلاص",
     "headword_norm": "خلاص",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_جاهز",
@@ -662,7 +967,12 @@
     "lang": "ar",
     "headword_raw": "جاهز",
     "headword_norm": "جاهز",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_tai_YAAR_ho_ga_YAA",
@@ -672,9 +982,9 @@
     "headword_norm": "tai-YAAR ho ga-YAA",
     "phonetic_guide": "tai-YAAR ho ga-YAA",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 10440,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 36512,
+      "duration_ms": 2840
     }
   },
   {
@@ -683,7 +993,12 @@
     "lang": "hi",
     "headword_raw": "tai",
     "headword_norm": "tai",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_YAAR",
@@ -691,7 +1006,12 @@
     "lang": "hi",
     "headword_raw": "YAAR",
     "headword_norm": "YAAR",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ho",
@@ -699,7 +1019,12 @@
     "lang": "hi",
     "headword_raw": "ho",
     "headword_norm": "ho",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ga",
@@ -707,7 +1032,12 @@
     "lang": "hi",
     "headword_raw": "ga",
     "headword_norm": "ga",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_YAA",
@@ -715,7 +1045,12 @@
     "lang": "hi",
     "headword_raw": "YAA",
     "headword_norm": "YAA",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_theer_NNU_re_di_AA_yi",
@@ -725,9 +1060,9 @@
     "headword_norm": "theer-NNU / re-di AA-yi",
     "phonetic_guide": "theer-NNU / re-di AA-yi",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 11020,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 39352,
+      "duration_ms": 5336
     }
   },
   {
@@ -736,7 +1071,12 @@
     "lang": "ml",
     "headword_raw": "theer",
     "headword_norm": "theer",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_NNU",
@@ -744,7 +1084,12 @@
     "lang": "ml",
     "headword_raw": "NNU",
     "headword_norm": "NNU",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_re",
@@ -752,7 +1097,12 @@
     "lang": "ml",
     "headword_raw": "re",
     "headword_norm": "re",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_di",
@@ -760,7 +1110,12 @@
     "lang": "ml",
     "headword_raw": "di",
     "headword_norm": "di",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_AA",
@@ -768,7 +1123,12 @@
     "lang": "ml",
     "headword_raw": "AA",
     "headword_norm": "AA",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_yi",
@@ -776,7 +1136,12 @@
     "lang": "ml",
     "headword_raw": "yi",
     "headword_norm": "yi",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_مشكور_ما_قصرت",
@@ -786,9 +1151,9 @@
     "headword_norm": "مشكور ما قصرت",
     "phonetic_guide": "mash-KOOR maa gas-SART",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 12180,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 44688,
+      "duration_ms": 2768
     }
   },
   {
@@ -797,7 +1162,12 @@
     "lang": "en",
     "headword_raw": "Thank",
     "headword_norm": "thank",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_you",
@@ -805,7 +1175,12 @@
     "lang": "en",
     "headword_raw": "You",
     "headword_norm": "you",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_مشكور",
@@ -813,7 +1188,12 @@
     "lang": "ar",
     "headword_raw": "مشكور",
     "headword_norm": "مشكور",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_قصرت",
@@ -821,7 +1201,12 @@
     "lang": "ar",
     "headword_raw": "قصرت",
     "headword_norm": "قصرت",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_shu_KRI_yaa_DHAN_ya_vaad",
@@ -831,9 +1216,9 @@
     "headword_norm": "shu-KRI-yaa / DHAN-ya-vaad",
     "phonetic_guide": "shu-KRI-yaa / DHAN-ya-vaad",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 12760,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 47456,
+      "duration_ms": 3392
     }
   },
   {
@@ -842,7 +1227,12 @@
     "lang": "hi",
     "headword_raw": "shu",
     "headword_norm": "shu",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_KRI",
@@ -850,7 +1240,12 @@
     "lang": "hi",
     "headword_raw": "KRI",
     "headword_norm": "KRI",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_yaa",
@@ -858,7 +1253,12 @@
     "lang": "hi",
     "headword_raw": "yaa",
     "headword_norm": "yaa",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_DHAN",
@@ -866,7 +1266,12 @@
     "lang": "hi",
     "headword_raw": "DHAN",
     "headword_norm": "DHAN",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ya",
@@ -874,7 +1279,12 @@
     "lang": "hi",
     "headword_raw": "ya",
     "headword_norm": "ya",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_vaad",
@@ -882,7 +1292,12 @@
     "lang": "hi",
     "headword_raw": "vaad",
     "headword_norm": "vaad",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_NAN_ni",
@@ -892,9 +1307,9 @@
     "headword_norm": "NAN-ni",
     "phonetic_guide": "NAN-ni",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 13340,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 50848,
+      "duration_ms": 2360
     }
   },
   {
@@ -903,7 +1318,12 @@
     "lang": "ml",
     "headword_raw": "NAN",
     "headword_norm": "NAN",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ni",
@@ -911,7 +1331,12 @@
     "lang": "ml",
     "headword_raw": "ni",
     "headword_norm": "ni",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_وين؟",
@@ -921,9 +1346,9 @@
     "headword_norm": "وين؟",
     "phonetic_guide": "wayn?",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 14500,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 53208,
+      "duration_ms": 2072
     }
   },
   {
@@ -932,7 +1357,12 @@
     "lang": "en",
     "headword_raw": "Where",
     "headword_norm": "where",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_is",
@@ -940,7 +1370,12 @@
     "lang": "en",
     "headword_raw": "Is",
     "headword_norm": "is",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ka_HAAN_hai",
@@ -950,9 +1385,9 @@
     "headword_norm": "ka-HAAN hai?",
     "phonetic_guide": "ka-HAAN hai?",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 15080,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 55280,
+      "duration_ms": 2072
     }
   },
   {
@@ -961,7 +1396,12 @@
     "lang": "hi",
     "headword_raw": "HAAN",
     "headword_norm": "HAAN",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_e_vi_DE_aa_nu",
@@ -971,9 +1411,9 @@
     "headword_norm": "e-vi-DE aa-nu?",
     "phonetic_guide": "e-vi-DE aa-nu?",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 15660,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 57352,
+      "duration_ms": 4016
     }
   },
   {
@@ -982,7 +1422,12 @@
     "lang": "ml",
     "headword_raw": "e",
     "headword_norm": "e",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_vi",
@@ -990,7 +1435,12 @@
     "lang": "ml",
     "headword_raw": "vi",
     "headword_norm": "vi",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_DE",
@@ -998,7 +1448,12 @@
     "lang": "ml",
     "headword_raw": "DE",
     "headword_norm": "DE",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_aa",
@@ -1006,7 +1461,12 @@
     "lang": "ml",
     "headword_raw": "aa",
     "headword_norm": "aa",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_nu",
@@ -1014,7 +1474,12 @@
     "lang": "ml",
     "headword_raw": "nu",
     "headword_norm": "nu",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_فاهم_عليك",
@@ -1024,9 +1489,9 @@
     "headword_norm": "فاهم عليك",
     "phonetic_guide": "FAA-him a-LAYK",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 16820,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 61368,
+      "duration_ms": 2552
     }
   },
   {
@@ -1035,7 +1500,12 @@
     "lang": "en",
     "headword_raw": "Understand",
     "headword_norm": "understand",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_فاهم",
@@ -1043,7 +1513,12 @@
     "lang": "ar",
     "headword_raw": "فاهم",
     "headword_norm": "فاهم",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_عليك",
@@ -1051,7 +1526,12 @@
     "lang": "ar",
     "headword_raw": "عليك",
     "headword_norm": "عليك",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_sa_MAJH_ga_YAA",
@@ -1061,9 +1541,9 @@
     "headword_norm": "sa-MAJH ga-YAA",
     "phonetic_guide": "sa-MAJH ga-YAA",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 17400,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 63920,
+      "duration_ms": 2864
     }
   },
   {
@@ -1072,7 +1552,12 @@
     "lang": "hi",
     "headword_raw": "sa",
     "headword_norm": "sa",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_MAJH",
@@ -1080,7 +1565,12 @@
     "lang": "hi",
     "headword_raw": "MAJH",
     "headword_norm": "MAJH",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ma_na_si_LAA_yi",
@@ -1090,9 +1580,9 @@
     "headword_norm": "ma-na-si-LAA-yi",
     "phonetic_guide": "ma-na-si-LAA-yi",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 17980,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 66784,
+      "duration_ms": 4544
     }
   },
   {
@@ -1101,7 +1591,12 @@
     "lang": "ml",
     "headword_raw": "ma",
     "headword_norm": "ma",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_na",
@@ -1109,7 +1604,12 @@
     "lang": "ml",
     "headword_raw": "na",
     "headword_norm": "na",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_si",
@@ -1117,7 +1617,12 @@
     "lang": "ml",
     "headword_raw": "si",
     "headword_norm": "si",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_LAA",
@@ -1125,7 +1630,12 @@
     "lang": "ml",
     "headword_raw": "LAA",
     "headword_norm": "LAA",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_زين_ممتاز",
@@ -1135,9 +1645,9 @@
     "headword_norm": "زين / ممتاز",
     "phonetic_guide": "zayn / mum-TAAZ",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 19140,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 71328,
+      "duration_ms": 2888
     }
   },
   {
@@ -1146,7 +1656,12 @@
     "lang": "en",
     "headword_raw": "Good",
     "headword_norm": "good",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_excellent",
@@ -1154,7 +1669,12 @@
     "lang": "en",
     "headword_raw": "Excellent",
     "headword_norm": "excellent",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_زين",
@@ -1162,7 +1682,12 @@
     "lang": "ar",
     "headword_raw": "زين",
     "headword_norm": "زين",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_ممتاز",
@@ -1170,7 +1695,12 @@
     "lang": "ar",
     "headword_raw": "ممتاز",
     "headword_norm": "ممتاز",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ba_HUT_ach_CHAA",
@@ -1180,9 +1710,9 @@
     "headword_norm": "ba-HUT ach-CHAA",
     "phonetic_guide": "ba-HUT ach-CHAA",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 19720,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 74216,
+      "duration_ms": 2696
     }
   },
   {
@@ -1191,7 +1721,12 @@
     "lang": "hi",
     "headword_raw": "ba",
     "headword_norm": "ba",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_HUT",
@@ -1199,7 +1734,12 @@
     "lang": "hi",
     "headword_raw": "HUT",
     "headword_norm": "HUT",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_ach",
@@ -1207,7 +1747,12 @@
     "lang": "hi",
     "headword_raw": "ach",
     "headword_norm": "ach",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_CHAA",
@@ -1215,7 +1760,12 @@
     "lang": "hi",
     "headword_raw": "CHAA",
     "headword_norm": "CHAA",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_val_a_RE_nal_LA_thu",
@@ -1225,9 +1775,9 @@
     "headword_norm": "val-a-RE nal-LA-thu",
     "phonetic_guide": "val-a-RE nal-LA-thu",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 20300,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 76912,
+      "duration_ms": 5096
     }
   },
   {
@@ -1236,7 +1786,12 @@
     "lang": "ml",
     "headword_raw": "val",
     "headword_norm": "val",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_a",
@@ -1244,7 +1799,12 @@
     "lang": "ml",
     "headword_raw": "a",
     "headword_norm": "a",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_RE",
@@ -1252,7 +1812,12 @@
     "lang": "ml",
     "headword_raw": "RE",
     "headword_norm": "RE",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_nal",
@@ -1260,7 +1825,12 @@
     "lang": "ml",
     "headword_raw": "nal",
     "headword_norm": "nal",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_موعد",
@@ -1270,9 +1840,9 @@
     "headword_norm": "موعد",
     "phonetic_guide": "MAW-id / waqt",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 21460,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 82008,
+      "duration_ms": 2072
     }
   },
   {
@@ -1281,7 +1851,12 @@
     "lang": "en",
     "headword_raw": "Time",
     "headword_norm": "time",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_appointment",
@@ -1289,7 +1864,12 @@
     "lang": "en",
     "headword_raw": "Appointment",
     "headword_norm": "appointment",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_waqt_sa_MAY",
@@ -1299,9 +1879,9 @@
     "headword_norm": "waqt / sa-MAY",
     "phonetic_guide": "waqt / sa-MAY",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 22040,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 84080,
+      "duration_ms": 2528
     }
   },
   {
@@ -1310,7 +1890,12 @@
     "lang": "hi",
     "headword_raw": "waqt",
     "headword_norm": "waqt",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_MAY",
@@ -1318,7 +1903,12 @@
     "lang": "hi",
     "headword_raw": "MAY",
     "headword_norm": "MAY",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_sa_MA_yam",
@@ -1328,9 +1918,9 @@
     "headword_norm": "sa-MA-yam",
     "phonetic_guide": "sa-MA-yam",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 22620,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 86608,
+      "duration_ms": 3032
     }
   },
   {
@@ -1339,7 +1929,12 @@
     "lang": "ml",
     "headword_raw": "sa",
     "headword_norm": "sa",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_MA",
@@ -1347,7 +1942,12 @@
     "lang": "ml",
     "headword_raw": "MA",
     "headword_norm": "MA",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_yam",
@@ -1355,7 +1955,12 @@
     "lang": "ml",
     "headword_raw": "yam",
     "headword_norm": "yam",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_شغل",
@@ -1365,9 +1970,9 @@
     "headword_norm": "شغل",
     "phonetic_guide": "SHU-ghul",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 23780,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 89640,
+      "duration_ms": 2072
     }
   },
   {
@@ -1376,7 +1981,12 @@
     "lang": "en",
     "headword_raw": "Work",
     "headword_norm": "work",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_job",
@@ -1384,7 +1994,12 @@
     "lang": "en",
     "headword_raw": "Job",
     "headword_norm": "job",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_kaam",
@@ -1394,9 +2009,9 @@
     "headword_norm": "kaam",
     "phonetic_guide": "kaam",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 24360,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 91712,
+      "duration_ms": 2072
     }
   },
   {
@@ -1407,9 +2022,9 @@
     "headword_norm": "jo-LI / pa-NI",
     "phonetic_guide": "jo-LI / pa-NI",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 24940,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 93784,
+      "duration_ms": 3752
     }
   },
   {
@@ -1418,7 +2033,12 @@
     "lang": "ml",
     "headword_raw": "jo",
     "headword_norm": "jo",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_LI",
@@ -1426,7 +2046,12 @@
     "lang": "ml",
     "headword_raw": "LI",
     "headword_norm": "LI",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_pa",
@@ -1434,7 +2059,12 @@
     "lang": "ml",
     "headword_raw": "pa",
     "headword_norm": "pa",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_NI",
@@ -1442,7 +2072,12 @@
     "lang": "ml",
     "headword_raw": "NI",
     "headword_norm": "NI",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_فلوس",
@@ -1452,9 +2087,9 @@
     "headword_norm": "فلوس",
     "phonetic_guide": "fi-LOOS",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 26100,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 97536,
+      "duration_ms": 2072
     }
   },
   {
@@ -1463,7 +2098,12 @@
     "lang": "en",
     "headword_raw": "Money",
     "headword_norm": "money",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_cash",
@@ -1471,7 +2111,12 @@
     "lang": "en",
     "headword_raw": "Cash",
     "headword_norm": "cash",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_PAI_se",
@@ -1481,9 +2126,9 @@
     "headword_norm": "PAI-se",
     "phonetic_guide": "PAI-se",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 26680,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 99608,
+      "duration_ms": 2072
     }
   },
   {
@@ -1492,7 +2137,12 @@
     "lang": "hi",
     "headword_raw": "PAI",
     "headword_norm": "PAI",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_se",
@@ -1500,7 +2150,12 @@
     "lang": "hi",
     "headword_raw": "se",
     "headword_norm": "se",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_pa_NAM_kai_sh",
@@ -1510,9 +2165,9 @@
     "headword_norm": "pa-NAM / kai-sh",
     "phonetic_guide": "pa-NAM / kai-sh",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 27260,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 101680,
+      "duration_ms": 3824
     }
   },
   {
@@ -1521,7 +2176,12 @@
     "lang": "ml",
     "headword_raw": "NAM",
     "headword_norm": "NAM",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_kai",
@@ -1529,7 +2189,12 @@
     "lang": "ml",
     "headword_raw": "kai",
     "headword_norm": "kai",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_sh",
@@ -1537,7 +2202,12 @@
     "lang": "ml",
     "headword_raw": "sh",
     "headword_norm": "sh",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_ابغي_ابا",
@@ -1547,9 +2217,9 @@
     "headword_norm": "ابغي / ابا",
     "phonetic_guide": "AB-gha / a-BA",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 28420,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 105504,
+      "duration_ms": 2648
     }
   },
   {
@@ -1558,7 +2228,12 @@
     "lang": "en",
     "headword_raw": "Need",
     "headword_norm": "need",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_en_want",
@@ -1566,7 +2241,12 @@
     "lang": "en",
     "headword_raw": "Want",
     "headword_norm": "want",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_ابغي",
@@ -1574,7 +2254,12 @@
     "lang": "ar",
     "headword_raw": "أبغي",
     "headword_norm": "ابغي",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_ابا",
@@ -1582,7 +2267,12 @@
     "lang": "ar",
     "headword_raw": "أبا",
     "headword_norm": "ابا",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_CHAA_hi_ye",
@@ -1592,9 +2282,9 @@
     "headword_norm": "CHAA-hi-ye",
     "phonetic_guide": "CHAA-hi-ye",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 29000,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 108152,
+      "duration_ms": 2336
     }
   },
   {
@@ -1603,7 +2293,12 @@
     "lang": "hi",
     "headword_raw": "hi",
     "headword_norm": "hi",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ve_NAM",
@@ -1613,9 +2308,9 @@
     "headword_norm": "ve-NAM",
     "phonetic_guide": "ve-NAM",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 29580,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 110488,
+      "duration_ms": 2336
     }
   },
   {
@@ -1624,7 +2319,12 @@
     "lang": "ml",
     "headword_raw": "ve",
     "headword_norm": "ve",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_ما_ابغي",
@@ -1634,9 +2334,9 @@
     "headword_norm": "ما ابغي",
     "phonetic_guide": "MAA ab-gha",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 30740,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 112824,
+      "duration_ms": 2120
     }
   },
   {
@@ -1645,7 +2345,12 @@
     "lang": "en",
     "headword_raw": "Dont",
     "headword_norm": "dont",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_na_HEEN_chaa_hi_ye",
@@ -1655,9 +2360,9 @@
     "headword_norm": "na-HEEN chaa-hi-ye",
     "phonetic_guide": "na-HEEN chaa-hi-ye",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 31320,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 114944,
+      "duration_ms": 2864
     }
   },
   {
@@ -1666,7 +2371,12 @@
     "lang": "hi",
     "headword_raw": "chaa",
     "headword_norm": "chaa",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_ven_DA",
@@ -1676,9 +2386,9 @@
     "headword_norm": "ven-DA",
     "phonetic_guide": "ven-DA",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 31900,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 117808,
+      "duration_ms": 2336
     }
   },
   {
@@ -1687,7 +2397,12 @@
     "lang": "ml",
     "headword_raw": "ven",
     "headword_norm": "ven",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_DA",
@@ -1695,7 +2410,12 @@
     "lang": "ml",
     "headword_raw": "DA",
     "headword_norm": "DA",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ar_باكر",
@@ -1705,9 +2425,9 @@
     "headword_norm": "باكر",
     "phonetic_guide": "BAA-chir / BAA-kir",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 33060,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 120144,
+      "duration_ms": 2072
     }
   },
   {
@@ -1716,7 +2436,12 @@
     "lang": "en",
     "headword_raw": "Tomorrow",
     "headword_norm": "tomorrow",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_hi_kal",
@@ -1726,9 +2451,9 @@
     "headword_norm": "kal",
     "phonetic_guide": "kal",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 33640,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 122216,
+      "duration_ms": 2072
     }
   },
   {
@@ -1739,9 +2464,9 @@
     "headword_norm": "naa-LE",
     "phonetic_guide": "naa-LE",
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 34220,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 124288,
+      "duration_ms": 2240
     }
   },
   {
@@ -1750,7 +2475,12 @@
     "lang": "ml",
     "headword_raw": "naa",
     "headword_norm": "naa",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "lemma_id": "l_ml_LE",
@@ -1758,6 +2488,11 @@
     "lang": "ml",
     "headword_raw": "LE",
     "headword_norm": "LE",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   }
 ]

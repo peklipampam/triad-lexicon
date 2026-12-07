@@ -1,7 +1,7 @@
 {
   "pack_id": "pack_w1_triad_50",
   "schema_version": 1,
-  "content_version": "1.1.0",
+  "content_version": "2.1.0-neural",
   "wave": 1,
   "languages": [
     "ta",
@@ -20,9 +20,9 @@
     "phrases_file": "data/phrases.json",
     "audio_sprites": [
       {
-        "file": "audio/w1_triad_50_01.opus",
-        "bytes": 336625,
-        "sha256": "480bb0b40c2c228db00d73817578162a3b9982f303178d38566902f1f2255607"
+        "file": "audio/pack_w1_triad_50_neural.opus",
+        "bytes": 804323,
+        "sha256": "86e2cd2894c06afcaadea116dc71e68176732545a08982d03a1a73d5bf51b172"
       }
     ],
     "webp_bundle_index": "data/webp_index.json"

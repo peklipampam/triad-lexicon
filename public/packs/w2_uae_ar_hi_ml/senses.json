@@ -12,9 +12,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 580,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
     }
   },
   {
@@ -28,7 +28,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_spoken_01",
@@ -41,7 +46,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_equivalent_01",
@@ -54,7 +64,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_for_01",
@@ -67,7 +82,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_how_01",
@@ -80,7 +100,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_much_01",
@@ -93,7 +118,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_بكم_01",
@@ -106,7 +136,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_هذا؟_01",
@@ -119,7 +154,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ye_KIT_ne_ka_hai_01",
@@ -134,9 +174,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 1160,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 2216,
+      "duration_ms": 2264
     }
   },
   {
@@ -150,7 +190,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_hindi_01",
@@ -163,7 +208,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_expression_01",
@@ -176,7 +226,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ye_01",
@@ -189,7 +244,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_KIT_01",
@@ -202,7 +262,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ne_01",
@@ -215,7 +280,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ka_01",
@@ -228,7 +298,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_hai_01",
@@ -241,7 +316,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_i_thu_ETH_ra_roo_ba_01",
@@ -256,9 +336,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 1740,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 4480,
+      "duration_ms": 4328
     }
   },
   {
@@ -272,7 +352,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_i_01",
@@ -285,7 +370,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_thu_01",
@@ -298,7 +388,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ETH_01",
@@ -311,7 +406,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ra_01",
@@ -324,7 +424,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_roo_01",
@@ -337,7 +442,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ba_01",
@@ -350,7 +460,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_ما_في_مشكلة_01",
@@ -365,9 +480,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 2900,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 8808,
+      "duration_ms": 2432
     }
   },
   {
@@ -381,7 +496,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_problem_01",
@@ -394,7 +514,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_ما_01",
@@ -407,7 +532,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_في_01",
@@ -420,7 +550,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_مشكلة_01",
@@ -433,7 +568,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_KOI_baat_na_HEEN_01",
@@ -448,9 +588,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 3480,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 11240,
+      "duration_ms": 2744
     }
   },
   {
@@ -464,7 +604,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_baat_01",
@@ -477,7 +622,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_na_01",
@@ -490,7 +640,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_HEEN_01",
@@ -503,7 +658,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_KU_zhap_pam_il_LA_01",
@@ -518,9 +678,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 4060,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 13984,
+      "duration_ms": 4256
     }
   },
   {
@@ -534,7 +694,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_zhap_01",
@@ -547,7 +712,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_pam_01",
@@ -560,7 +730,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_il_01",
@@ -573,7 +748,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_LA_01",
@@ -586,7 +766,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_الحين_01",
@@ -601,9 +786,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 5220,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 18240,
+      "duration_ms": 2072
     }
   },
   {
@@ -617,7 +802,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_now_01",
@@ -630,7 +820,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_a_BHEE_01",
@@ -645,9 +840,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 5800,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 20312,
+      "duration_ms": 2144
     }
   },
   {
@@ -661,7 +856,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_BHEE_01",
@@ -674,7 +874,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ip_PO_01",
@@ -689,9 +894,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 6380,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 22456,
+      "duration_ms": 2336
     }
   },
   {
@@ -705,7 +910,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_PO_01",
@@ -718,7 +928,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_لحظة_شوي_01",
@@ -733,9 +948,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 7540,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 24792,
+      "duration_ms": 2360
     }
   },
   {
@@ -749,7 +964,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_a_01",
@@ -762,7 +982,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_moment_01",
@@ -775,7 +1000,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_لحظة_01",
@@ -788,7 +1018,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_شوي_01",
@@ -801,7 +1036,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ek_MI_nut_ru_KI_ye_01",
@@ -816,9 +1056,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 8120,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 27152,
+      "duration_ms": 2480
     }
   },
   {
@@ -832,7 +1072,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_MI_01",
@@ -845,7 +1090,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_nut_01",
@@ -858,7 +1108,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ru_01",
@@ -871,7 +1126,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_KI_01",
@@ -884,7 +1144,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_o_ru_MI_nut_nil_KU_01",
@@ -899,9 +1164,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 8700,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 29632,
+      "duration_ms": 4424
     }
   },
   {
@@ -915,7 +1180,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ru_01",
@@ -928,7 +1198,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_MI_01",
@@ -941,7 +1216,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_nut_01",
@@ -954,7 +1234,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_nil_01",
@@ -967,7 +1252,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_خلاص_جاهز_01",
@@ -982,9 +1272,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 9860,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 34056,
+      "duration_ms": 2456
     }
   },
   {
@@ -998,7 +1288,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_ready_01",
@@ -1011,7 +1306,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_خلاص_01",
@@ -1024,7 +1324,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_جاهز_01",
@@ -1037,7 +1342,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_tai_YAAR_ho_ga_YAA_01",
@@ -1052,9 +1362,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 10440,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 36512,
+      "duration_ms": 2840
     }
   },
   {
@@ -1068,7 +1378,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_YAAR_01",
@@ -1081,7 +1396,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ho_01",
@@ -1094,7 +1414,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ga_01",
@@ -1107,7 +1432,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_YAA_01",
@@ -1120,7 +1450,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_theer_NNU_re_di_AA_yi_01",
@@ -1135,9 +1470,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 11020,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 39352,
+      "duration_ms": 5336
     }
   },
   {
@@ -1151,7 +1486,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_NNU_01",
@@ -1164,7 +1504,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_re_01",
@@ -1177,7 +1522,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_di_01",
@@ -1190,7 +1540,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_AA_01",
@@ -1203,7 +1558,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_yi_01",
@@ -1216,7 +1576,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_مشكور_ما_قصرت_01",
@@ -1231,9 +1596,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 12180,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 44688,
+      "duration_ms": 2768
     }
   },
   {
@@ -1247,7 +1612,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_you_01",
@@ -1260,7 +1630,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_مشكور_01",
@@ -1273,7 +1648,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_قصرت_01",
@@ -1286,7 +1666,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_shu_KRI_yaa_DHAN_ya_vaad_01",
@@ -1301,9 +1686,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 12760,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 47456,
+      "duration_ms": 3392
     }
   },
   {
@@ -1317,7 +1702,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_KRI_01",
@@ -1330,7 +1720,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_yaa_01",
@@ -1343,7 +1738,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_DHAN_01",
@@ -1356,7 +1756,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ya_01",
@@ -1369,7 +1774,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_vaad_01",
@@ -1382,7 +1792,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_NAN_ni_01",
@@ -1397,9 +1812,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 13340,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 50848,
+      "duration_ms": 2360
     }
   },
   {
@@ -1413,7 +1828,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ni_01",
@@ -1426,7 +1846,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_وين؟_01",
@@ -1441,9 +1866,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 14500,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 53208,
+      "duration_ms": 2072
     }
   },
   {
@@ -1457,7 +1882,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_is_01",
@@ -1470,7 +1900,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ka_HAAN_hai_01",
@@ -1485,9 +1920,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 15080,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 55280,
+      "duration_ms": 2072
     }
   },
   {
@@ -1501,7 +1936,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_e_vi_DE_aa_nu_01",
@@ -1516,9 +1956,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 15660,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 57352,
+      "duration_ms": 4016
     }
   },
   {
@@ -1532,7 +1972,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_vi_01",
@@ -1545,7 +1990,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_DE_01",
@@ -1558,7 +2008,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_aa_01",
@@ -1571,7 +2026,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_nu_01",
@@ -1584,7 +2044,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_فاهم_عليك_01",
@@ -1599,9 +2064,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 16820,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 61368,
+      "duration_ms": 2552
     }
   },
   {
@@ -1615,7 +2080,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_فاهم_01",
@@ -1628,7 +2098,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_عليك_01",
@@ -1641,7 +2116,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_sa_MAJH_ga_YAA_01",
@@ -1656,9 +2136,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 17400,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 63920,
+      "duration_ms": 2864
     }
   },
   {
@@ -1672,7 +2152,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_MAJH_01",
@@ -1685,7 +2170,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ma_na_si_LAA_yi_01",
@@ -1700,9 +2190,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 17980,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 66784,
+      "duration_ms": 4544
     }
   },
   {
@@ -1716,7 +2206,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_na_01",
@@ -1729,7 +2224,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_si_01",
@@ -1742,7 +2242,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_LAA_01",
@@ -1755,7 +2260,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_زين_ممتاز_01",
@@ -1770,9 +2280,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 19140,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 71328,
+      "duration_ms": 2888
     }
   },
   {
@@ -1786,7 +2296,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_excellent_01",
@@ -1799,7 +2314,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_زين_01",
@@ -1812,7 +2332,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_ممتاز_01",
@@ -1825,7 +2350,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ba_HUT_ach_CHAA_01",
@@ -1840,9 +2370,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 19720,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 74216,
+      "duration_ms": 2696
     }
   },
   {
@@ -1856,7 +2386,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_HUT_01",
@@ -1869,7 +2404,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_ach_01",
@@ -1882,7 +2422,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_CHAA_01",
@@ -1895,7 +2440,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_val_a_RE_nal_LA_thu_01",
@@ -1910,9 +2460,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 20300,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 76912,
+      "duration_ms": 5096
     }
   },
   {
@@ -1926,7 +2476,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_a_01",
@@ -1939,7 +2494,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_RE_01",
@@ -1952,7 +2512,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_nal_01",
@@ -1965,7 +2530,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_موعد_01",
@@ -1980,9 +2550,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 21460,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 82008,
+      "duration_ms": 2072
     }
   },
   {
@@ -1996,7 +2566,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_appointment_01",
@@ -2009,7 +2584,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_waqt_sa_MAY_01",
@@ -2024,9 +2604,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 22040,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 84080,
+      "duration_ms": 2528
     }
   },
   {
@@ -2040,7 +2620,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_MAY_01",
@@ -2053,7 +2638,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_sa_MA_yam_01",
@@ -2068,9 +2658,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 22620,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 86608,
+      "duration_ms": 3032
     }
   },
   {
@@ -2084,7 +2674,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_MA_01",
@@ -2097,7 +2692,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_yam_01",
@@ -2110,7 +2710,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_شغل_01",
@@ -2125,9 +2730,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 23780,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 89640,
+      "duration_ms": 2072
     }
   },
   {
@@ -2141,7 +2746,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_job_01",
@@ -2154,7 +2764,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_kaam_01",
@@ -2169,9 +2784,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 24360,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 91712,
+      "duration_ms": 2072
     }
   },
   {
@@ -2187,9 +2802,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 24940,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 93784,
+      "duration_ms": 3752
     }
   },
   {
@@ -2203,7 +2818,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_LI_01",
@@ -2216,7 +2836,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_pa_01",
@@ -2229,7 +2854,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_NI_01",
@@ -2242,7 +2872,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_فلوس_01",
@@ -2257,9 +2892,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 26100,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 97536,
+      "duration_ms": 2072
     }
   },
   {
@@ -2273,7 +2908,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_cash_01",
@@ -2286,7 +2926,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_PAI_se_01",
@@ -2301,9 +2946,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 26680,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 99608,
+      "duration_ms": 2072
     }
   },
   {
@@ -2317,7 +2962,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_se_01",
@@ -2330,7 +2980,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_pa_NAM_kai_sh_01",
@@ -2345,9 +3000,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 27260,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 101680,
+      "duration_ms": 3824
     }
   },
   {
@@ -2361,7 +3016,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_kai_01",
@@ -2374,7 +3034,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_sh_01",
@@ -2387,7 +3052,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_ابغي_ابا_01",
@@ -2402,9 +3072,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 28420,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 105504,
+      "duration_ms": 2648
     }
   },
   {
@@ -2418,7 +3088,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_en_want_01",
@@ -2431,7 +3106,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_ابغي_01",
@@ -2444,7 +3124,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_ابا_01",
@@ -2457,7 +3142,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_CHAA_hi_ye_01",
@@ -2472,9 +3162,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 29000,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 108152,
+      "duration_ms": 2336
     }
   },
   {
@@ -2488,7 +3178,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ve_NAM_01",
@@ -2503,9 +3198,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 29580,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 110488,
+      "duration_ms": 2336
     }
   },
   {
@@ -2519,7 +3214,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_ما_ابغي_01",
@@ -2534,9 +3234,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 30740,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 112824,
+      "duration_ms": 2120
     }
   },
   {
@@ -2550,7 +3250,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_na_HEEN_chaa_hi_ye_01",
@@ -2565,9 +3270,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 31320,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 114944,
+      "duration_ms": 2864
     }
   },
   {
@@ -2581,7 +3286,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_ven_DA_01",
@@ -2596,9 +3306,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 31900,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 117808,
+      "duration_ms": 2336
     }
   },
   {
@@ -2612,7 +3322,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_DA_01",
@@ -2625,7 +3340,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ar_باكر_01",
@@ -2640,9 +3360,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 33060,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 120144,
+      "duration_ms": 2072
     }
   },
   {
@@ -2656,7 +3376,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_hi_kal_01",
@@ -2671,9 +3396,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 33640,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 122216,
+      "duration_ms": 2072
     }
   },
   {
@@ -2689,9 +3414,9 @@
       }
     ],
     "audio": {
-      "sprite_file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-      "start_ms": 34220,
-      "duration_ms": 580
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 124288,
+      "duration_ms": 2240
     }
   },
   {
@@ -2705,7 +3430,12 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   },
   {
     "sense_id": "s_l_ml_LE_01",
@@ -2718,6 +3448,11 @@
         "lang": "en",
         "is_tappable": false
       }
-    ]
+    ],
+    "audio": {
+      "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2216
+    }
   }
 ]

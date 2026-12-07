@@ -1,7 +1,7 @@
 {
   "pack_id": "w2_uae_ar_hi_ml",
   "schema_version": 1,
-  "content_version": "2.0.0-wave2",
+  "content_version": "2.1.0-neural",
   "wave": 2,
   "languages": [
     "ar",
@@ -20,9 +20,9 @@
     "phrases_file": "phrases.json",
     "audio_sprites": [
       {
-        "file": "audio/w2_uae_ar_hi_ml_sprite_001.opus",
-        "bytes": 109214,
-        "sha256": "8fc0711b12a1e07e6c7a5b7d0686a36957d540db5f8c79da308f15beb8754773"
+        "file": "audio/w2_uae_ar_hi_ml_neural.opus",
+        "bytes": 296088,
+        "sha256": "caaa24d99c0d8b77d047fac3f1cb8117b99a98180f735b2cd016da44b8928f86"
       }
     ],
     "webp_bundle_index": "webp_index.json"

@@ -1,7 +1,7 @@
 {
   "pack_id": "w3_si_fr_es_zh",
   "schema_version": 1,
-  "content_version": "2.0.0-wave3",
+  "content_version": "2.1.0-neural",
   "wave": 3,
   "languages": [
     "si",
@@ -21,9 +21,9 @@
     "phrases_file": "phrases.json",
     "audio_sprites": [
       {
-        "file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-        "bytes": 56388,
-        "sha256": "4f4b068a462a02bfe725b183b50a53ed6822c86731d04104bec50db2090d811f"
+        "file": "audio/w3_si_fr_es_zh_neural.opus",
+        "bytes": 140180,
+        "sha256": "3c7b25703c53c1a67b6b740d2c9eb5546cec205c5f4958a57347adaa2aaad164"
       }
     ],
     "webp_bundle_index": "webp_index.json"

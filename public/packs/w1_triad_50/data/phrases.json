@@ -18,9 +18,9 @@
       "tr": "geceyi gündüze katmak"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 0,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 322872,
+      "duration_ms": 2072
     }
   },
   {
@@ -42,9 +42,9 @@
       "tr": "geceyi gündüze katmak"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 580,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 324944,
+      "duration_ms": 3032
     }
   },
   {
@@ -66,9 +66,9 @@
       "tr": "gözden düşmek"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 1160,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 327976,
+      "duration_ms": 2072
     }
   },
   {
@@ -90,9 +90,9 @@
       "tr": "gözden düşmek"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 1740,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 330048,
+      "duration_ms": 2384
     }
   },
   {
@@ -114,9 +114,9 @@
       "tr": "işin kolayına kaçmak"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 2320,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 332432,
+      "duration_ms": 2072
     }
   },
   {
@@ -138,9 +138,9 @@
       "tr": "her şerde bir hayır"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 2900,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 334504,
+      "duration_ms": 2072
     }
   },
   {
@@ -162,9 +162,9 @@
       "tr": "dişini sıkmak"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 3480,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 336576,
+      "duration_ms": 2072
     }
   },
   {
@@ -186,9 +186,9 @@
       "tr": "satır aralarını okumak"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 4060,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 338648,
+      "duration_ms": 2144
     }
   },
   {
@@ -210,9 +210,9 @@
       "tr": "başa dönmek"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 4640,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 340792,
+      "duration_ms": 2120
     }
   },
   {
@@ -234,9 +234,9 @@
       "tr": "iki ucu keskin bıçak"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 5220,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 342912,
+      "duration_ms": 2072
     }
   },
   {
@@ -258,9 +258,9 @@
       "tr": "tam on ikiden vurmak"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 5800,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 344984,
+      "duration_ms": 2120
     }
   },
   {
@@ -282,9 +282,9 @@
       "tr": "buzları eritmek"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 6380,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 347104,
+      "duration_ms": 2072
     }
   },
   {
@@ -306,9 +306,9 @@
       "tr": "buzları eritmek"
     },
     "audio": {
-      "sprite_file": "audio/w1_triad_50_01.opus",
-      "start_ms": 6960,
-      "duration_ms": 580
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 349176,
+      "duration_ms": 2336
     }
   }
 ]

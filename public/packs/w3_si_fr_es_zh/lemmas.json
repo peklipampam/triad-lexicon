@@ -7,9 +7,9 @@
     "headword_norm": "ආයුබෝවන්",
     "phonetic_guide": "aa-yu-BO-wan",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
       "start_ms": 0,
-      "duration_ms": 580
+      "duration_ms": 2072
     }
   },
   {
@@ -18,7 +18,12 @@
     "lang": "en",
     "headword_raw": "Sinhala",
     "headword_norm": "sinhala",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_everyday",
@@ -26,7 +31,12 @@
     "lang": "en",
     "headword_raw": "everyday",
     "headword_norm": "everyday",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_word",
@@ -34,7 +44,12 @@
     "lang": "en",
     "headword_raw": "word",
     "headword_norm": "word",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_for",
@@ -42,7 +57,12 @@
     "lang": "en",
     "headword_raw": "for",
     "headword_norm": "for",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_hello",
@@ -50,7 +70,12 @@
     "lang": "en",
     "headword_raw": "Hello",
     "headword_norm": "hello",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_peace",
@@ -58,7 +83,12 @@
     "lang": "en",
     "headword_raw": "Peace",
     "headword_norm": "peace",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_bonjour",
@@ -68,9 +98,9 @@
     "headword_norm": "bonjour",
     "phonetic_guide": "bohn-ZHOOR",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 580,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 2072,
+      "duration_ms": 2072
     }
   },
   {
@@ -79,7 +109,12 @@
     "lang": "en",
     "headword_raw": "French",
     "headword_norm": "french",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_core",
@@ -87,7 +122,12 @@
     "lang": "en",
     "headword_raw": "core",
     "headword_norm": "core",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_expression",
@@ -95,7 +135,12 @@
     "lang": "en",
     "headword_raw": "expression",
     "headword_norm": "expression",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_es_buenos_días",
@@ -105,9 +150,9 @@
     "headword_norm": "buenos días",
     "phonetic_guide": "BWEH-nos DEE-ahs",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 1160,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 4144,
+      "duration_ms": 2168
     }
   },
   {
@@ -116,7 +161,12 @@
     "lang": "en",
     "headword_raw": "Spanish",
     "headword_norm": "spanish",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_es_buenos",
@@ -124,7 +174,12 @@
     "lang": "es",
     "headword_raw": "buenos",
     "headword_norm": "buenos",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_es_días",
@@ -132,7 +187,12 @@
     "lang": "es",
     "headword_raw": "días",
     "headword_norm": "días",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_zh_nǐ_hǎo",
@@ -142,9 +202,9 @@
     "headword_norm": "nǐ hǎo",
     "phonetic_guide": "ni3 hao3",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 1740,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 6312,
+      "duration_ms": 2072
     }
   },
   {
@@ -153,7 +213,12 @@
     "lang": "en",
     "headword_raw": "Mandarin",
     "headword_norm": "mandarin",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_tone",
@@ -161,7 +226,12 @@
     "lang": "en",
     "headword_raw": "tone",
     "headword_norm": "tone",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_marked",
@@ -169,7 +239,12 @@
     "lang": "en",
     "headword_raw": "marked",
     "headword_norm": "marked",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_pinyin",
@@ -177,7 +252,12 @@
     "lang": "en",
     "headword_raw": "Pinyin",
     "headword_norm": "pinyin",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_zh_nǐ",
@@ -185,7 +265,12 @@
     "lang": "zh",
     "headword_raw": "nǐ",
     "headword_norm": "nǐ",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_zh_hǎo",
@@ -193,7 +278,12 @@
     "lang": "zh",
     "headword_raw": "hǎo",
     "headword_norm": "hǎo",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_si_ස්තුතියි",
@@ -203,9 +293,9 @@
     "headword_norm": "ස්තුතියි",
     "phonetic_guide": "sthu-THI-yi",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 2320,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 8384,
+      "duration_ms": 2072
     }
   },
   {
@@ -214,7 +304,12 @@
     "lang": "en",
     "headword_raw": "Thank",
     "headword_norm": "thank",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_en_you",
@@ -222,7 +317,12 @@
     "lang": "en",
     "headword_raw": "You",
     "headword_norm": "you",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_merci_beaucoup",
@@ -232,9 +332,9 @@
     "headword_norm": "merci beaucoup",
     "phonetic_guide": "mehr-SEE boh-KOO",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 2900,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 10456,
+      "duration_ms": 2072
     }
   },
   {
@@ -243,7 +343,12 @@
     "lang": "fr",
     "headword_raw": "merci",
     "headword_norm": "merci",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_beaucoup",
@@ -251,7 +356,12 @@
     "lang": "fr",
     "headword_raw": "beaucoup",
     "headword_norm": "beaucoup",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_es_muchas_gracias",
@@ -261,9 +371,9 @@
     "headword_norm": "muchas gracias",
     "phonetic_guide": "MOO-chas GRAH-syahs",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 3480,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 12528,
+      "duration_ms": 2336
     }
   },
   {
@@ -272,7 +382,12 @@
     "lang": "es",
     "headword_raw": "muchas",
     "headword_norm": "muchas",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_es_gracias",
@@ -280,7 +395,12 @@
     "lang": "es",
     "headword_raw": "gracias",
     "headword_norm": "gracias",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_zh_xièxie",
@@ -290,9 +410,9 @@
     "headword_norm": "xièxie",
     "phonetic_guide": "xie4 xie5",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 4060,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 14864,
+      "duration_ms": 2072
     }
   },
   {
@@ -303,9 +423,9 @@
     "headword_norm": "තේරෙනවා",
     "phonetic_guide": "the-re-na-WAA",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 4640,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 16936,
+      "duration_ms": 2072
     }
   },
   {
@@ -314,7 +434,12 @@
     "lang": "en",
     "headword_raw": "Understand",
     "headword_norm": "understand",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_comprendre",
@@ -324,9 +449,9 @@
     "headword_norm": "comprendre",
     "phonetic_guide": "kohm-PRAHN-druh",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 5220,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 19008,
+      "duration_ms": 2072
     }
   },
   {
@@ -337,9 +462,9 @@
     "headword_norm": "comprender",
     "phonetic_guide": "kohm-pren-DEHR",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 5800,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 21080,
+      "duration_ms": 2072
     }
   },
   {
@@ -350,9 +475,9 @@
     "headword_norm": "míngbai",
     "phonetic_guide": "ming2 bai5",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 6380,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 23152,
+      "duration_ms": 2072
     }
   },
   {
@@ -363,9 +488,9 @@
     "headword_norm": "වැදගත්",
     "phonetic_guide": "va-da-GATH",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 6960,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 25224,
+      "duration_ms": 2072
     }
   },
   {
@@ -374,7 +499,12 @@
     "lang": "en",
     "headword_raw": "Important",
     "headword_norm": "important",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_essentiel",
@@ -384,9 +514,9 @@
     "headword_norm": "essentiel",
     "phonetic_guide": "eh-sahn-SYEL",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 7540,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 27296,
+      "duration_ms": 2072
     }
   },
   {
@@ -397,9 +527,9 @@
     "headword_norm": "imprescindible",
     "phonetic_guide": "eem-pres-seen-DEE-bleh",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 8120,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 29368,
+      "duration_ms": 2192
     }
   },
   {
@@ -410,9 +540,9 @@
     "headword_norm": "zhòngyào",
     "phonetic_guide": "zhong4 yao4",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 8700,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 31560,
+      "duration_ms": 2072
     }
   },
   {
@@ -423,9 +553,9 @@
     "headword_norm": "වතුර",
     "phonetic_guide": "wa-THU-ra",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 9280,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 33632,
+      "duration_ms": 2072
     }
   },
   {
@@ -434,7 +564,12 @@
     "lang": "en",
     "headword_raw": "Water",
     "headword_norm": "water",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_eau",
@@ -444,9 +579,9 @@
     "headword_norm": "eau",
     "phonetic_guide": "oh",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 9860,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 35704,
+      "duration_ms": 2072
     }
   },
   {
@@ -457,9 +592,9 @@
     "headword_norm": "agua",
     "phonetic_guide": "AH-gwah",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 10440,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 37776,
+      "duration_ms": 2072
     }
   },
   {
@@ -470,9 +605,9 @@
     "headword_norm": "shuǐ",
     "phonetic_guide": "shui3",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 11020,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 39848,
+      "duration_ms": 2072
     }
   },
   {
@@ -483,9 +618,9 @@
     "headword_norm": "ප්‍රශ්නය",
     "phonetic_guide": "prash-NA-ya",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 11600,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 41920,
+      "duration_ms": 2072
     }
   },
   {
@@ -494,7 +629,12 @@
     "lang": "en",
     "headword_raw": "Question",
     "headword_norm": "question",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_si_ප්",
@@ -502,7 +642,12 @@
     "lang": "si",
     "headword_raw": "ප්",
     "headword_norm": "ප්",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_si_රශ්නය",
@@ -510,7 +655,12 @@
     "lang": "si",
     "headword_raw": "රශ්නය",
     "headword_norm": "රශ්නය",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_question",
@@ -520,9 +670,9 @@
     "headword_norm": "question",
     "phonetic_guide": "kes-TYOHN",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 12180,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 43992,
+      "duration_ms": 2072
     }
   },
   {
@@ -533,9 +683,9 @@
     "headword_norm": "pregunta",
     "phonetic_guide": "preh-GOON-tah",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 12760,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 46064,
+      "duration_ms": 2072
     }
   },
   {
@@ -546,9 +696,9 @@
     "headword_norm": "wèntí",
     "phonetic_guide": "wen4 ti2",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 13340,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 48136,
+      "duration_ms": 2072
     }
   },
   {
@@ -559,9 +709,9 @@
     "headword_norm": "වෙලාව",
     "phonetic_guide": "we-LAA-wa",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 13920,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 50208,
+      "duration_ms": 2072
     }
   },
   {
@@ -570,7 +720,12 @@
     "lang": "en",
     "headword_raw": "Time",
     "headword_norm": "time",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_temps",
@@ -580,9 +735,9 @@
     "headword_norm": "temps",
     "phonetic_guide": "tahn",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 14500,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 52280,
+      "duration_ms": 2072
     }
   },
   {
@@ -593,9 +748,9 @@
     "headword_norm": "tiempo",
     "phonetic_guide": "TYEM-poh",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 15080,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 54352,
+      "duration_ms": 2072
     }
   },
   {
@@ -606,9 +761,9 @@
     "headword_norm": "shíjiān",
     "phonetic_guide": "shi2 jian1",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 15660,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 56424,
+      "duration_ms": 2072
     }
   },
   {
@@ -619,9 +774,9 @@
     "headword_norm": "වැඩ",
     "phonetic_guide": "va-DA",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 16240,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 58496,
+      "duration_ms": 2072
     }
   },
   {
@@ -630,7 +785,12 @@
     "lang": "en",
     "headword_raw": "Work",
     "headword_norm": "work",
-    "phonetic_guide": ""
+    "phonetic_guide": "",
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
   },
   {
     "lemma_id": "l_fr_travail",
@@ -640,9 +800,9 @@
     "headword_norm": "travail",
     "phonetic_guide": "tra-VYE",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 16820,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 60568,
+      "duration_ms": 2072
     }
   },
   {
@@ -653,9 +813,9 @@
     "headword_norm": "trabajo",
     "phonetic_guide": "trah-BAH-hoh",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 17400,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 62640,
+      "duration_ms": 2072
     }
   },
   {
@@ -666,9 +826,9 @@
     "headword_norm": "gōngzuò",
     "phonetic_guide": "gong1 zuo4",
     "audio": {
-      "sprite_file": "audio/w3_si_fr_es_zh_sprite_001.opus",
-      "start_ms": 17980,
-      "duration_ms": 580
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 64712,
+      "duration_ms": 2072
     }
   }
 ]
