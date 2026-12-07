@@ -1,0 +1,1154 @@
+[
+  {
+    "sense_id": "s_l_si_ආයුබෝවන්_01",
+    "lemma_id": "l_si_ආයුබෝවන්",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Sinhala for 'Hello Peace'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_sinhala_01",
+    "lemma_id": "l_en_sinhala",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Sinhala",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_everyday_01",
+    "lemma_id": "l_en_everyday",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): everyday",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_word_01",
+    "lemma_id": "l_en_word",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): word",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_for_01",
+    "lemma_id": "l_en_for",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): for",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_hello_01",
+    "lemma_id": "l_en_hello",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Hello",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_peace_01",
+    "lemma_id": "l_en_peace",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Peace",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_bonjour_01",
+    "lemma_id": "l_fr_bonjour",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "French for 'Hello Peace'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 2072,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_french_01",
+    "lemma_id": "l_en_french",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): French",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_core_01",
+    "lemma_id": "l_en_core",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): core",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_expression_01",
+    "lemma_id": "l_en_expression",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): expression",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_buenos_días_01",
+    "lemma_id": "l_es_buenos_días",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spanish for 'Hello Peace'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 4144,
+      "duration_ms": 2168
+    }
+  },
+  {
+    "sense_id": "s_l_en_spanish_01",
+    "lemma_id": "l_en_spanish",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Spanish",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_buenos_01",
+    "lemma_id": "l_es_buenos",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (ES): buenos",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_días_01",
+    "lemma_id": "l_es_días",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (ES): días",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_nǐ_hǎo_01",
+    "lemma_id": "l_zh_nǐ_hǎo",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Mandarin Pinyin for 'Hello Peace'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 6312,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_mandarin_01",
+    "lemma_id": "l_en_mandarin",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Mandarin",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_tone_01",
+    "lemma_id": "l_en_tone",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): tone",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_marked_01",
+    "lemma_id": "l_en_marked",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): marked",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_pinyin_01",
+    "lemma_id": "l_en_pinyin",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Pinyin",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_nǐ_01",
+    "lemma_id": "l_zh_nǐ",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (ZH): nǐ",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_hǎo_01",
+    "lemma_id": "l_zh_hǎo",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (ZH): hǎo",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_ස්තුතියි_01",
+    "lemma_id": "l_si_ස්තුතියි",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Sinhala for 'Thank You'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 8384,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_thank_01",
+    "lemma_id": "l_en_thank",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Thank",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_you_01",
+    "lemma_id": "l_en_you",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): You",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_merci_beaucoup_01",
+    "lemma_id": "l_fr_merci_beaucoup",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "French for 'Thank You'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 10456,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_merci_01",
+    "lemma_id": "l_fr_merci",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (FR): merci",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_beaucoup_01",
+    "lemma_id": "l_fr_beaucoup",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (FR): beaucoup",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_muchas_gracias_01",
+    "lemma_id": "l_es_muchas_gracias",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spanish for 'Thank You'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 12528,
+      "duration_ms": 2336
+    }
+  },
+  {
+    "sense_id": "s_l_es_muchas_01",
+    "lemma_id": "l_es_muchas",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (ES): muchas",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_gracias_01",
+    "lemma_id": "l_es_gracias",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (ES): gracias",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_xièxie_01",
+    "lemma_id": "l_zh_xièxie",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Mandarin Pinyin for 'Thank You'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 14864,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_තේරෙනවා_01",
+    "lemma_id": "l_si_තේරෙනවා",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Sinhala for 'Understand'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 16936,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_understand_01",
+    "lemma_id": "l_en_understand",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Understand",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_comprendre_01",
+    "lemma_id": "l_fr_comprendre",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "French for 'Understand'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 19008,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_comprender_01",
+    "lemma_id": "l_es_comprender",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spanish for 'Understand'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 21080,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_míngbai_01",
+    "lemma_id": "l_zh_míngbai",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Mandarin Pinyin for 'Understand'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 23152,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_වැදගත්_01",
+    "lemma_id": "l_si_වැදගත්",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Sinhala for 'Important'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 25224,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_important_01",
+    "lemma_id": "l_en_important",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Important",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_essentiel_01",
+    "lemma_id": "l_fr_essentiel",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "French for 'Important'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 27296,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_imprescindible_01",
+    "lemma_id": "l_es_imprescindible",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spanish for 'Important'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 29368,
+      "duration_ms": 2192
+    }
+  },
+  {
+    "sense_id": "s_l_zh_zhòngyào_01",
+    "lemma_id": "l_zh_zhòngyào",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Mandarin Pinyin for 'Important'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 31560,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_වතුර_01",
+    "lemma_id": "l_si_වතුර",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Sinhala for 'Water'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 33632,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_water_01",
+    "lemma_id": "l_en_water",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Water",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_eau_01",
+    "lemma_id": "l_fr_eau",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "French for 'Water'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 35704,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_agua_01",
+    "lemma_id": "l_es_agua",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spanish for 'Water'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 37776,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_shuǐ_01",
+    "lemma_id": "l_zh_shuǐ",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Mandarin Pinyin for 'Water'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 39848,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_ප්_රශ්නය_01",
+    "lemma_id": "l_si_ප්_රශ්නය",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Sinhala for 'Question'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 41920,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_question_01",
+    "lemma_id": "l_en_question",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Question",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_ප්_01",
+    "lemma_id": "l_si_ප්",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (SI): ප්",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_රශ්නය_01",
+    "lemma_id": "l_si_රශ්නය",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (SI): රශ්නය",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_question_01",
+    "lemma_id": "l_fr_question",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "French for 'Question'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 43992,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_pregunta_01",
+    "lemma_id": "l_es_pregunta",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spanish for 'Question'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 46064,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_wèntí_01",
+    "lemma_id": "l_zh_wèntí",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Mandarin Pinyin for 'Question'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 48136,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_වෙලාව_01",
+    "lemma_id": "l_si_වෙලාව",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Sinhala for 'Time'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 50208,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_time_01",
+    "lemma_id": "l_en_time",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Time",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_temps_01",
+    "lemma_id": "l_fr_temps",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "French for 'Time'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 52280,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_tiempo_01",
+    "lemma_id": "l_es_tiempo",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spanish for 'Time'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 54352,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_shíjiān_01",
+    "lemma_id": "l_zh_shíjiān",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Mandarin Pinyin for 'Time'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 56424,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_si_වැඩ_01",
+    "lemma_id": "l_si_වැඩ",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Sinhala for 'Work'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 58496,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_en_work_01",
+    "lemma_id": "l_en_work",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Wave 3 lexical token (EN): Work",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 0,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_fr_travail_01",
+    "lemma_id": "l_fr_travail",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "French for 'Work'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 60568,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_es_trabajo_01",
+    "lemma_id": "l_es_trabajo",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Spanish for 'Work'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 62640,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "sense_id": "s_l_zh_gōngzuò_01",
+    "lemma_id": "l_zh_gōngzuò",
+    "pack_id": "w3_si_fr_es_zh",
+    "pos": "expression",
+    "definition_tokens": [
+      {
+        "display": "Mandarin Pinyin for 'Work'",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "audio": {
+      "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+      "start_ms": 64712,
+      "duration_ms": 2072
+    }
+  }
+]

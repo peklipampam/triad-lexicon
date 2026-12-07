@@ -1,0 +1,31 @@
+{
+  "pack_id": "w2_uae_ar_hi_ml",
+  "schema_version": 1,
+  "content_version": "2.1.0-neural",
+  "wave": 2,
+  "languages": [
+    "ar",
+    "hi",
+    "ml"
+  ],
+  "concept_count": 15,
+  "lemma_count": 192,
+  "total_bytes": 412214,
+  "sha256": "d0d6672585977f8b300972d0954286fa366386ee594f606afe5d1742ef57f520",
+  "storage_format": "json_static_m1",
+  "files": {
+    "data_file": "concepts.json",
+    "lemmas_file": "lemmas.json",
+    "senses_file": "senses.json",
+    "phrases_file": "phrases.json",
+    "audio_sprites": [
+      {
+        "file": "audio/w2_uae_ar_hi_ml_neural.opus",
+        "bytes": 296088,
+        "sha256": "caaa24d99c0d8b77d047fac3f1cb8117b99a98180f735b2cd016da44b8928f86"
+      }
+    ],
+    "webp_bundle_index": "webp_index.json"
+  },
+  "built_at_iso": "2026-12-07T10:41:10.983651+00:00"
+}

@@ -29,3 +29,90 @@
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
 }
+
+@keyframes cardEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes matrixReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shakeWrong {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes popCombo {
+  0% { transform: scale(0.85); opacity: 0.6; }
+  60% { transform: scale(1.12); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes waveBar {
+  0%, 100% { transform: scaleY(0.35); opacity: 0.6; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+.animate-card-enter {
+  animation: cardEnter 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-matrix-reveal {
+  animation: matrixReveal 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-shake-wrong {
+  animation: shakeWrong 280ms ease-in-out;
+}
+
+.animate-pop-combo {
+  animation: popCombo 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-wave-bar {
+  animation: waveBar 900ms ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* 3D Flipcard Utilities */
+.flip-scene {
+  perspective: 1200px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  transform-style: preserve-3d;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flip-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}

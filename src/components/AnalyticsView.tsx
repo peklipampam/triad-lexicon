@@ -14,6 +14,12 @@ interface AnalyticsViewProps {
   brokenTapCount: number;
 }
 
+function formatLemmaLabel(lemmaId: string): { lang: string; word: string } {
+  const m = lemmaId.match(/^l_([a-z]{2})_(.+)$/);
+  if (!m) return { lang: 'LEX', word: lemmaId };
+  return { lang: m[1].toUpperCase(), word: m[2].replace(/_/g, ' ') };
+}
+
 export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
   concepts,
   fsrsCards,
@@ -22,7 +28,6 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
 }) => {
   const now = new Date();
 
-  // 1. Triad Symmetry Score (% of concepts with all active cards at stability >= 7d & R >= 0.85)
   const cardsByConcept = new Map<string, UserFsrsRow[]>();
   for (const c of fsrsCards) {
     if (!c.concept_id) continue;
@@ -48,7 +53,6 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
       ? Math.round((symmetricConcepts / concepts.length) * 100)
       : 0;
 
-  // 2. Pronunciation Friction Index (avg shadow_replays on "Good" / "Easy" ratings)
   const goodLogs = reviewLogs.filter((l) => l.rating >= 3);
   const avgShadowReplays =
     goodLogs.length > 0
@@ -58,7 +62,6 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
         ).toFixed(2)
       : '0.00';
 
-  // 3. Tap-to-Define Recursion Depth + Top 10 most-tapped lemmas
   const avgTapDepth =
     reviewLogs.length > 0
       ? (
@@ -77,7 +80,6 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
     .sort((a, b) => b[1] - a[1])
     .slice(0, 10);
 
-  // 4. 14-Day Go/No-Go Scorecard
   const activeDays = new Set(
     reviewLogs.map((l) => l.reviewed_at_iso.slice(0, 10))
   ).size;
@@ -92,10 +94,9 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
   const estSprintMin = ((medianCardSec * 10) / 60).toFixed(1);
 
   return (
-    <div className="flex-1 overflow-y-auto px-3 pb-20 pt-3 space-y-3">
+    <div className="flex-1 space-y-3 overflow-y-auto px-3 pb-20 pt-3 animate-card-enter">
       <h2 className="text-base font-bold text-white">Diagnostic Telemetry</h2>
 
-      {/* Primary KPI Grid */}
       <div className="grid grid-cols-3 gap-2">
         <div className="rounded-xl border border-slateborder bg-slatecard p-3">
           <div className="flex items-center gap-1 text-[11px] text-sky-400">
@@ -130,11 +131,10 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
         </div>
       </div>
 
-      {/* 14-Day Go / No-Go Scorecard */}
       <div className="rounded-2xl border border-slateborder bg-slatecard p-4">
         <div className="mb-2.5 flex items-center gap-1.5 text-sm font-bold text-white">
           <CheckCircle2 className="h-4 w-4 text-emerald-400" />
-          14-Day Milestone 1 Go / No-Go Gate
+          14-Day Habit Gate
         </div>
         <div className="space-y-2 text-xs">
           <div className="flex items-center justify-between rounded-lg bg-obsidian px-3 py-2">
@@ -162,10 +162,9 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
         </div>
       </div>
 
-      {/* Top 10 Most-Tapped Unfamiliar Lemmas */}
       <div className="rounded-2xl border border-slateborder bg-slatecard p-4">
         <h3 className="mb-2 text-sm font-bold text-white">
-          Top Tapped Lemmas (Next Enrichment Candidates)
+          Top Tapped Words (Enrichment Candidates)
         </h3>
         {topTapped.length === 0 ? (
           <p className="text-xs text-slate-400">
@@ -173,15 +172,25 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
           </p>
         ) : (
           <ul className="space-y-1.5 text-xs">
-            {topTapped.map(([lemmaId, count]) => (
-              <li
-                key={lemmaId}
-                className="flex items-center justify-between rounded-lg bg-obsidian px-3 py-1.5 font-mono"
-              >
-                <span className="text-slate-200">{lemmaId}</span>
-                <span className="text-sky-400">{count} taps</span>
-              </li>
-            ))}
+            {topTapped.map(([lemmaId, count]) => {
+              const { lang, word } = formatLemmaLabel(lemmaId);
+              return (
+                <li
+                  key={lemmaId}
+                  className="flex items-center justify-between rounded-lg bg-obsidian px-3 py-2"
+                >
+                  <div className="flex items-center gap-2">
+                    <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
+                      {lang}
+                    </span>
+                    <span className="font-medium text-slate-100">{word}</span>
+                  </div>
+                  <span className="font-mono text-sky-400">
+                    {count} {count === 1 ? 'tap' : 'taps'}
+                  </span>
+                </li>
+              );
+            })}
           </ul>
         )}
       </div>

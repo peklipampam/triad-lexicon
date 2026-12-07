@@ -1,0 +1,3133 @@
+[
+  {
+    "concept_id": "c_w3_0001_hello_peace",
+    "wave": 3,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "wave3_global",
+      "heritage"
+    ],
+    "visual": {
+      "kind": "visual_metaphor",
+      "webp_path": "visuals/c_w3_0001_hello_peace.webp",
+      "alt_text": "Wave 3 concept cue for Hello Peace"
+    },
+    "life_anchor_context": {
+      "region": "sri_lanka",
+      "scene_cue": "Global & Heritage anchor: Hello Peace"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "si": {
+        "lemma_id": "l_si_ආයුබෝවන්",
+        "sense_id": "s_l_si_ආයුබෝවන්_01",
+        "headword": "ආයුබෝවන්",
+        "phonetic_guide": "aa-yu-BO-wan",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 0,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Sinhala",
+            "lemma_id": "l_en_sinhala",
+            "sense_id": "s_l_en_sinhala_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "word",
+            "lemma_id": "l_en_word",
+            "sense_id": "s_l_en_word_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hello",
+            "lemma_id": "l_en_hello",
+            "sense_id": "s_l_en_hello_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Peace",
+            "lemma_id": "l_en_peace",
+            "sense_id": "s_l_en_peace_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ආයුබෝවන්",
+            "lemma_id": "l_si_ආයුබෝවන්",
+            "sense_id": "s_l_si_ආයුබෝවන්_01",
+            "lang": "si",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "ஆயுள் (aayul = long life)",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via TA: ஆயுள் (aayul = long life)"
+        }
+      },
+      "fr": {
+        "lemma_id": "l_fr_bonjour",
+        "sense_id": "s_l_fr_bonjour_01",
+        "headword": "bonjour",
+        "phonetic_guide": "bohn-ZHOOR",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 2072,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "French",
+            "lemma_id": "l_en_french",
+            "sense_id": "s_l_en_french_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hello",
+            "lemma_id": "l_en_hello",
+            "sense_id": "s_l_en_hello_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Peace",
+            "lemma_id": "l_en_peace",
+            "sense_id": "s_l_en_peace_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "bonjour",
+            "lemma_id": "l_fr_bonjour",
+            "sense_id": "s_l_fr_bonjour_01",
+            "lang": "fr",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "journal (jour = day)",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via EN: journal (jour = day)"
+        }
+      },
+      "es": {
+        "lemma_id": "l_es_buenos_días",
+        "sense_id": "s_l_es_buenos_días_01",
+        "headword": "buenos días",
+        "phonetic_guide": "BWEH-nos DEE-ahs",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 4144,
+          "duration_ms": 2168
+        },
+        "definition_tokens": [
+          {
+            "display": "Spanish",
+            "lemma_id": "l_en_spanish",
+            "sense_id": "s_l_en_spanish_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hello",
+            "lemma_id": "l_en_hello",
+            "sense_id": "s_l_en_hello_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Peace",
+            "lemma_id": "l_en_peace",
+            "sense_id": "s_l_en_peace_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "buenos",
+            "lemma_id": "l_es_buenos",
+            "sense_id": "s_l_es_buenos_01",
+            "lang": "es",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "es",
+            "is_tappable": false
+          },
+          {
+            "display": "días",
+            "lemma_id": "l_es_días",
+            "sense_id": "s_l_es_días_01",
+            "lang": "es",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "bonus / diary",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via EN: bonus / diary"
+        }
+      },
+      "zh": {
+        "lemma_id": "l_zh_nǐ_hǎo",
+        "sense_id": "s_l_zh_nǐ_hǎo_01",
+        "headword": "nǐ hǎo",
+        "phonetic_guide": "ni3 hao3",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 6312,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Mandarin",
+            "lemma_id": "l_en_mandarin",
+            "sense_id": "s_l_en_mandarin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "tone",
+            "lemma_id": "l_en_tone",
+            "sense_id": "s_l_en_tone_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "marked",
+            "lemma_id": "l_en_marked",
+            "sense_id": "s_l_en_marked_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Pinyin",
+            "lemma_id": "l_en_pinyin",
+            "sense_id": "s_l_en_pinyin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hello",
+            "lemma_id": "l_en_hello",
+            "sense_id": "s_l_en_hello_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Peace",
+            "lemma_id": "l_en_peace",
+            "sense_id": "s_l_en_peace_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "nǐ",
+            "lemma_id": "l_zh_nǐ",
+            "sense_id": "s_l_zh_nǐ_01",
+            "lang": "zh",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "zh",
+            "is_tappable": false
+          },
+          {
+            "display": "hǎo",
+            "lemma_id": "l_zh_hǎo",
+            "sense_id": "s_l_zh_hǎo_01",
+            "lang": "zh",
+            "is_tappable": true
+          }
+        ],
+        "chinese_ext": {
+          "pinyin_numbered": "ni3 hao3",
+          "tone_pattern": [
+            3,
+            3
+          ]
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w3_0002_thank_you",
+    "wave": 3,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "wave3_global",
+      "heritage"
+    ],
+    "visual": {
+      "kind": "visual_metaphor",
+      "webp_path": "visuals/c_w3_0002_thank_you.webp",
+      "alt_text": "Wave 3 concept cue for Thank You"
+    },
+    "life_anchor_context": {
+      "region": "sri_lanka",
+      "scene_cue": "Global & Heritage anchor: Thank You"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "si": {
+        "lemma_id": "l_si_ස්තුතියි",
+        "sense_id": "s_l_si_ස්තුතියි_01",
+        "headword": "ස්තුතියි",
+        "phonetic_guide": "sthu-THI-yi",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 8384,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Sinhala",
+            "lemma_id": "l_en_sinhala",
+            "sense_id": "s_l_en_sinhala_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "word",
+            "lemma_id": "l_en_word",
+            "sense_id": "s_l_en_word_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Thank",
+            "lemma_id": "l_en_thank",
+            "sense_id": "s_l_en_thank_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "You",
+            "lemma_id": "l_en_you",
+            "sense_id": "s_l_en_you_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ස්තුතියි",
+            "lemma_id": "l_si_ස්තුතියි",
+            "sense_id": "s_l_si_ස්තුතියි_01",
+            "lang": "si",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "துதி (thuthi = praise/thanks)",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via TA: துதி (thuthi = praise/thanks)"
+        }
+      },
+      "fr": {
+        "lemma_id": "l_fr_merci_beaucoup",
+        "sense_id": "s_l_fr_merci_beaucoup_01",
+        "headword": "merci beaucoup",
+        "phonetic_guide": "mehr-SEE boh-KOO",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 10456,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "French",
+            "lemma_id": "l_en_french",
+            "sense_id": "s_l_en_french_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Thank",
+            "lemma_id": "l_en_thank",
+            "sense_id": "s_l_en_thank_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "You",
+            "lemma_id": "l_en_you",
+            "sense_id": "s_l_en_you_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "merci",
+            "lemma_id": "l_fr_merci",
+            "sense_id": "s_l_fr_merci_01",
+            "lang": "fr",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "fr",
+            "is_tappable": false
+          },
+          {
+            "display": "beaucoup",
+            "lemma_id": "l_fr_beaucoup",
+            "sense_id": "s_l_fr_beaucoup_01",
+            "lang": "fr",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "mercy (origin: reward/thanks)",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via EN: mercy (origin: reward/thanks)"
+        }
+      },
+      "es": {
+        "lemma_id": "l_es_muchas_gracias",
+        "sense_id": "s_l_es_muchas_gracias_01",
+        "headword": "muchas gracias",
+        "phonetic_guide": "MOO-chas GRAH-syahs",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 12528,
+          "duration_ms": 2336
+        },
+        "definition_tokens": [
+          {
+            "display": "Spanish",
+            "lemma_id": "l_en_spanish",
+            "sense_id": "s_l_en_spanish_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Thank",
+            "lemma_id": "l_en_thank",
+            "sense_id": "s_l_en_thank_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "You",
+            "lemma_id": "l_en_you",
+            "sense_id": "s_l_en_you_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "muchas",
+            "lemma_id": "l_es_muchas",
+            "sense_id": "s_l_es_muchas_01",
+            "lang": "es",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "es",
+            "is_tappable": false
+          },
+          {
+            "display": "gracias",
+            "lemma_id": "l_es_gracias",
+            "sense_id": "s_l_es_gracias_01",
+            "lang": "es",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "grace / gratitude",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: grace / gratitude"
+        }
+      },
+      "zh": {
+        "lemma_id": "l_zh_xièxie",
+        "sense_id": "s_l_zh_xièxie_01",
+        "headword": "xièxie",
+        "phonetic_guide": "xie4 xie5",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 14864,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Mandarin",
+            "lemma_id": "l_en_mandarin",
+            "sense_id": "s_l_en_mandarin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "tone",
+            "lemma_id": "l_en_tone",
+            "sense_id": "s_l_en_tone_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "marked",
+            "lemma_id": "l_en_marked",
+            "sense_id": "s_l_en_marked_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Pinyin",
+            "lemma_id": "l_en_pinyin",
+            "sense_id": "s_l_en_pinyin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Thank",
+            "lemma_id": "l_en_thank",
+            "sense_id": "s_l_en_thank_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "You",
+            "lemma_id": "l_en_you",
+            "sense_id": "s_l_en_you_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "xièxie",
+            "lemma_id": "l_zh_xièxie",
+            "sense_id": "s_l_zh_xièxie_01",
+            "lang": "zh",
+            "is_tappable": true
+          }
+        ],
+        "chinese_ext": {
+          "pinyin_numbered": "xie4 xie5",
+          "tone_pattern": [
+            4,
+            5
+          ]
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w3_0003_understand",
+    "wave": 3,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "wave3_global",
+      "heritage"
+    ],
+    "visual": {
+      "kind": "visual_metaphor",
+      "webp_path": "visuals/c_w3_0003_understand.webp",
+      "alt_text": "Wave 3 concept cue for Understand"
+    },
+    "life_anchor_context": {
+      "region": "sri_lanka",
+      "scene_cue": "Global & Heritage anchor: Understand"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "si": {
+        "lemma_id": "l_si_තේරෙනවා",
+        "sense_id": "s_l_si_තේරෙනවා_01",
+        "headword": "තේරෙනවා",
+        "phonetic_guide": "the-re-na-WAA",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 16936,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Sinhala",
+            "lemma_id": "l_en_sinhala",
+            "sense_id": "s_l_en_sinhala_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "word",
+            "lemma_id": "l_en_word",
+            "sense_id": "s_l_en_word_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Understand",
+            "lemma_id": "l_en_understand",
+            "sense_id": "s_l_en_understand_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "තේරෙනවා",
+            "lemma_id": "l_si_තේරෙනවා",
+            "sense_id": "s_l_si_තේරෙනවා_01",
+            "lang": "si",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "தெரியும் (theriyum)",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via TA: தெரியும் (theriyum)"
+        }
+      },
+      "fr": {
+        "lemma_id": "l_fr_comprendre",
+        "sense_id": "s_l_fr_comprendre_01",
+        "headword": "comprendre",
+        "phonetic_guide": "kohm-PRAHN-druh",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 19008,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "French",
+            "lemma_id": "l_en_french",
+            "sense_id": "s_l_en_french_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Understand",
+            "lemma_id": "l_en_understand",
+            "sense_id": "s_l_en_understand_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "comprendre",
+            "lemma_id": "l_fr_comprendre",
+            "sense_id": "s_l_fr_comprendre_01",
+            "lang": "fr",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "comprehend",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: comprehend"
+        }
+      },
+      "es": {
+        "lemma_id": "l_es_comprender",
+        "sense_id": "s_l_es_comprender_01",
+        "headword": "comprender",
+        "phonetic_guide": "kohm-pren-DEHR",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 21080,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Spanish",
+            "lemma_id": "l_en_spanish",
+            "sense_id": "s_l_en_spanish_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Understand",
+            "lemma_id": "l_en_understand",
+            "sense_id": "s_l_en_understand_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "comprender",
+            "lemma_id": "l_es_comprender",
+            "sense_id": "s_l_es_comprender_01",
+            "lang": "es",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "comprehend",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: comprehend"
+        }
+      },
+      "zh": {
+        "lemma_id": "l_zh_míngbai",
+        "sense_id": "s_l_zh_míngbai_01",
+        "headword": "míngbai",
+        "phonetic_guide": "ming2 bai5",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 23152,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Mandarin",
+            "lemma_id": "l_en_mandarin",
+            "sense_id": "s_l_en_mandarin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "tone",
+            "lemma_id": "l_en_tone",
+            "sense_id": "s_l_en_tone_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "marked",
+            "lemma_id": "l_en_marked",
+            "sense_id": "s_l_en_marked_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Pinyin",
+            "lemma_id": "l_en_pinyin",
+            "sense_id": "s_l_en_pinyin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Understand",
+            "lemma_id": "l_en_understand",
+            "sense_id": "s_l_en_understand_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "míngbai",
+            "lemma_id": "l_zh_míngbai",
+            "sense_id": "s_l_zh_míngbai_01",
+            "lang": "zh",
+            "is_tappable": true
+          }
+        ],
+        "chinese_ext": {
+          "pinyin_numbered": "ming2 bai5",
+          "tone_pattern": [
+            2,
+            5
+          ]
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w3_0004_important",
+    "wave": 3,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "wave3_global",
+      "heritage"
+    ],
+    "visual": {
+      "kind": "visual_metaphor",
+      "webp_path": "visuals/c_w3_0004_important.webp",
+      "alt_text": "Wave 3 concept cue for Important"
+    },
+    "life_anchor_context": {
+      "region": "sri_lanka",
+      "scene_cue": "Global & Heritage anchor: Important"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "si": {
+        "lemma_id": "l_si_වැදගත්",
+        "sense_id": "s_l_si_වැදගත්_01",
+        "headword": "වැදගත්",
+        "phonetic_guide": "va-da-GATH",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 25224,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Sinhala",
+            "lemma_id": "l_en_sinhala",
+            "sense_id": "s_l_en_sinhala_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "word",
+            "lemma_id": "l_en_word",
+            "sense_id": "s_l_en_word_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Important",
+            "lemma_id": "l_en_important",
+            "sense_id": "s_l_en_important_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "වැදගත්",
+            "lemma_id": "l_si_වැදගත්",
+            "sense_id": "s_l_si_වැදගත්_01",
+            "lang": "si",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "important",
+          "relationship": "shared_root",
+          "bridge_note": "Everyday Sri Lankan Sinhala core adjective."
+        }
+      },
+      "fr": {
+        "lemma_id": "l_fr_essentiel",
+        "sense_id": "s_l_fr_essentiel_01",
+        "headword": "essentiel",
+        "phonetic_guide": "eh-sahn-SYEL",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 27296,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "French",
+            "lemma_id": "l_en_french",
+            "sense_id": "s_l_en_french_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Important",
+            "lemma_id": "l_en_important",
+            "sense_id": "s_l_en_important_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "essentiel",
+            "lemma_id": "l_fr_essentiel",
+            "sense_id": "s_l_fr_essentiel_01",
+            "lang": "fr",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "essential",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: essential"
+        }
+      },
+      "es": {
+        "lemma_id": "l_es_imprescindible",
+        "sense_id": "s_l_es_imprescindible_01",
+        "headword": "imprescindible",
+        "phonetic_guide": "eem-pres-seen-DEE-bleh",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 29368,
+          "duration_ms": 2192
+        },
+        "definition_tokens": [
+          {
+            "display": "Spanish",
+            "lemma_id": "l_en_spanish",
+            "sense_id": "s_l_en_spanish_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Important",
+            "lemma_id": "l_en_important",
+            "sense_id": "s_l_en_important_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "imprescindible",
+            "lemma_id": "l_es_imprescindible",
+            "sense_id": "s_l_es_imprescindible_01",
+            "lang": "es",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "indispensable",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via EN: indispensable"
+        }
+      },
+      "zh": {
+        "lemma_id": "l_zh_zhòngyào",
+        "sense_id": "s_l_zh_zhòngyào_01",
+        "headword": "zhòngyào",
+        "phonetic_guide": "zhong4 yao4",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 31560,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Mandarin",
+            "lemma_id": "l_en_mandarin",
+            "sense_id": "s_l_en_mandarin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "tone",
+            "lemma_id": "l_en_tone",
+            "sense_id": "s_l_en_tone_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "marked",
+            "lemma_id": "l_en_marked",
+            "sense_id": "s_l_en_marked_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Pinyin",
+            "lemma_id": "l_en_pinyin",
+            "sense_id": "s_l_en_pinyin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Important",
+            "lemma_id": "l_en_important",
+            "sense_id": "s_l_en_important_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "zhòngyào",
+            "lemma_id": "l_zh_zhòngyào",
+            "sense_id": "s_l_zh_zhòngyào_01",
+            "lang": "zh",
+            "is_tappable": true
+          }
+        ],
+        "chinese_ext": {
+          "pinyin_numbered": "zhong4 yao4",
+          "tone_pattern": [
+            4,
+            4
+          ]
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w3_0005_water",
+    "wave": 3,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "wave3_global",
+      "heritage"
+    ],
+    "visual": {
+      "kind": "visual_metaphor",
+      "webp_path": "visuals/c_w3_0005_water.webp",
+      "alt_text": "Wave 3 concept cue for Water"
+    },
+    "life_anchor_context": {
+      "region": "sri_lanka",
+      "scene_cue": "Global & Heritage anchor: Water"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "si": {
+        "lemma_id": "l_si_වතුර",
+        "sense_id": "s_l_si_වතුර_01",
+        "headword": "වතුර",
+        "phonetic_guide": "wa-THU-ra",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 33632,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Sinhala",
+            "lemma_id": "l_en_sinhala",
+            "sense_id": "s_l_en_sinhala_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "word",
+            "lemma_id": "l_en_word",
+            "sense_id": "s_l_en_word_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Water",
+            "lemma_id": "l_en_water",
+            "sense_id": "s_l_en_water_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "වතුර",
+            "lemma_id": "l_si_වතුර",
+            "sense_id": "s_l_si_වතුර_01",
+            "lang": "si",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "தண்ணீர் (everyday pair)",
+          "relationship": "shared_root",
+          "bridge_note": "Sri Lanka daily essential."
+        }
+      },
+      "fr": {
+        "lemma_id": "l_fr_eau",
+        "sense_id": "s_l_fr_eau_01",
+        "headword": "eau",
+        "phonetic_guide": "oh",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 35704,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "French",
+            "lemma_id": "l_en_french",
+            "sense_id": "s_l_en_french_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Water",
+            "lemma_id": "l_en_water",
+            "sense_id": "s_l_en_water_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "eau",
+            "lemma_id": "l_fr_eau",
+            "sense_id": "s_l_fr_eau_01",
+            "lang": "fr",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "eau de parfum",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via EN: eau de parfum"
+        }
+      },
+      "es": {
+        "lemma_id": "l_es_agua",
+        "sense_id": "s_l_es_agua_01",
+        "headword": "agua",
+        "phonetic_guide": "AH-gwah",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 37776,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Spanish",
+            "lemma_id": "l_en_spanish",
+            "sense_id": "s_l_en_spanish_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Water",
+            "lemma_id": "l_en_water",
+            "sense_id": "s_l_en_water_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "agua",
+            "lemma_id": "l_es_agua",
+            "sense_id": "s_l_es_agua_01",
+            "lang": "es",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "aquatic / aquarium",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: aquatic / aquarium"
+        }
+      },
+      "zh": {
+        "lemma_id": "l_zh_shuǐ",
+        "sense_id": "s_l_zh_shuǐ_01",
+        "headword": "shuǐ",
+        "phonetic_guide": "shui3",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 39848,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Mandarin",
+            "lemma_id": "l_en_mandarin",
+            "sense_id": "s_l_en_mandarin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "tone",
+            "lemma_id": "l_en_tone",
+            "sense_id": "s_l_en_tone_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "marked",
+            "lemma_id": "l_en_marked",
+            "sense_id": "s_l_en_marked_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Pinyin",
+            "lemma_id": "l_en_pinyin",
+            "sense_id": "s_l_en_pinyin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Water",
+            "lemma_id": "l_en_water",
+            "sense_id": "s_l_en_water_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "shuǐ",
+            "lemma_id": "l_zh_shuǐ",
+            "sense_id": "s_l_zh_shuǐ_01",
+            "lang": "zh",
+            "is_tappable": true
+          }
+        ],
+        "chinese_ext": {
+          "pinyin_numbered": "shui3",
+          "tone_pattern": [
+            3
+          ]
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w3_0006_question",
+    "wave": 3,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "wave3_global",
+      "heritage"
+    ],
+    "visual": {
+      "kind": "visual_metaphor",
+      "webp_path": "visuals/c_w3_0006_question.webp",
+      "alt_text": "Wave 3 concept cue for Question"
+    },
+    "life_anchor_context": {
+      "region": "sri_lanka",
+      "scene_cue": "Global & Heritage anchor: Question"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "si": {
+        "lemma_id": "l_si_ප්_රශ්නය",
+        "sense_id": "s_l_si_ප්_රශ්නය_01",
+        "headword": "ප්‍රශ්නය",
+        "phonetic_guide": "prash-NA-ya",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 41920,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Sinhala",
+            "lemma_id": "l_en_sinhala",
+            "sense_id": "s_l_en_sinhala_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "word",
+            "lemma_id": "l_en_word",
+            "sense_id": "s_l_en_word_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Question",
+            "lemma_id": "l_en_question",
+            "sense_id": "s_l_en_question_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ප්",
+            "lemma_id": "l_si_ප්",
+            "sense_id": "s_l_si_ප්_01",
+            "lang": "si",
+            "is_tappable": true
+          },
+          {
+            "display": "‍",
+            "lang": "si",
+            "is_tappable": false
+          },
+          {
+            "display": "රශ්නය",
+            "lemma_id": "l_si_රශ්නය",
+            "sense_id": "s_l_si_රශ්නය_01",
+            "lang": "si",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "பிரச்சினை (pirachinai)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: பிரச்சினை (pirachinai)"
+        }
+      },
+      "fr": {
+        "lemma_id": "l_fr_question",
+        "sense_id": "s_l_fr_question_01",
+        "headword": "question",
+        "phonetic_guide": "kes-TYOHN",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 43992,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "French",
+            "lemma_id": "l_en_french",
+            "sense_id": "s_l_en_french_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Question",
+            "lemma_id": "l_en_question",
+            "sense_id": "s_l_en_question_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "question",
+            "lemma_id": "l_fr_question",
+            "sense_id": "s_l_fr_question_01",
+            "lang": "fr",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "question",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: question"
+        }
+      },
+      "es": {
+        "lemma_id": "l_es_pregunta",
+        "sense_id": "s_l_es_pregunta_01",
+        "headword": "pregunta",
+        "phonetic_guide": "preh-GOON-tah",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 46064,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Spanish",
+            "lemma_id": "l_en_spanish",
+            "sense_id": "s_l_en_spanish_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Question",
+            "lemma_id": "l_en_question",
+            "sense_id": "s_l_en_question_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "pregunta",
+            "lemma_id": "l_es_pregunta",
+            "sense_id": "s_l_es_pregunta_01",
+            "lang": "es",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "question / ask",
+          "relationship": "shared_root",
+          "bridge_note": "False-friend alert: 'cuestión' means issue/matter, not question."
+        }
+      },
+      "zh": {
+        "lemma_id": "l_zh_wèntí",
+        "sense_id": "s_l_zh_wèntí_01",
+        "headword": "wèntí",
+        "phonetic_guide": "wen4 ti2",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 48136,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Mandarin",
+            "lemma_id": "l_en_mandarin",
+            "sense_id": "s_l_en_mandarin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "tone",
+            "lemma_id": "l_en_tone",
+            "sense_id": "s_l_en_tone_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "marked",
+            "lemma_id": "l_en_marked",
+            "sense_id": "s_l_en_marked_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Pinyin",
+            "lemma_id": "l_en_pinyin",
+            "sense_id": "s_l_en_pinyin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Question",
+            "lemma_id": "l_en_question",
+            "sense_id": "s_l_en_question_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "wèntí",
+            "lemma_id": "l_zh_wèntí",
+            "sense_id": "s_l_zh_wèntí_01",
+            "lang": "zh",
+            "is_tappable": true
+          }
+        ],
+        "chinese_ext": {
+          "pinyin_numbered": "wen4 ti2",
+          "tone_pattern": [
+            4,
+            2
+          ]
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w3_0007_time",
+    "wave": 3,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "wave3_global",
+      "heritage"
+    ],
+    "visual": {
+      "kind": "visual_metaphor",
+      "webp_path": "visuals/c_w3_0007_time.webp",
+      "alt_text": "Wave 3 concept cue for Time"
+    },
+    "life_anchor_context": {
+      "region": "sri_lanka",
+      "scene_cue": "Global & Heritage anchor: Time"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "si": {
+        "lemma_id": "l_si_වෙලාව",
+        "sense_id": "s_l_si_වෙලාව_01",
+        "headword": "වෙලාව",
+        "phonetic_guide": "we-LAA-wa",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 50208,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Sinhala",
+            "lemma_id": "l_en_sinhala",
+            "sense_id": "s_l_en_sinhala_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "word",
+            "lemma_id": "l_en_word",
+            "sense_id": "s_l_en_word_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Time",
+            "lemma_id": "l_en_time",
+            "sense_id": "s_l_en_time_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "වෙලාව",
+            "lemma_id": "l_si_වෙලාව",
+            "sense_id": "s_l_si_වෙලාව_01",
+            "lang": "si",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "வேளை (velai)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: வேளை (velai)"
+        }
+      },
+      "fr": {
+        "lemma_id": "l_fr_temps",
+        "sense_id": "s_l_fr_temps_01",
+        "headword": "temps",
+        "phonetic_guide": "tahn",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 52280,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "French",
+            "lemma_id": "l_en_french",
+            "sense_id": "s_l_en_french_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Time",
+            "lemma_id": "l_en_time",
+            "sense_id": "s_l_en_time_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "temps",
+            "lemma_id": "l_fr_temps",
+            "sense_id": "s_l_fr_temps_01",
+            "lang": "fr",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "temporal / tempo",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: temporal / tempo"
+        }
+      },
+      "es": {
+        "lemma_id": "l_es_tiempo",
+        "sense_id": "s_l_es_tiempo_01",
+        "headword": "tiempo",
+        "phonetic_guide": "TYEM-poh",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 54352,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Spanish",
+            "lemma_id": "l_en_spanish",
+            "sense_id": "s_l_en_spanish_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Time",
+            "lemma_id": "l_en_time",
+            "sense_id": "s_l_en_time_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "tiempo",
+            "lemma_id": "l_es_tiempo",
+            "sense_id": "s_l_es_tiempo_01",
+            "lang": "es",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "tempo / temporary",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: tempo / temporary"
+        }
+      },
+      "zh": {
+        "lemma_id": "l_zh_shíjiān",
+        "sense_id": "s_l_zh_shíjiān_01",
+        "headword": "shíjiān",
+        "phonetic_guide": "shi2 jian1",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 56424,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Mandarin",
+            "lemma_id": "l_en_mandarin",
+            "sense_id": "s_l_en_mandarin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "tone",
+            "lemma_id": "l_en_tone",
+            "sense_id": "s_l_en_tone_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "marked",
+            "lemma_id": "l_en_marked",
+            "sense_id": "s_l_en_marked_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Pinyin",
+            "lemma_id": "l_en_pinyin",
+            "sense_id": "s_l_en_pinyin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Time",
+            "lemma_id": "l_en_time",
+            "sense_id": "s_l_en_time_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "shíjiān",
+            "lemma_id": "l_zh_shíjiān",
+            "sense_id": "s_l_zh_shíjiān_01",
+            "lang": "zh",
+            "is_tappable": true
+          }
+        ],
+        "chinese_ext": {
+          "pinyin_numbered": "shi2 jian1",
+          "tone_pattern": [
+            2,
+            1
+          ]
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w3_0008_work",
+    "wave": 3,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "wave3_global",
+      "heritage"
+    ],
+    "visual": {
+      "kind": "visual_metaphor",
+      "webp_path": "visuals/c_w3_0008_work.webp",
+      "alt_text": "Wave 3 concept cue for Work"
+    },
+    "life_anchor_context": {
+      "region": "sri_lanka",
+      "scene_cue": "Global & Heritage anchor: Work"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "si": {
+        "lemma_id": "l_si_වැඩ",
+        "sense_id": "s_l_si_වැඩ_01",
+        "headword": "වැඩ",
+        "phonetic_guide": "va-DA",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 58496,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Sinhala",
+            "lemma_id": "l_en_sinhala",
+            "sense_id": "s_l_en_sinhala_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "word",
+            "lemma_id": "l_en_word",
+            "sense_id": "s_l_en_word_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Work",
+            "lemma_id": "l_en_work",
+            "sense_id": "s_l_en_work_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "වැඩ",
+            "lemma_id": "l_si_වැඩ",
+            "sense_id": "s_l_si_වැඩ_01",
+            "lang": "si",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "வேலை (velai)",
+          "relationship": "shared_root",
+          "bridge_note": "Everyday Sri Lankan Sinhala."
+        }
+      },
+      "fr": {
+        "lemma_id": "l_fr_travail",
+        "sense_id": "s_l_fr_travail_01",
+        "headword": "travail",
+        "phonetic_guide": "tra-VYE",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 60568,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "French",
+            "lemma_id": "l_en_french",
+            "sense_id": "s_l_en_french_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Work",
+            "lemma_id": "l_en_work",
+            "sense_id": "s_l_en_work_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "travail",
+            "lemma_id": "l_fr_travail",
+            "sense_id": "s_l_fr_travail_01",
+            "lang": "fr",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "travail",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via EN: travail"
+        }
+      },
+      "es": {
+        "lemma_id": "l_es_trabajo",
+        "sense_id": "s_l_es_trabajo_01",
+        "headword": "trabajo",
+        "phonetic_guide": "trah-BAH-hoh",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 62640,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Spanish",
+            "lemma_id": "l_en_spanish",
+            "sense_id": "s_l_en_spanish_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "core",
+            "lemma_id": "l_en_core",
+            "sense_id": "s_l_en_core_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Work",
+            "lemma_id": "l_en_work",
+            "sense_id": "s_l_en_work_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "trabajo",
+            "lemma_id": "l_es_trabajo",
+            "sense_id": "s_l_es_trabajo_01",
+            "lang": "es",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "travail",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via EN: travail"
+        }
+      },
+      "zh": {
+        "lemma_id": "l_zh_gōngzuò",
+        "sense_id": "s_l_zh_gōngzuò_01",
+        "headword": "gōngzuò",
+        "phonetic_guide": "gong1 zuo4",
+        "register": "neutral",
+        "audio": {
+          "sprite_file": "audio/w3_si_fr_es_zh_neural.opus",
+          "start_ms": 64712,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Mandarin",
+            "lemma_id": "l_en_mandarin",
+            "sense_id": "s_l_en_mandarin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "tone",
+            "lemma_id": "l_en_tone",
+            "sense_id": "s_l_en_tone_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "marked",
+            "lemma_id": "l_en_marked",
+            "sense_id": "s_l_en_marked_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Pinyin",
+            "lemma_id": "l_en_pinyin",
+            "sense_id": "s_l_en_pinyin_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Work",
+            "lemma_id": "l_en_work",
+            "sense_id": "s_l_en_work_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "gōngzuò",
+            "lemma_id": "l_zh_gōngzuò",
+            "sense_id": "s_l_zh_gōngzuò_01",
+            "lang": "zh",
+            "is_tappable": true
+          }
+        ],
+        "chinese_ext": {
+          "pinyin_numbered": "gong1 zuo4",
+          "tone_pattern": [
+            1,
+            4
+          ]
+        }
+      }
+    }
+  }
+]

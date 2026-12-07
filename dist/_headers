@@ -1,0 +1,14 @@
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: no-cache
+
+/packs/*.opus
+  Content-Type: audio/ogg; codecs=opus
+  Cache-Control: public, max-age=31536000, immutable
+
+/packs/*.webp
+  Content-Type: image/webp
+  Cache-Control: public, max-age=31536000, immutable

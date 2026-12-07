@@ -1,0 +1,314 @@
+[
+  {
+    "phrase_id": "p_en_burn_midnight_oil",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "burn the midnight oil",
+    "phrase_norm": "burn the midnight oil",
+    "definition_tokens": [
+      {
+        "display": "Work late into the night on a demanding project.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "இரவு பகலாக உழை",
+      "en": "burn the midnight oil",
+      "tr": "geceyi gündüze katmak"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 322872,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "phrase_id": "p_tr_geceyi_gunduze_katmak",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "tr",
+    "phrase_text": "geceyi gündüze katmak",
+    "phrase_norm": "geceyi gündüze katmak",
+    "definition_tokens": [
+      {
+        "display": "Bir işi yetiştirmek için durmadan çalışmak.",
+        "lang": "tr",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "இரவு பகலாக உழை",
+      "en": "burn the midnight oil",
+      "tr": "geceyi gündüze katmak"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 324944,
+      "duration_ms": 3032
+    }
+  },
+  {
+    "phrase_id": "p_en_fall_out_of_favor",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "fall out of favor",
+    "phrase_norm": "fall out of favor",
+    "definition_tokens": [
+      {
+        "display": "Lose approval or trust after previously being popular.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "மதிப்பை இழ",
+      "en": "fall out of favor",
+      "tr": "gözden düşmek"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 327976,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "phrase_id": "p_tr_gozden_dusmek",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "tr",
+    "phrase_text": "gözden düşmek",
+    "phrase_norm": "gözden düşmek",
+    "definition_tokens": [
+      {
+        "display": "Eski değerini ve güvenini yitirmek.",
+        "lang": "tr",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "மதிப்பை இழ",
+      "en": "fall out of favor",
+      "tr": "gözden düşmek"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 330048,
+      "duration_ms": 2384
+    }
+  },
+  {
+    "phrase_id": "p_en_cut_corners",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "cut corners",
+    "phrase_norm": "cut corners",
+    "definition_tokens": [
+      {
+        "display": "Do something hastily to save time at the expense of quality.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "குறுக்குவழி தேடு",
+      "en": "cut corners",
+      "tr": "işin kolayına kaçmak"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 332432,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "phrase_id": "p_en_silver_lining",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "silver lining",
+    "phrase_norm": "silver lining",
+    "definition_tokens": [
+      {
+        "display": "A hopeful aspect inside a difficult situation.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "இருளில் ஒளிக்கீற்று",
+      "en": "silver lining",
+      "tr": "her şerde bir hayır"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 334504,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "phrase_id": "p_en_bite_the_bullet",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "bite the bullet",
+    "phrase_norm": "bite the bullet",
+    "definition_tokens": [
+      {
+        "display": "Endure a difficult but unavoidable task bravely.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "துணிந்து எதிர்கொள்",
+      "en": "bite the bullet",
+      "tr": "dişini sıkmak"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 336576,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "phrase_id": "p_en_read_between_lines",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "read between the lines",
+    "phrase_norm": "read between the lines",
+    "definition_tokens": [
+      {
+        "display": "Infer an unspoken meaning from subtle cues.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "உள்ளர்த்தத்தைப் புரிந்துகொள்",
+      "en": "read between the lines",
+      "tr": "satır aralarını okumak"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 338648,
+      "duration_ms": 2144
+    }
+  },
+  {
+    "phrase_id": "p_en_back_to_drawing_board",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "back to the drawing board",
+    "phrase_norm": "back to the drawing board",
+    "definition_tokens": [
+      {
+        "display": "Restart a plan from scratch after failure.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "முதலிலிருந்து தொடங்கு",
+      "en": "back to the drawing board",
+      "tr": "başa dönmek"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 340792,
+      "duration_ms": 2120
+    }
+  },
+  {
+    "phrase_id": "p_en_double_edged_sword",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "double-edged sword",
+    "phrase_norm": "double-edged sword",
+    "definition_tokens": [
+      {
+        "display": "Something bringing both benefit and danger.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "இருபுறமும் கூர்மையான வாள்",
+      "en": "double-edged sword",
+      "tr": "iki ucu keskin bıçak"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 342912,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "phrase_id": "p_en_hit_the_nail",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "hit the nail on the head",
+    "phrase_norm": "hit the nail on the head",
+    "definition_tokens": [
+      {
+        "display": "Identify the exact core of a problem accurately.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "சரியாகச் சுட்டிக்காட்டு",
+      "en": "hit the nail on the head",
+      "tr": "tam on ikiden vurmak"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 344984,
+      "duration_ms": 2120
+    }
+  },
+  {
+    "phrase_id": "p_en_break_the_ice",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "en",
+    "phrase_text": "break the ice",
+    "phrase_norm": "break the ice",
+    "definition_tokens": [
+      {
+        "display": "Relieve initial tension to start warm conversation.",
+        "lang": "en",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "தயக்கத்தை உடை",
+      "en": "break the ice",
+      "tr": "buzları eritmek"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 347104,
+      "duration_ms": 2072
+    }
+  },
+  {
+    "phrase_id": "p_tr_buzlari_eritmek",
+    "pack_id": "pack_w1_triad_50",
+    "lang": "tr",
+    "phrase_text": "buzları eritmek",
+    "phrase_norm": "buzları eritmek",
+    "definition_tokens": [
+      {
+        "display": "İlk tanışmadaki soğukluğu gidermek.",
+        "lang": "tr",
+        "is_tappable": false
+      }
+    ],
+    "triad_links": {
+      "ta": "தயக்கத்தை உடை",
+      "en": "break the ice",
+      "tr": "buzları eritmek"
+    },
+    "audio": {
+      "sprite_file": "audio/pack_w1_triad_50_neural.opus",
+      "start_ms": 349176,
+      "duration_ms": 2336
+    }
+  }
+]

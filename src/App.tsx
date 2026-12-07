@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { BarChart3, HardDrive, Layers, Settings, Shuffle } from 'lucide-react';
+import { BarChart3, Compass, HardDrive, Layers, Settings } from 'lucide-react';
 import { DEFAULT_USER_SETTINGS, WebStorageAdapter } from './db/WebStorageAdapter';
 import { fetchOnlineDictionaryFallback, type OnlineLookupResult } from './engine/onlineFallback';
 import type {
@@ -38,6 +38,7 @@ import {
   spreadBacklogOverDays
 } from './engine/scheduler';
 import { audioEngine } from './engine/audio';
+import { sfx } from './engine/sfx';
 import {
   popDrawerFrame,
   pushDrawerFrame,
@@ -51,10 +52,10 @@ import { QuickCaptureModal } from './components/QuickCaptureModal';
 import { AnalyticsView } from './components/AnalyticsView';
 import { SettingsBackupView } from './components/SettingsBackupView';
 import { PackManagerView } from './components/PackManagerView';
-import { ConfusionDrillView } from './components/ConfusionDrillView';
+import { ExploreRoomsView } from './components/ExploreRoomsView';
 
-const APP_VERSION = '3.0.0-pwa';
-type TabId = 'sprint' | 'drills' | 'packs' | 'analytics' | 'settings';
+const APP_VERSION = '4.0.0-pwa';
+type TabId = 'sprint' | 'rooms' | 'packs' | 'analytics' | 'settings';
 
 function getPackBaseUrlForWave(wave: 1 | 2 | 3): string {
   const match = PACK_CATALOG.find((p) => p.wave === wave);
@@ -93,6 +94,10 @@ export const App: React.FC = () => {
   const [quickCaptureOpen, setQuickCaptureOpen] = useState(false);
   const [shadowStage, setShadowStage] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+
+  useEffect(() => {
+    sfx.setMuted(silentMode);
+  }, [silentMode]);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
@@ -141,7 +146,6 @@ export const App: React.FC = () => {
     void (async () => {
       try {
         const status = await bootstrapDefaultPack(repo, DEFAULT_PACK_BASE_URL);
-        // Ensure all 4 recall modes exist for installed concepts
         const [allConcepts, allCards] = await Promise.all([
           repo.getAllConcepts(),
           repo.getAllFsrsCards()
@@ -257,6 +261,7 @@ export const App: React.FC = () => {
 
   const openLemmaInDrawer = useCallback(
     async (lemmaId: string, senseId: string | undefined) => {
+      sfx.playTap();
       const lookup = await repo.getLemmaWithSenses(lemmaId, senseId);
       if (!lookup) {
         setBrokenTapCount((n) => n + 1);
@@ -311,6 +316,7 @@ export const App: React.FC = () => {
       if (token.phrase_id) {
         const phrase = await repo.getPhrase(token.phrase_id);
         if (phrase) {
+          sfx.playTap();
           setDrawerStack((prev) => {
             const res = pushDrawerFrame(
               prev,
@@ -346,6 +352,14 @@ export const App: React.FC = () => {
   const handleRate = useCallback(
     async (rating: 1 | 2 | 3 | 4) => {
       if (!currentItem) return;
+      if (rating === 1) {
+        sfx.playAgain();
+      } else if (rating === 2) {
+        sfx.playTap();
+      } else {
+        sfx.playGood(completedInSprint + 1);
+      }
+
       const now = new Date();
       const updated = gradeFsrsCard(
         currentItem.fsrs,
@@ -367,8 +381,13 @@ export const App: React.FC = () => {
 
       await repo.saveReviewTransaction(updated, log, siblings, getBuryDate(now));
 
+      const nextCompleted = completedInSprint + 1;
+      if (nextCompleted >= settings.sprint_size || dueQueue.length <= 1) {
+        sfx.playComplete();
+      }
+
       setRevealed(false);
-      setCompletedInSprint((n) => n + 1);
+      setCompletedInSprint(nextCompleted);
       setCardStartedAt(Date.now());
       setCardShadowReplays(0);
       setCardMaxTapDepth(0);
@@ -378,6 +397,9 @@ export const App: React.FC = () => {
     },
     [
       currentItem,
+      completedInSprint,
+      dueQueue.length,
+      settings.sprint_size,
       settings.target_retention_primary,
       fsrsCards,
       cardStartedAt,
@@ -395,6 +417,7 @@ export const App: React.FC = () => {
       try {
         const res = await installCatalogPack(repo, entry, true);
         await refreshState();
+        sfx.playComplete();
         showToast(
           `Installed ${entry.pack_id} (${res.manifest.concept_count} concepts, +${res.newCardsCreated} cards)`
         );
@@ -435,6 +458,7 @@ export const App: React.FC = () => {
       const initialFsrs = createInitialQuickCaptureFsrs(qcardId, lang, now);
       await repo.upsertQuickCapture(captureRow, initialFsrs);
       await refreshState();
+      sfx.playGood(1);
       showToast(`Queued "${rawText}" into FSRS`);
     },
     [repo, refreshState, showToast]
@@ -472,6 +496,7 @@ export const App: React.FC = () => {
         updated_at_iso: new Date().toISOString()
       });
       await refreshState();
+      sfx.playTap();
       showToast('Personal note override saved');
     },
     [repo, refreshState, showToast]
@@ -512,25 +537,38 @@ export const App: React.FC = () => {
     [repo, refreshState]
   );
 
+  const switchTab = (next: TabId) => {
+    if (next !== tab) {
+      sfx.playTap();
+      setTab(next);
+    }
+  };
+
   return (
     <div className="mx-auto flex h-full max-w-lg flex-col bg-obsidian text-slate-100">
       <TopStatusBar
         completedInSprint={completedInSprint}
         sprintTotal={settings.sprint_size}
+        totalLoadedConcepts={concepts.length}
         packStatus={packStatus}
         silentMode={silentMode}
         onToggleSilentMode={() => {
           setSilentMode((s) => {
             const next = !s;
+            sfx.setMuted(next);
+            if (!next) sfx.playTap();
             showToast(
               next
-                ? 'Silent Mode ON — Mode 4 audio cards deferred'
-                : 'Silent Mode OFF — All 4 modes active'
+                ? 'Silent Mode ON — Audio cards & SFX muted'
+                : 'Audio & SFX ON — All 4 recall modes active'
             );
             return next;
           });
         }}
-        onOpenQuickCapture={() => setQuickCaptureOpen(true)}
+        onOpenQuickCapture={() => {
+          sfx.playTap();
+          setQuickCaptureOpen(true);
+        }}
       />
 
       {toast && (
@@ -553,7 +591,10 @@ export const App: React.FC = () => {
                   : DEFAULT_PACK_BASE_URL
               }
               shadowStage={shadowStage}
-              onReveal={() => setRevealed(true)}
+              onReveal={() => {
+                sfx.playReveal();
+                setRevealed(true);
+              }}
               onRate={handleRate}
               onPlayAudio={handlePlayAudio}
               onShadowRecord={handleShadowRecord}
@@ -561,9 +602,9 @@ export const App: React.FC = () => {
               onSaveCustomNote={handleSaveCustomNote}
             />
           ) : (
-            <div className="flex flex-1 flex-col items-center justify-center px-6 text-center">
-              <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-6">
-                <h2 className="text-xl font-bold text-emerald-300">
+            <div className="flex flex-1 flex-col items-center justify-center px-6 text-center animate-card-enter">
+              <div className="rounded-3xl border border-emerald-500/30 bg-emerald-500/10 p-6">
+                <h2 className="text-xl font-extrabold text-emerald-300">
                   Sprint Complete
                 </h2>
                 <p className="mt-2 text-xs text-slate-300">
@@ -571,14 +612,27 @@ export const App: React.FC = () => {
                   {settings.daily_new_concepts_cap}/day) are cleared.
                   {silentMode && ' Audio-First cards are deferred in Silent Mode.'}
                 </p>
+                <button
+                  type="button"
+                  onClick={() => switchTab('rooms')}
+                  className="mt-4 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 active:scale-95"
+                >
+                  Explore Rooms
+                </button>
               </div>
             </div>
           )}
         </>
       )}
 
-      {tab === 'drills' && (
-        <ConfusionDrillView concepts={concepts} fsrsCards={fsrsCards} />
+      {tab === 'rooms' && (
+        <ExploreRoomsView
+          concepts={concepts}
+          fsrsCards={fsrsCards}
+          getPackBaseUrl={getPackBaseUrlForWave}
+          onPlayAudio={handlePlayAudio}
+          onTapToken={handleTapToken}
+        />
       )}
 
       {tab === 'packs' && (
@@ -616,8 +670,8 @@ export const App: React.FC = () => {
       <nav className="sticky bottom-0 z-20 grid grid-cols-5 border-t border-slateborder bg-slatecard/95 py-2 text-[10px] backdrop-blur">
         <button
           type="button"
-          onClick={() => setTab('sprint')}
-          className={`flex flex-col items-center gap-0.5 ${
+          onClick={() => switchTab('sprint')}
+          className={`flex flex-col items-center gap-0.5 transition active:scale-95 ${
             tab === 'sprint' ? 'font-bold text-sky-400' : 'text-slate-400'
           }`}
         >
@@ -626,18 +680,18 @@ export const App: React.FC = () => {
         </button>
         <button
           type="button"
-          onClick={() => setTab('drills')}
-          className={`flex flex-col items-center gap-0.5 ${
-            tab === 'drills' ? 'font-bold text-sky-400' : 'text-slate-400'
+          onClick={() => switchTab('rooms')}
+          className={`flex flex-col items-center gap-0.5 transition active:scale-95 ${
+            tab === 'rooms' ? 'font-bold text-sky-400' : 'text-slate-400'
           }`}
         >
-          <Shuffle className="h-4 w-4" />
-          Drills
+          <Compass className="h-4 w-4" />
+          Rooms
         </button>
         <button
           type="button"
-          onClick={() => setTab('packs')}
-          className={`flex flex-col items-center gap-0.5 ${
+          onClick={() => switchTab('packs')}
+          className={`flex flex-col items-center gap-0.5 transition active:scale-95 ${
             tab === 'packs' ? 'font-bold text-sky-400' : 'text-slate-400'
           }`}
         >
@@ -646,18 +700,18 @@ export const App: React.FC = () => {
         </button>
         <button
           type="button"
-          onClick={() => setTab('analytics')}
-          className={`flex flex-col items-center gap-0.5 ${
+          onClick={() => switchTab('analytics')}
+          className={`flex flex-col items-center gap-0.5 transition active:scale-95 ${
             tab === 'analytics' ? 'font-bold text-sky-400' : 'text-slate-400'
           }`}
         >
           <BarChart3 className="h-4 w-4" />
-          Telemetry
+          Stats
         </button>
         <button
           type="button"
-          onClick={() => setTab('settings')}
-          className={`flex flex-col items-center gap-0.5 ${
+          onClick={() => switchTab('settings')}
+          className={`flex flex-col items-center gap-0.5 transition active:scale-95 ${
             tab === 'settings' ? 'font-bold text-sky-400' : 'text-slate-400'
           }`}
         >
@@ -675,10 +729,12 @@ export const App: React.FC = () => {
         hasOnlineProxy={Boolean(settings.online_fallback_worker_url)}
         onOnlineFallback={(word, lang) => void handleOnlineFallback(word, lang)}
         onBackStep={() => {
+          sfx.playTap();
           setDrawerCappedWarn(false);
           setDrawerStack((prev) => popDrawerFrame(prev));
         }}
         onCloseAll={() => {
+          sfx.playTap();
           setDrawerCappedWarn(false);
           setDrawerStack([]);
         }}
@@ -692,7 +748,10 @@ export const App: React.FC = () => {
             top?.kind === 'phrase'
               ? top.phrase?.pack_id
               : top?.lemmaResult?.lemma.pack_id;
-          const baseUrl = pid && pid !== 'online_cache' ? `/packs/${pid}` : DEFAULT_PACK_BASE_URL;
+          const baseUrl =
+            pid && pid !== 'online_cache'
+              ? `/packs/${pid}`
+              : DEFAULT_PACK_BASE_URL;
           void handlePlayAudio(ref, rate, baseUrl);
         }}
         onShadowRecord={(ref) => {
@@ -701,7 +760,10 @@ export const App: React.FC = () => {
             top?.kind === 'phrase'
               ? top.phrase?.pack_id
               : top?.lemmaResult?.lemma.pack_id;
-          const baseUrl = pid && pid !== 'online_cache' ? `/packs/${pid}` : DEFAULT_PACK_BASE_URL;
+          const baseUrl =
+            pid && pid !== 'online_cache'
+              ? `/packs/${pid}`
+              : DEFAULT_PACK_BASE_URL;
           void handleShadowRecord(ref, baseUrl);
         }}
         onAddToFsrsQueue={(word, lang, note) => {

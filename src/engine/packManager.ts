@@ -21,11 +21,12 @@ export interface PackCatalogEntry {
 
 export const PACK_CATALOG: PackCatalogEntry[] = [
   {
-    pack_id: 'w1_triad_50',
+    pack_id: 'pack_w1_triad_50',
     title: 'Wave 1 — Primary Triad (TA | EN | TR)',
     wave: 1,
     languages: ['ta', 'en', 'tr'],
-    description: '50 real-friction C1/C2 concepts: Tamil roots, Turkish→English nuance gaps, false friends, and idioms.',
+    description:
+      '50 real-friction C1/C2 concepts: Tamil roots, Turkish→English nuance gaps, false friends, and idioms.',
     localBaseUrl: '/packs/w1_triad_50',
     estimatedSizeLabel: '1.5 MB'
   },
@@ -34,7 +35,8 @@ export const PACK_CATALOG: PackCatalogEntry[] = [
     title: 'Wave 2 — UAE Daily Utility (AR | HI | ML)',
     wave: 2,
     languages: ['ar', 'hi', 'ml'],
-    description: '15 UAE daily concepts: Arabic MSA + Gulf spoken, Hindi Latin phonetic, and Malayalam with Tamil-cognate bridges.',
+    description:
+      '15 UAE daily concepts: Arabic MSA + Gulf spoken, Hindi Latin phonetic, and Malayalam with Tamil-cognate bridges.',
     localBaseUrl: '/packs/w2_uae_ar_hi_ml',
     estimatedSizeLabel: '412 KB'
   },
@@ -43,7 +45,8 @@ export const PACK_CATALOG: PackCatalogEntry[] = [
     title: 'Wave 3 — Heritage & Global (SI | FR | ES | ZH)',
     wave: 3,
     languages: ['si', 'fr', 'es', 'zh'],
-    description: '8 heritage & global starter concepts: Sinhala script, French/Spanish phonetic overlays, and tone-coded Pinyin Mandarin.',
+    description:
+      '8 heritage & global starter concepts: Sinhala script, French/Spanish phonetic overlays, and tone-coded Pinyin Mandarin.',
     localBaseUrl: '/packs/w3_si_fr_es_zh',
     estimatedSizeLabel: '204 KB'
   }

@@ -1,0 +1,5941 @@
+[
+  {
+    "concept_id": "c_w2_0001_how_much",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0001_how_much.webp",
+      "alt_text": "UAE daily utility cue for How Much"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: How Much"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_بكم_هذا؟",
+        "sense_id": "s_l_ar_بكم_هذا؟_01",
+        "headword": "بكم هذا؟",
+        "phonetic_guide": "bi-KAM haa-dha?",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 0,
+          "duration_ms": 2216
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "How",
+            "lemma_id": "l_en_how",
+            "sense_id": "s_l_en_how_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Much",
+            "lemma_id": "l_en_much",
+            "sense_id": "s_l_en_much_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "بكم",
+            "lemma_id": "l_ar_بكم",
+            "sense_id": "s_l_ar_بكم_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "هذا؟",
+            "lemma_id": "l_ar_هذا؟",
+            "sense_id": "s_l_ar_هذا؟_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "كم السعر؟",
+          "spoken_gulf_uae": "بكم هذا؟",
+          "spoken_gulf_phonetic": "bi-KAM haa-dha?",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 0,
+            "duration_ms": 2216
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "fiyat / hesap",
+          "relationship": "shared_root",
+          "bridge_note": "Ask price clearly in Dubai souks & shops."
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_ye_KIT_ne_ka_hai",
+        "sense_id": "s_l_hi_ye_KIT_ne_ka_hai_01",
+        "headword": "ye KIT-ne ka hai?",
+        "phonetic_guide": "ye KIT-ne ka hai?",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 2216,
+          "duration_ms": 2264
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "How",
+            "lemma_id": "l_en_how",
+            "sense_id": "s_l_en_how_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Much",
+            "lemma_id": "l_en_much",
+            "sense_id": "s_l_en_much_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ye",
+            "lemma_id": "l_hi_ye",
+            "sense_id": "s_l_hi_ye_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "KIT",
+            "lemma_id": "l_hi_KIT",
+            "sense_id": "s_l_hi_KIT_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ne",
+            "lemma_id": "l_hi_ne",
+            "sense_id": "s_l_hi_ne_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ka",
+            "lemma_id": "l_hi_ka",
+            "sense_id": "s_l_hi_ka_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "hai",
+            "lemma_id": "l_hi_hai",
+            "sense_id": "s_l_hi_hai_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "?",
+            "lang": "hi",
+            "is_tappable": false
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "how much",
+          "relationship": "shared_root",
+          "bridge_note": "Essential daily UAE retail phrase."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_i_thu_ETH_ra_roo_ba",
+        "sense_id": "s_l_ml_i_thu_ETH_ra_roo_ba_01",
+        "headword": "i-thu ETH-ra roo-ba?",
+        "phonetic_guide": "i-thu ETH-ra roo-ba?",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 4480,
+          "duration_ms": 4328
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "How",
+            "lemma_id": "l_en_how",
+            "sense_id": "s_l_en_how_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Much",
+            "lemma_id": "l_en_much",
+            "sense_id": "s_l_en_much_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "i",
+            "lemma_id": "l_ml_i",
+            "sense_id": "s_l_ml_i_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "thu",
+            "lemma_id": "l_ml_thu",
+            "sense_id": "s_l_ml_thu_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "ETH",
+            "lemma_id": "l_ml_ETH",
+            "sense_id": "s_l_ml_ETH_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "ra",
+            "lemma_id": "l_ml_ra",
+            "sense_id": "s_l_ml_ra_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "roo",
+            "lemma_id": "l_ml_roo",
+            "sense_id": "s_l_ml_roo_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "ba",
+            "lemma_id": "l_ml_ba",
+            "sense_id": "s_l_ml_ba_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "?",
+            "lang": "ml",
+            "is_tappable": false
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "இது எவ்வளவு? (ethra ~ eththanai)",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via TA: இது எவ்வளவு? (ethra ~ eththanai)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0002_no_problem",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0002_no_problem.webp",
+      "alt_text": "UAE daily utility cue for No Problem"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: No Problem"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_ما_في_مشكلة",
+        "sense_id": "s_l_ar_ما_في_مشكلة_01",
+        "headword": "ما في مشكلة",
+        "phonetic_guide": "MAA-fi MUSH-ki-la",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 8808,
+          "duration_ms": 2432
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "No",
+            "lemma_id": "l_en_no",
+            "sense_id": "s_l_en_no_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Problem",
+            "lemma_id": "l_en_problem",
+            "sense_id": "s_l_en_problem_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ما",
+            "lemma_id": "l_ar_ما",
+            "sense_id": "s_l_ar_ما_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "في",
+            "lemma_id": "l_ar_في",
+            "sense_id": "s_l_ar_في_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "مشكلة",
+            "lemma_id": "l_ar_مشكلة",
+            "sense_id": "s_l_ar_مشكلة_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "لا مشكلة",
+          "spoken_gulf_uae": "ما في مشكلة",
+          "spoken_gulf_phonetic": "MAA-fi MUSH-ki-la",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 8808,
+            "duration_ms": 2432
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "müşkül (difficulty)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: müşkül (difficulty)"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_KOI_baat_na_HEEN",
+        "sense_id": "s_l_hi_KOI_baat_na_HEEN_01",
+        "headword": "KOI baat na-HEEN",
+        "phonetic_guide": "KOI baat na-HEEN",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 11240,
+          "duration_ms": 2744
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "No",
+            "lemma_id": "l_en_no",
+            "sense_id": "s_l_en_no_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Problem",
+            "lemma_id": "l_en_problem",
+            "sense_id": "s_l_en_problem_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "KOI",
+            "lemma_id": "l_hi_KOI",
+            "sense_id": "s_l_hi_KOI_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "baat",
+            "lemma_id": "l_hi_baat",
+            "sense_id": "s_l_hi_baat_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "na",
+            "lemma_id": "l_hi_na",
+            "sense_id": "s_l_hi_na_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "HEEN",
+            "lemma_id": "l_hi_HEEN",
+            "sense_id": "s_l_hi_HEEN_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "sorun yok",
+          "relationship": "shared_root",
+          "bridge_note": "Universal UAE polite reassurance."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_KU_zhap_pam_il_LA",
+        "sense_id": "s_l_ml_KU_zhap_pam_il_LA_01",
+        "headword": "KU-zhap-pam il-LA",
+        "phonetic_guide": "KU-zhap-pam il-LA",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 13984,
+          "duration_ms": 4256
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "No",
+            "lemma_id": "l_en_no",
+            "sense_id": "s_l_en_no_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Problem",
+            "lemma_id": "l_en_problem",
+            "sense_id": "s_l_en_problem_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "KU",
+            "lemma_id": "l_ml_KU",
+            "sense_id": "s_l_ml_KU_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "zhap",
+            "lemma_id": "l_ml_zhap",
+            "sense_id": "s_l_ml_zhap_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "pam",
+            "lemma_id": "l_ml_pam",
+            "sense_id": "s_l_ml_pam_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "il",
+            "lemma_id": "l_ml_il",
+            "sense_id": "s_l_ml_il_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "LA",
+            "lemma_id": "l_ml_LA",
+            "sense_id": "s_l_ml_LA_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "குழப்பம் இல்லை (kuzhappam illai)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: குழப்பம் இல்லை (kuzhappam illai)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0003_right_now",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_office",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0003_right_now.webp",
+      "alt_text": "UAE daily utility cue for Right Now"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae office scenario: Right Now"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_الحين",
+        "sense_id": "s_l_ar_الحين_01",
+        "headword": "الحين",
+        "phonetic_guide": "al-HEEN",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 18240,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Right",
+            "lemma_id": "l_en_right",
+            "sense_id": "s_l_en_right_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Now",
+            "lemma_id": "l_en_now",
+            "sense_id": "s_l_en_now_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "الحين",
+            "lemma_id": "l_ar_الحين",
+            "sense_id": "s_l_ar_الحين_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "الآن",
+          "spoken_gulf_uae": "الحين",
+          "spoken_gulf_phonetic": "al-HEEN",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 18240,
+            "duration_ms": 2072
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "an / hemen",
+          "relationship": "shared_root",
+          "bridge_note": "Gulf 'al-heen' replaces MSA 'al-aan' in UAE speech."
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_a_BHEE",
+        "sense_id": "s_l_hi_a_BHEE_01",
+        "headword": "a-BHEE",
+        "phonetic_guide": "a-BHEE",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 20312,
+          "duration_ms": 2144
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Right",
+            "lemma_id": "l_en_right",
+            "sense_id": "s_l_en_right_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Now",
+            "lemma_id": "l_en_now",
+            "sense_id": "s_l_en_now_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "a",
+            "lemma_id": "l_hi_a",
+            "sense_id": "s_l_hi_a_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "BHEE",
+            "lemma_id": "l_hi_BHEE",
+            "sense_id": "s_l_hi_BHEE_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "right now",
+          "relationship": "shared_root",
+          "bridge_note": "Used constantly in UAE delivery & office calls."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_ip_PO",
+        "sense_id": "s_l_ml_ip_PO_01",
+        "headword": "ip-PO",
+        "phonetic_guide": "ip-PO",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 22456,
+          "duration_ms": 2336
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Right",
+            "lemma_id": "l_en_right",
+            "sense_id": "s_l_en_right_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Now",
+            "lemma_id": "l_en_now",
+            "sense_id": "s_l_en_now_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ip",
+            "lemma_id": "l_ml_ip",
+            "sense_id": "s_l_ml_ip_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "PO",
+            "lemma_id": "l_ml_PO",
+            "sense_id": "s_l_ml_PO_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "இப்போ (ippo)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: இப்போ (ippo)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0004_wait_a_moment",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0004_wait_a_moment.webp",
+      "alt_text": "UAE daily utility cue for Wait A Moment"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: Wait A Moment"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_لحظة_شوي",
+        "sense_id": "s_l_ar_لحظة_شوي_01",
+        "headword": "لحظة شوي",
+        "phonetic_guide": "LAH-za shway",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 24792,
+          "duration_ms": 2360
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Wait",
+            "lemma_id": "l_en_wait",
+            "sense_id": "s_l_en_wait_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "A",
+            "lemma_id": "l_en_a",
+            "sense_id": "s_l_en_a_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Moment",
+            "lemma_id": "l_en_moment",
+            "sense_id": "s_l_en_moment_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "لحظة",
+            "lemma_id": "l_ar_لحظة",
+            "sense_id": "s_l_ar_لحظة_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "شوي",
+            "lemma_id": "l_ar_شوي",
+            "sense_id": "s_l_ar_شوي_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "انتظر لحظة",
+          "spoken_gulf_uae": "لحظة شوي",
+          "spoken_gulf_phonetic": "LAH-za shway",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 24792,
+            "duration_ms": 2360
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "lahza (moment)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: lahza (moment)"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_ek_MI_nut_ru_KI_ye",
+        "sense_id": "s_l_hi_ek_MI_nut_ru_KI_ye_01",
+        "headword": "ek MI-nut ru-KI-ye",
+        "phonetic_guide": "ek MI-nut ru-KI-ye",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 27152,
+          "duration_ms": 2480
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Wait",
+            "lemma_id": "l_en_wait",
+            "sense_id": "s_l_en_wait_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "A",
+            "lemma_id": "l_en_a",
+            "sense_id": "s_l_en_a_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Moment",
+            "lemma_id": "l_en_moment",
+            "sense_id": "s_l_en_moment_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ek",
+            "lemma_id": "l_hi_ek",
+            "sense_id": "s_l_hi_ek_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "MI",
+            "lemma_id": "l_hi_MI",
+            "sense_id": "s_l_hi_MI_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "nut",
+            "lemma_id": "l_hi_nut",
+            "sense_id": "s_l_hi_nut_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ru",
+            "lemma_id": "l_hi_ru",
+            "sense_id": "s_l_hi_ru_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "KI",
+            "lemma_id": "l_hi_KI",
+            "sense_id": "s_l_hi_KI_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ye",
+            "lemma_id": "l_hi_ye",
+            "sense_id": "s_l_hi_ye_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "minute",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via EN: minute"
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_o_ru_MI_nut_nil_KU",
+        "sense_id": "s_l_ml_o_ru_MI_nut_nil_KU_01",
+        "headword": "o-ru MI-nut nil-KU",
+        "phonetic_guide": "o-ru MI-nut nil-KU",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 29632,
+          "duration_ms": 4424
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Wait",
+            "lemma_id": "l_en_wait",
+            "sense_id": "s_l_en_wait_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "A",
+            "lemma_id": "l_en_a",
+            "sense_id": "s_l_en_a_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Moment",
+            "lemma_id": "l_en_moment",
+            "sense_id": "s_l_en_moment_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "o",
+            "lemma_id": "l_ml_o",
+            "sense_id": "s_l_ml_o_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "ru",
+            "lemma_id": "l_ml_ru",
+            "sense_id": "s_l_ml_ru_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "MI",
+            "lemma_id": "l_ml_MI",
+            "sense_id": "s_l_ml_MI_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "nut",
+            "lemma_id": "l_ml_nut",
+            "sense_id": "s_l_ml_nut_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "nil",
+            "lemma_id": "l_ml_nil",
+            "sense_id": "s_l_ml_nil_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "KU",
+            "lemma_id": "l_ml_KU",
+            "sense_id": "s_l_ml_KU_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "ஒரு நிமிடம் நில் (nil ~ nilku)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: ஒரு நிமிடம் நில் (nil ~ nilku)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0005_finished_ready",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_office",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0005_finished_ready.webp",
+      "alt_text": "UAE daily utility cue for Finished Ready"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae office scenario: Finished Ready"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_خلاص_جاهز",
+        "sense_id": "s_l_ar_خلاص_جاهز_01",
+        "headword": "خلاص جاهز",
+        "phonetic_guide": "kha-LAAS JAA-hiz",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 34056,
+          "duration_ms": 2456
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Finished",
+            "lemma_id": "l_en_finished",
+            "sense_id": "s_l_en_finished_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Ready",
+            "lemma_id": "l_en_ready",
+            "sense_id": "s_l_en_ready_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "خلاص",
+            "lemma_id": "l_ar_خلاص",
+            "sense_id": "s_l_ar_خلاص_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "جاهز",
+            "lemma_id": "l_ar_جاهز",
+            "sense_id": "s_l_ar_جاهز_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "انتهى / جاهز",
+          "spoken_gulf_uae": "خلاص جاهز",
+          "spoken_gulf_phonetic": "kha-LAAS JAA-hiz",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 34056,
+            "duration_ms": 2456
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "halas / hazır",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via TR: halas / hazır"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_tai_YAAR_ho_ga_YAA",
+        "sense_id": "s_l_hi_tai_YAAR_ho_ga_YAA_01",
+        "headword": "tai-YAAR ho ga-YAA",
+        "phonetic_guide": "tai-YAAR ho ga-YAA",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 36512,
+          "duration_ms": 2840
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Finished",
+            "lemma_id": "l_en_finished",
+            "sense_id": "s_l_en_finished_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Ready",
+            "lemma_id": "l_en_ready",
+            "sense_id": "s_l_en_ready_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "tai",
+            "lemma_id": "l_hi_tai",
+            "sense_id": "s_l_hi_tai_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "YAAR",
+            "lemma_id": "l_hi_YAAR",
+            "sense_id": "s_l_hi_YAAR_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ho",
+            "lemma_id": "l_hi_ho",
+            "sense_id": "s_l_hi_ho_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ga",
+            "lemma_id": "l_hi_ga",
+            "sense_id": "s_l_hi_ga_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "YAA",
+            "lemma_id": "l_hi_YAA",
+            "sense_id": "s_l_hi_YAA_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "teyyar / hazır",
+          "relationship": "shared_root",
+          "bridge_note": "Indicates task or order completion."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_theer_NNU_re_di_AA_yi",
+        "sense_id": "s_l_ml_theer_NNU_re_di_AA_yi_01",
+        "headword": "theer-NNU / re-di AA-yi",
+        "phonetic_guide": "theer-NNU / re-di AA-yi",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 39352,
+          "duration_ms": 5336
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Finished",
+            "lemma_id": "l_en_finished",
+            "sense_id": "s_l_en_finished_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Ready",
+            "lemma_id": "l_en_ready",
+            "sense_id": "s_l_en_ready_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "theer",
+            "lemma_id": "l_ml_theer",
+            "sense_id": "s_l_ml_theer_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "NNU",
+            "lemma_id": "l_ml_NNU",
+            "sense_id": "s_l_ml_NNU_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " / ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "re",
+            "lemma_id": "l_ml_re",
+            "sense_id": "s_l_ml_re_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "di",
+            "lemma_id": "l_ml_di",
+            "sense_id": "s_l_ml_di_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "AA",
+            "lemma_id": "l_ml_AA",
+            "sense_id": "s_l_ml_AA_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "yi",
+            "lemma_id": "l_ml_yi",
+            "sense_id": "s_l_ml_yi_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "தீர்ந்துவிட்டது (theerndhu)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: தீர்ந்துவிட்டது (theerndhu)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0006_thank_you",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0006_thank_you.webp",
+      "alt_text": "UAE daily utility cue for Thank You"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: Thank You"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_مشكور_ما_قصرت",
+        "sense_id": "s_l_ar_مشكور_ما_قصرت_01",
+        "headword": "مشكور ما قصرت",
+        "phonetic_guide": "mash-KOOR maa gas-SART",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 44688,
+          "duration_ms": 2768
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Thank",
+            "lemma_id": "l_en_thank",
+            "sense_id": "s_l_en_thank_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "You",
+            "lemma_id": "l_en_you",
+            "sense_id": "s_l_en_you_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "مشكور",
+            "lemma_id": "l_ar_مشكور",
+            "sense_id": "s_l_ar_مشكور_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "ما",
+            "lemma_id": "l_ar_ما",
+            "sense_id": "s_l_ar_ما_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "قصرت",
+            "lemma_id": "l_ar_قصرت",
+            "sense_id": "s_l_ar_قصرت_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "شكراً جزيلاً",
+          "spoken_gulf_uae": "مشكور ما قصرت",
+          "spoken_gulf_phonetic": "mash-KOOR maa gas-SART",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 44688,
+            "duration_ms": 2768
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "müteşekkir (grateful)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: müteşekkir (grateful)"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_shu_KRI_yaa_DHAN_ya_vaad",
+        "sense_id": "s_l_hi_shu_KRI_yaa_DHAN_ya_vaad_01",
+        "headword": "shu-KRI-yaa / DHAN-ya-vaad",
+        "phonetic_guide": "shu-KRI-yaa / DHAN-ya-vaad",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 47456,
+          "duration_ms": 3392
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Thank",
+            "lemma_id": "l_en_thank",
+            "sense_id": "s_l_en_thank_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "You",
+            "lemma_id": "l_en_you",
+            "sense_id": "s_l_en_you_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "shu",
+            "lemma_id": "l_hi_shu",
+            "sense_id": "s_l_hi_shu_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "KRI",
+            "lemma_id": "l_hi_KRI",
+            "sense_id": "s_l_hi_KRI_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "yaa",
+            "lemma_id": "l_hi_yaa",
+            "sense_id": "s_l_hi_yaa_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " / ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "DHAN",
+            "lemma_id": "l_hi_DHAN",
+            "sense_id": "s_l_hi_DHAN_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ya",
+            "lemma_id": "l_hi_ya",
+            "sense_id": "s_l_hi_ya_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "vaad",
+            "lemma_id": "l_hi_vaad",
+            "sense_id": "s_l_hi_vaad_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "şükür (shukriya)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: şükür (shukriya)"
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_NAN_ni",
+        "sense_id": "s_l_ml_NAN_ni_01",
+        "headword": "NAN-ni",
+        "phonetic_guide": "NAN-ni",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 50848,
+          "duration_ms": 2360
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Thank",
+            "lemma_id": "l_en_thank",
+            "sense_id": "s_l_en_thank_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "You",
+            "lemma_id": "l_en_you",
+            "sense_id": "s_l_en_you_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "NAN",
+            "lemma_id": "l_ml_NAN",
+            "sense_id": "s_l_ml_NAN_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "ni",
+            "lemma_id": "l_ml_ni",
+            "sense_id": "s_l_ml_ni_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "நன்றி (nandri -> nanni)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: நன்றி (nandri -> nanni)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0007_where_is",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0007_where_is.webp",
+      "alt_text": "UAE daily utility cue for Where Is"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: Where Is"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_وين؟",
+        "sense_id": "s_l_ar_وين؟_01",
+        "headword": "وين؟",
+        "phonetic_guide": "wayn?",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 53208,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Where",
+            "lemma_id": "l_en_where",
+            "sense_id": "s_l_en_where_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Is",
+            "lemma_id": "l_en_is",
+            "sense_id": "s_l_en_is_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "وين؟",
+            "lemma_id": "l_ar_وين؟",
+            "sense_id": "s_l_ar_وين؟_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "أين؟",
+          "spoken_gulf_uae": "وين؟",
+          "spoken_gulf_phonetic": "wayn?",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 53208,
+            "duration_ms": 2072
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "where",
+          "relationship": "shared_root",
+          "bridge_note": "UAE Gulf 'wayn' is universal instead of MSA 'ayna'."
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_ka_HAAN_hai",
+        "sense_id": "s_l_hi_ka_HAAN_hai_01",
+        "headword": "ka-HAAN hai?",
+        "phonetic_guide": "ka-HAAN hai?",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 55280,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Where",
+            "lemma_id": "l_en_where",
+            "sense_id": "s_l_en_where_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Is",
+            "lemma_id": "l_en_is",
+            "sense_id": "s_l_en_is_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ka",
+            "lemma_id": "l_hi_ka",
+            "sense_id": "s_l_hi_ka_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "HAAN",
+            "lemma_id": "l_hi_HAAN",
+            "sense_id": "s_l_hi_HAAN_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "hai",
+            "lemma_id": "l_hi_hai",
+            "sense_id": "s_l_hi_hai_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "?",
+            "lang": "hi",
+            "is_tappable": false
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "where is",
+          "relationship": "shared_root",
+          "bridge_note": "Pair with location noun before 'kahaan hai'."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_e_vi_DE_aa_nu",
+        "sense_id": "s_l_ml_e_vi_DE_aa_nu_01",
+        "headword": "e-vi-DE aa-nu?",
+        "phonetic_guide": "e-vi-DE aa-nu?",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 57352,
+          "duration_ms": 4016
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Where",
+            "lemma_id": "l_en_where",
+            "sense_id": "s_l_en_where_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Is",
+            "lemma_id": "l_en_is",
+            "sense_id": "s_l_en_is_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "e",
+            "lemma_id": "l_ml_e",
+            "sense_id": "s_l_ml_e_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "vi",
+            "lemma_id": "l_ml_vi",
+            "sense_id": "s_l_ml_vi_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "DE",
+            "lemma_id": "l_ml_DE",
+            "sense_id": "s_l_ml_DE_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "aa",
+            "lemma_id": "l_ml_aa",
+            "sense_id": "s_l_ml_aa_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "nu",
+            "lemma_id": "l_ml_nu",
+            "sense_id": "s_l_ml_nu_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "?",
+            "lang": "ml",
+            "is_tappable": false
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "எங்கே / எவ்விடம் (evvidam -> evide)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: எங்கே / எவ்விடம் (evvidam -> evide)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0008_understand",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_office",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0008_understand.webp",
+      "alt_text": "UAE daily utility cue for Understand"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae office scenario: Understand"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_فاهم_عليك",
+        "sense_id": "s_l_ar_فاهم_عليك_01",
+        "headword": "فاهم عليك",
+        "phonetic_guide": "FAA-him a-LAYK",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 61368,
+          "duration_ms": 2552
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Understand",
+            "lemma_id": "l_en_understand",
+            "sense_id": "s_l_en_understand_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "فاهم",
+            "lemma_id": "l_ar_فاهم",
+            "sense_id": "s_l_ar_فاهم_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "عليك",
+            "lemma_id": "l_ar_عليك",
+            "sense_id": "s_l_ar_عليك_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "أفهم",
+          "spoken_gulf_uae": "فاهم عليك",
+          "spoken_gulf_phonetic": "FAA-him a-LAYK",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 61368,
+            "duration_ms": 2552
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "fehmetmek / mefhum",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: fehmetmek / mefhum"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_sa_MAJH_ga_YAA",
+        "sense_id": "s_l_hi_sa_MAJH_ga_YAA_01",
+        "headword": "sa-MAJH ga-YAA",
+        "phonetic_guide": "sa-MAJH ga-YAA",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 63920,
+          "duration_ms": 2864
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Understand",
+            "lemma_id": "l_en_understand",
+            "sense_id": "s_l_en_understand_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "sa",
+            "lemma_id": "l_hi_sa",
+            "sense_id": "s_l_hi_sa_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "MAJH",
+            "lemma_id": "l_hi_MAJH",
+            "sense_id": "s_l_hi_MAJH_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ga",
+            "lemma_id": "l_hi_ga",
+            "sense_id": "s_l_hi_ga_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "YAA",
+            "lemma_id": "l_hi_YAA",
+            "sense_id": "s_l_hi_YAA_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "understood",
+          "relationship": "shared_root",
+          "bridge_note": "Polite office confirmation."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_ma_na_si_LAA_yi",
+        "sense_id": "s_l_ml_ma_na_si_LAA_yi_01",
+        "headword": "ma-na-si-LAA-yi",
+        "phonetic_guide": "ma-na-si-LAA-yi",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 66784,
+          "duration_ms": 4544
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Understand",
+            "lemma_id": "l_en_understand",
+            "sense_id": "s_l_en_understand_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ma",
+            "lemma_id": "l_ml_ma",
+            "sense_id": "s_l_ml_ma_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "na",
+            "lemma_id": "l_ml_na",
+            "sense_id": "s_l_ml_na_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "si",
+            "lemma_id": "l_ml_si",
+            "sense_id": "s_l_ml_si_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "LAA",
+            "lemma_id": "l_ml_LAA",
+            "sense_id": "s_l_ml_LAA_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "yi",
+            "lemma_id": "l_ml_yi",
+            "sense_id": "s_l_ml_yi_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "மனதில் ஆனது (manasil aayi)",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via TA: மனதில் ஆனது (manasil aayi)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0009_good_excellent",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0009_good_excellent.webp",
+      "alt_text": "UAE daily utility cue for Good Excellent"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: Good Excellent"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_زين_ممتاز",
+        "sense_id": "s_l_ar_زين_ممتاز_01",
+        "headword": "زين / ممتاز",
+        "phonetic_guide": "zayn / mum-TAAZ",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 71328,
+          "duration_ms": 2888
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Good",
+            "lemma_id": "l_en_good",
+            "sense_id": "s_l_en_good_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Excellent",
+            "lemma_id": "l_en_excellent",
+            "sense_id": "s_l_en_excellent_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "زين",
+            "lemma_id": "l_ar_زين",
+            "sense_id": "s_l_ar_زين_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " / ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "ممتاز",
+            "lemma_id": "l_ar_ممتاز",
+            "sense_id": "s_l_ar_ممتاز_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "ممتاز",
+          "spoken_gulf_uae": "زين / ممتاز",
+          "spoken_gulf_phonetic": "zayn / mum-TAAZ",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 71328,
+            "duration_ms": 2888
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "mümtaz (distinguished)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: mümtaz (distinguished)"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_ba_HUT_ach_CHAA",
+        "sense_id": "s_l_hi_ba_HUT_ach_CHAA_01",
+        "headword": "ba-HUT ach-CHAA",
+        "phonetic_guide": "ba-HUT ach-CHAA",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 74216,
+          "duration_ms": 2696
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Good",
+            "lemma_id": "l_en_good",
+            "sense_id": "s_l_en_good_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Excellent",
+            "lemma_id": "l_en_excellent",
+            "sense_id": "s_l_en_excellent_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ba",
+            "lemma_id": "l_hi_ba",
+            "sense_id": "s_l_hi_ba_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "HUT",
+            "lemma_id": "l_hi_HUT",
+            "sense_id": "s_l_hi_HUT_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ach",
+            "lemma_id": "l_hi_ach",
+            "sense_id": "s_l_hi_ach_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "CHAA",
+            "lemma_id": "l_hi_CHAA",
+            "sense_id": "s_l_hi_CHAA_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "very good",
+          "relationship": "shared_root",
+          "bridge_note": "High-frequency everyday approval."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_val_a_RE_nal_LA_thu",
+        "sense_id": "s_l_ml_val_a_RE_nal_LA_thu_01",
+        "headword": "val-a-RE nal-LA-thu",
+        "phonetic_guide": "val-a-RE nal-LA-thu",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 76912,
+          "duration_ms": 5096
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Good",
+            "lemma_id": "l_en_good",
+            "sense_id": "s_l_en_good_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Excellent",
+            "lemma_id": "l_en_excellent",
+            "sense_id": "s_l_en_excellent_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "val",
+            "lemma_id": "l_ml_val",
+            "sense_id": "s_l_ml_val_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "a",
+            "lemma_id": "l_ml_a",
+            "sense_id": "s_l_ml_a_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "RE",
+            "lemma_id": "l_ml_RE",
+            "sense_id": "s_l_ml_RE_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "nal",
+            "lemma_id": "l_ml_nal",
+            "sense_id": "s_l_ml_nal_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "LA",
+            "lemma_id": "l_ml_LA",
+            "sense_id": "s_l_ml_LA_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "thu",
+            "lemma_id": "l_ml_thu",
+            "sense_id": "s_l_ml_thu_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "நல்லது (nallathu)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: நல்லது (nallathu)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0010_time_appointment",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_office",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0010_time_appointment.webp",
+      "alt_text": "UAE daily utility cue for Time Appointment"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae office scenario: Time Appointment"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_موعد",
+        "sense_id": "s_l_ar_موعد_01",
+        "headword": "موعد",
+        "phonetic_guide": "MAW-id / waqt",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 82008,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Time",
+            "lemma_id": "l_en_time",
+            "sense_id": "s_l_en_time_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Appointment",
+            "lemma_id": "l_en_appointment",
+            "sense_id": "s_l_en_appointment_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "موعد",
+            "lemma_id": "l_ar_موعد",
+            "sense_id": "s_l_ar_موعد_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "موعد / وقت",
+          "spoken_gulf_uae": "موعد",
+          "spoken_gulf_phonetic": "MAW-id / waqt",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 82008,
+            "duration_ms": 2072
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "vakit (time)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: vakit (time)"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_waqt_sa_MAY",
+        "sense_id": "s_l_hi_waqt_sa_MAY_01",
+        "headword": "waqt / sa-MAY",
+        "phonetic_guide": "waqt / sa-MAY",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 84080,
+          "duration_ms": 2528
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Time",
+            "lemma_id": "l_en_time",
+            "sense_id": "s_l_en_time_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Appointment",
+            "lemma_id": "l_en_appointment",
+            "sense_id": "s_l_en_appointment_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "waqt",
+            "lemma_id": "l_hi_waqt",
+            "sense_id": "s_l_hi_waqt_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " / ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "sa",
+            "lemma_id": "l_hi_sa",
+            "sense_id": "s_l_hi_sa_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "MAY",
+            "lemma_id": "l_hi_MAY",
+            "sense_id": "s_l_hi_MAY_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "vakit (waqt)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: vakit (waqt)"
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_sa_MA_yam",
+        "sense_id": "s_l_ml_sa_MA_yam_01",
+        "headword": "sa-MA-yam",
+        "phonetic_guide": "sa-MA-yam",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 86608,
+          "duration_ms": 3032
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Time",
+            "lemma_id": "l_en_time",
+            "sense_id": "s_l_en_time_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Appointment",
+            "lemma_id": "l_en_appointment",
+            "sense_id": "s_l_en_appointment_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "sa",
+            "lemma_id": "l_ml_sa",
+            "sense_id": "s_l_ml_sa_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "MA",
+            "lemma_id": "l_ml_MA",
+            "sense_id": "s_l_ml_MA_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "yam",
+            "lemma_id": "l_ml_yam",
+            "sense_id": "s_l_ml_yam_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "சமயம் (samayam)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: சமயம் (samayam)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0011_work_job",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_office",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0011_work_job.webp",
+      "alt_text": "UAE daily utility cue for Work Job"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae office scenario: Work Job"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_شغل",
+        "sense_id": "s_l_ar_شغل_01",
+        "headword": "شغل",
+        "phonetic_guide": "SHU-ghul",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 89640,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Work",
+            "lemma_id": "l_en_work",
+            "sense_id": "s_l_en_work_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Job",
+            "lemma_id": "l_en_job",
+            "sense_id": "s_l_en_job_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "شغل",
+            "lemma_id": "l_ar_شغل",
+            "sense_id": "s_l_ar_شغل_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "عمل",
+          "spoken_gulf_uae": "شغل",
+          "spoken_gulf_phonetic": "SHU-ghul",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 89640,
+            "duration_ms": 2072
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "meşgul (busy)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: meşgul (busy)"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_kaam",
+        "sense_id": "s_l_hi_kaam_01",
+        "headword": "kaam",
+        "phonetic_guide": "kaam",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 91712,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Work",
+            "lemma_id": "l_en_work",
+            "sense_id": "s_l_en_work_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Job",
+            "lemma_id": "l_en_job",
+            "sense_id": "s_l_en_job_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "kaam",
+            "lemma_id": "l_hi_kaam",
+            "sense_id": "s_l_hi_kaam_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "கருமம் (shared root)",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via TA: கருமம் (shared root)"
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_jo_LI_pa_NI",
+        "sense_id": "s_l_ml_jo_LI_pa_NI_01",
+        "headword": "jo-LI / pa-NI",
+        "phonetic_guide": "jo-LI / pa-NI",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 93784,
+          "duration_ms": 3752
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Work",
+            "lemma_id": "l_en_work",
+            "sense_id": "s_l_en_work_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Job",
+            "lemma_id": "l_en_job",
+            "sense_id": "s_l_en_job_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "jo",
+            "lemma_id": "l_ml_jo",
+            "sense_id": "s_l_ml_jo_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "LI",
+            "lemma_id": "l_ml_LI",
+            "sense_id": "s_l_ml_LI_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " / ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "pa",
+            "lemma_id": "l_ml_pa",
+            "sense_id": "s_l_ml_pa_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "NI",
+            "lemma_id": "l_ml_NI",
+            "sense_id": "s_l_ml_NI_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "பணி / ஜோலி (pani)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: பணி / ஜோலி (pani)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0012_money_cash",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0012_money_cash.webp",
+      "alt_text": "UAE daily utility cue for Money Cash"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: Money Cash"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_فلوس",
+        "sense_id": "s_l_ar_فلوس_01",
+        "headword": "فلوس",
+        "phonetic_guide": "fi-LOOS",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 97536,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Money",
+            "lemma_id": "l_en_money",
+            "sense_id": "s_l_en_money_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Cash",
+            "lemma_id": "l_en_cash",
+            "sense_id": "s_l_en_cash_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "فلوس",
+            "lemma_id": "l_ar_فلوس",
+            "sense_id": "s_l_ar_فلوس_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "نقود",
+          "spoken_gulf_uae": "فلوس",
+          "spoken_gulf_phonetic": "fi-LOOS",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 97536,
+            "duration_ms": 2072
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "nakit (cash) / kuruş",
+          "relationship": "shared_root",
+          "bridge_note": "Cognate link via TR: nakit (cash) / kuruş"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_PAI_se",
+        "sense_id": "s_l_hi_PAI_se_01",
+        "headword": "PAI-se",
+        "phonetic_guide": "PAI-se",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 99608,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Money",
+            "lemma_id": "l_en_money",
+            "sense_id": "s_l_en_money_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Cash",
+            "lemma_id": "l_en_cash",
+            "sense_id": "s_l_en_cash_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "PAI",
+            "lemma_id": "l_hi_PAI",
+            "sense_id": "s_l_hi_PAI_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "se",
+            "lemma_id": "l_hi_se",
+            "sense_id": "s_l_hi_se_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "பைசா (paisa)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TA: பைசா (paisa)"
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_pa_NAM_kai_sh",
+        "sense_id": "s_l_ml_pa_NAM_kai_sh_01",
+        "headword": "pa-NAM / kai-sh",
+        "phonetic_guide": "pa-NAM / kai-sh",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 101680,
+          "duration_ms": 3824
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Money",
+            "lemma_id": "l_en_money",
+            "sense_id": "s_l_en_money_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Cash",
+            "lemma_id": "l_en_cash",
+            "sense_id": "s_l_en_cash_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "pa",
+            "lemma_id": "l_ml_pa",
+            "sense_id": "s_l_ml_pa_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "NAM",
+            "lemma_id": "l_ml_NAM",
+            "sense_id": "s_l_ml_NAM_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": " / ",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "kai",
+            "lemma_id": "l_ml_kai",
+            "sense_id": "s_l_ml_kai_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "sh",
+            "lemma_id": "l_ml_sh",
+            "sense_id": "s_l_ml_sh_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "பணம் (panam)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: பணம் (panam)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0013_need_want",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0013_need_want.webp",
+      "alt_text": "UAE daily utility cue for Need Want"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: Need Want"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_ابغي_ابا",
+        "sense_id": "s_l_ar_ابغي_ابا_01",
+        "headword": "أبغي / أبا",
+        "phonetic_guide": "AB-gha / a-BA",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 105504,
+          "duration_ms": 2648
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Need",
+            "lemma_id": "l_en_need",
+            "sense_id": "s_l_en_need_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Want",
+            "lemma_id": "l_en_want",
+            "sense_id": "s_l_en_want_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "أبغي",
+            "lemma_id": "l_ar_ابغي",
+            "sense_id": "s_l_ar_ابغي_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " / ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "أبا",
+            "lemma_id": "l_ar_ابا",
+            "sense_id": "s_l_ar_ابا_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "أريد / أحتاج",
+          "spoken_gulf_uae": "أبغي / أبا",
+          "spoken_gulf_phonetic": "AB-gha / a-BA",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 105504,
+            "duration_ms": 2648
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "tr",
+          "source_word": "ihtiyaç (need)",
+          "relationship": "loanword",
+          "bridge_note": "Cognate link via TR: ihtiyaç (need)"
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_CHAA_hi_ye",
+        "sense_id": "s_l_hi_CHAA_hi_ye_01",
+        "headword": "CHAA-hi-ye",
+        "phonetic_guide": "CHAA-hi-ye",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 108152,
+          "duration_ms": 2336
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Need",
+            "lemma_id": "l_en_need",
+            "sense_id": "s_l_en_need_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Want",
+            "lemma_id": "l_en_want",
+            "sense_id": "s_l_en_want_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "CHAA",
+            "lemma_id": "l_hi_CHAA",
+            "sense_id": "s_l_hi_CHAA_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "hi",
+            "lemma_id": "l_hi_hi",
+            "sense_id": "s_l_hi_hi_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ye",
+            "lemma_id": "l_hi_ye",
+            "sense_id": "s_l_hi_ye_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "needed",
+          "relationship": "shared_root",
+          "bridge_note": "Put object first: 'paani chaahiye'."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_ve_NAM",
+        "sense_id": "s_l_ml_ve_NAM_01",
+        "headword": "ve-NAM",
+        "phonetic_guide": "ve-NAM",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 110488,
+          "duration_ms": 2336
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Need",
+            "lemma_id": "l_en_need",
+            "sense_id": "s_l_en_need_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Want",
+            "lemma_id": "l_en_want",
+            "sense_id": "s_l_en_want_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ve",
+            "lemma_id": "l_ml_ve",
+            "sense_id": "s_l_ml_ve_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "NAM",
+            "lemma_id": "l_ml_NAM",
+            "sense_id": "s_l_ml_NAM_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "வேணும் (venum -> venam)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: வேணும் (venum -> venam)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0014_dont_want",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_daily",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0014_dont_want.webp",
+      "alt_text": "UAE daily utility cue for Dont Want"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae daily scenario: Dont Want"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_ما_ابغي",
+        "sense_id": "s_l_ar_ما_ابغي_01",
+        "headword": "ما أبغي",
+        "phonetic_guide": "MAA ab-gha",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 112824,
+          "duration_ms": 2120
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Dont",
+            "lemma_id": "l_en_dont",
+            "sense_id": "s_l_en_dont_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Want",
+            "lemma_id": "l_en_want",
+            "sense_id": "s_l_en_want_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ما",
+            "lemma_id": "l_ar_ما",
+            "sense_id": "s_l_ar_ما_01",
+            "lang": "ar",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "ar",
+            "is_tappable": false
+          },
+          {
+            "display": "أبغي",
+            "lemma_id": "l_ar_ابغي",
+            "sense_id": "s_l_ar_ابغي_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "لا أريد",
+          "spoken_gulf_uae": "ما أبغي",
+          "spoken_gulf_phonetic": "MAA ab-gha",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 112824,
+            "duration_ms": 2120
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "do not want",
+          "relationship": "shared_root",
+          "bridge_note": "Polite decline in shops."
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_na_HEEN_chaa_hi_ye",
+        "sense_id": "s_l_hi_na_HEEN_chaa_hi_ye_01",
+        "headword": "na-HEEN chaa-hi-ye",
+        "phonetic_guide": "na-HEEN chaa-hi-ye",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 114944,
+          "duration_ms": 2864
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Dont",
+            "lemma_id": "l_en_dont",
+            "sense_id": "s_l_en_dont_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Want",
+            "lemma_id": "l_en_want",
+            "sense_id": "s_l_en_want_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "na",
+            "lemma_id": "l_hi_na",
+            "sense_id": "s_l_hi_na_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "HEEN",
+            "lemma_id": "l_hi_HEEN",
+            "sense_id": "s_l_hi_HEEN_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "chaa",
+            "lemma_id": "l_hi_chaa",
+            "sense_id": "s_l_hi_chaa_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "hi",
+            "lemma_id": "l_hi_hi",
+            "sense_id": "s_l_hi_hi_01",
+            "lang": "hi",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "hi",
+            "is_tappable": false
+          },
+          {
+            "display": "ye",
+            "lemma_id": "l_hi_ye",
+            "sense_id": "s_l_hi_ye_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "not needed",
+          "relationship": "shared_root",
+          "bridge_note": "Direct negation of chaahiye."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_ven_DA",
+        "sense_id": "s_l_ml_ven_DA_01",
+        "headword": "ven-DA",
+        "phonetic_guide": "ven-DA",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 117808,
+          "duration_ms": 2336
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Dont",
+            "lemma_id": "l_en_dont",
+            "sense_id": "s_l_en_dont_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Want",
+            "lemma_id": "l_en_want",
+            "sense_id": "s_l_en_want_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "ven",
+            "lemma_id": "l_ml_ven",
+            "sense_id": "s_l_ml_ven_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "DA",
+            "lemma_id": "l_ml_DA",
+            "sense_id": "s_l_ml_DA_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "வேண்டாம் (vendaam -> venda)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: வேண்டாம் (vendaam -> venda)"
+        }
+      }
+    }
+  },
+  {
+    "concept_id": "c_w2_0015_tomorrow",
+    "wave": 2,
+    "tier": "secondary_beginner",
+    "cefr": "A1",
+    "gap_type": "direct",
+    "domain_tags": [
+      "uae_office",
+      "wave2_uae"
+    ],
+    "visual": {
+      "kind": "life_anchor",
+      "webp_path": "visuals/c_w2_0015_tomorrow.webp",
+      "alt_text": "UAE daily utility cue for Tomorrow"
+    },
+    "life_anchor_context": {
+      "region": "uae",
+      "scene_cue": "UAE uae office scenario: Tomorrow"
+    },
+    "false_friend_warnings": [],
+    "entries": {
+      "ar": {
+        "lemma_id": "l_ar_باكر",
+        "sense_id": "s_l_ar_باكر_01",
+        "headword": "باكر",
+        "phonetic_guide": "BAA-chir / BAA-kir",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 120144,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "UAE",
+            "lemma_id": "l_en_uae",
+            "sense_id": "s_l_en_uae_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "equivalent",
+            "lemma_id": "l_en_equivalent",
+            "sense_id": "s_l_en_equivalent_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Tomorrow",
+            "lemma_id": "l_en_tomorrow",
+            "sense_id": "s_l_en_tomorrow_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "باكر",
+            "lemma_id": "l_ar_باكر",
+            "sense_id": "s_l_ar_باكر_01",
+            "lang": "ar",
+            "is_tappable": true
+          }
+        ],
+        "arabic_ext": {
+          "script_msa": "غداً",
+          "spoken_gulf_uae": "باكر",
+          "spoken_gulf_phonetic": "BAA-chir / BAA-kir",
+          "spoken_audio": {
+            "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+            "start_ms": 120144,
+            "duration_ms": 2072
+          }
+        },
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "tomorrow",
+          "relationship": "shared_root",
+          "bridge_note": "Emirati 'baachir' is key to recognize in UAE offices."
+        }
+      },
+      "hi": {
+        "lemma_id": "l_hi_kal",
+        "sense_id": "s_l_hi_kal_01",
+        "headword": "kal",
+        "phonetic_guide": "kal",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 122216,
+          "duration_ms": 2072
+        },
+        "definition_tokens": [
+          {
+            "display": "Everyday",
+            "lemma_id": "l_en_everyday",
+            "sense_id": "s_l_en_everyday_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Hindi",
+            "lemma_id": "l_en_hindi",
+            "sense_id": "s_l_en_hindi_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Tomorrow",
+            "lemma_id": "l_en_tomorrow",
+            "sense_id": "s_l_en_tomorrow_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "kal",
+            "lemma_id": "l_hi_kal",
+            "sense_id": "s_l_hi_kal_01",
+            "lang": "hi",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "en",
+          "source_word": "tomorrow/yesterday",
+          "relationship": "shared_root",
+          "bridge_note": "Context & verb tense distinguish tomorrow vs yesterday."
+        }
+      },
+      "ml": {
+        "lemma_id": "l_ml_naa_LE",
+        "sense_id": "s_l_ml_naa_LE_01",
+        "headword": "naa-LE",
+        "phonetic_guide": "naa-LE",
+        "register": "colloquial",
+        "audio": {
+          "sprite_file": "audio/w2_uae_ar_hi_ml_neural.opus",
+          "start_ms": 124288,
+          "duration_ms": 2240
+        },
+        "definition_tokens": [
+          {
+            "display": "Spoken",
+            "lemma_id": "l_en_spoken",
+            "sense_id": "s_l_en_spoken_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Malayalam",
+            "lemma_id": "l_en_malayalam",
+            "sense_id": "s_l_en_malayalam_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "expression",
+            "lemma_id": "l_en_expression",
+            "sense_id": "s_l_en_expression_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "for",
+            "lemma_id": "l_en_for",
+            "sense_id": "s_l_en_for_01",
+            "lang": "en",
+            "is_tappable": true
+          },
+          {
+            "display": " ",
+            "lang": "en",
+            "is_tappable": false
+          },
+          {
+            "display": "Tomorrow",
+            "lemma_id": "l_en_tomorrow",
+            "sense_id": "s_l_en_tomorrow_01",
+            "lang": "en",
+            "is_tappable": true
+          }
+        ],
+        "example_tokens": [
+          {
+            "display": "naa",
+            "lemma_id": "l_ml_naa",
+            "sense_id": "s_l_ml_naa_01",
+            "lang": "ml",
+            "is_tappable": true
+          },
+          {
+            "display": "-",
+            "lang": "ml",
+            "is_tappable": false
+          },
+          {
+            "display": "LE",
+            "lemma_id": "l_ml_LE",
+            "sense_id": "s_l_ml_LE_01",
+            "lang": "ml",
+            "is_tappable": true
+          }
+        ],
+        "cognate_bridge": {
+          "source_primary_lang": "ta",
+          "source_word": "நாளை (naalai -> naale)",
+          "relationship": "direct_cognate",
+          "bridge_note": "Cognate link via TA: நாளை (naalai -> naale)"
+        }
+      }
+    }
+  }
+]
